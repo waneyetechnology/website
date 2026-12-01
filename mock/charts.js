@@ -1,14 +1,15 @@
 /* Dependency-free, DPR-aware canvas benchmark renderer. */
-window.mountChart = function (W) {
+window.mountChart = function (W, state = {}) {
+  window.waneyeChart?.destroy();
   const { $, $$, r, t, esc, colors, delta } = W,
     canvas = $("#indexCanvas");
   if (!canvas) return;
   const ctx = canvas.getContext("2d");
-  let selected = 0,
-    frame = "1D",
-    compare = false,
+  let selected = Math.min(state.selected ?? 0, r.indices.length - 1),
+    frame = state.frame ?? "1D",
+    compare = state.compare ?? false,
     hover = null,
-    hidden = new Set(),
+    hidden = new Set(state.hidden || []),
     width = 0,
     height = 285;
   const fmt = (n) => n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -21,6 +22,7 @@ window.mountChart = function (W) {
     return compare ? r.compare.filter((i) => !hidden.has(i.symbol)) : [r.indices[selected]];
   }
   function update() {
+    $$(".tape [data-focus-index]").forEach(b => { b.classList.toggle("active", +b.dataset.focusIndex === selected); b.setAttribute("aria-pressed", +b.dataset.focusIndex === selected); });
     const item = r.indices[selected],
       a = item.series[frame];
     $("#chartQuote").innerHTML =
@@ -85,7 +87,12 @@ window.mountChart = function (W) {
     const pills = compare ? paths.map((a, j) => ({ value: a[95], color: colors[r.compare.indexOf(items[j])], py: y(a[95]) })).sort((a, b) => a.py - b.py) : [];
     pills.forEach((pill, i) => { pill.py = Math.max(top + 8, pill.py, i ? pills[i - 1].py + 19 : top + 8); });
     for (let i = pills.length - 1; i >= 0; i--) pills[i].py = Math.min(pills[i].py, i === pills.length - 1 ? bottom - 8 : pills[i + 1].py - 19);
-    const clearLabel = (py) => pills.every(pill => Math.abs(py - pill.py) >= 11);
+    const clearLabel = (py) => pills.every(pill => Math.abs(py - pill.py) > 13);
+    const pillText = color => ['#f43f5e', '#e11d48', '#ec4899', '#059669'].includes(color) ? '#ffffff' : '#07090e';
+    const fillPill = (py, h, color, label) => {
+      ctx.fillStyle = color; ctx.beginPath(); ctx.roundRect(right + 3, py - h / 2, 72, h, 3); ctx.fill();
+      ctx.fillStyle = pillText(color); ctx.fillText(label, right + 6, py + 4);
+    };
     ctx.lineWidth = 1;
     ctx.setLineDash([3, 5]);
     for (let j = 0; j < 5; j++) {
@@ -97,7 +104,7 @@ window.mountChart = function (W) {
       ctx.lineTo(right, py);
       ctx.stroke();
       ctx.fillStyle = ink;
-      if (!compare || (Math.abs(py - y(0)) > 14 && clearLabel(py))) ctx.fillText(`${fmt(v)}${compare ? "%" : ""}`, right + 8, py + 4);
+      if ((!compare && Math.abs(py-y(paths[0][95])) > 13) || (compare && Math.abs(py - y(0)) > 14 && clearLabel(py))) ctx.fillText(`${fmt(v)}${compare ? "%" : ""}`, right + 8, py + 4);
     }
     ctx.setLineDash([]);
     const labels = frame === "1D" ? ["09:30", "11:08", "12:45", "14:23", "16:00"] : [0, 1, 2, 3, 4].map(j => calendarStamp(j * 95 / 4));
@@ -131,7 +138,7 @@ window.mountChart = function (W) {
       });
     }
     paths.forEach((a, j) => {
-      const color = compare ? colors[r.compare.indexOf(items[j])] : items[j].direction === "up" ? "#10b981" : "#f43f5e";
+      const color = compare ? colors[r.compare.indexOf(items[j])] : style.getPropertyValue(items[j].direction === "up" ? "--up" : "--down").trim();
       ctx.beginPath();
       a.forEach((v, n) => (n ? ctx.lineTo(x(n), y(v)) : ctx.moveTo(x(n), y(v))));
       if (!compare) {
@@ -149,6 +156,12 @@ window.mountChart = function (W) {
       ctx.strokeStyle = color;
       ctx.lineWidth = 1.8;
       ctx.stroke();
+      if (!compare) {
+        const py = y(a[95]);
+        ctx.fillStyle = color; ctx.shadowColor = color; ctx.shadowBlur = 12;
+        ctx.beginPath(); ctx.arc(right, py, 3.5, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+        fillPill(py, 20, color, fmt(a[95]));
+      }
       if (hover !== null) {
         const px = x(hover),
           py = y(a[hover]);
@@ -180,10 +193,8 @@ window.mountChart = function (W) {
         ? `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`
         : calendarStamp(n);
     pills.forEach((pill) => {
-      ctx.fillStyle = pill.color;
-      ctx.fillRect(right + 3, pill.py - 8, 72, 17);
-      ctx.fillStyle = "#090b10";
-      ctx.fillText(`${pill.value >= 0 ? "+" : ""}${pill.value.toFixed(2)}%`, right + 6, pill.py + 4);
+      const color = pill.color === "#10b981" && document.documentElement.dataset.theme === "light" ? "#059669" : pill.color;
+      fillPill(pill.py, 17, color, `${pill.value >= 0 ? "+" : ""}${pill.value.toFixed(2)}%`);
     });
     const ranked = [...items].sort((a, b) => b.series[frame][n] / b.series[frame][0] - a.series[frame][n] / a.series[frame][0]);
     $("#chartHud").innerHTML = (compare ? `<span>${stamp} ·</span>` : "") + ranked.map(item => {
@@ -193,13 +204,14 @@ window.mountChart = function (W) {
   }
   const resize = () => {
     width = canvas.getBoundingClientRect().width;
+    height = canvas.getBoundingClientRect().height;
     const dpr = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     draw();
   };
-  new ResizeObserver(resize).observe(canvas);
+  const observer = new ResizeObserver(resize); observer.observe(canvas);
   window.addEventListener("themechange", draw);
   canvas.addEventListener("pointermove", (e) => {
     const rect = canvas.getBoundingClientRect();
@@ -217,7 +229,7 @@ window.mountChart = function (W) {
       draw();
     }
   });
-  document.addEventListener("click", (e) => {
+  const click = (e) => {
     const index = e.target.closest("[data-index],[data-focus-index]"),
       f = e.target.closest("[data-frame]"),
       legend = e.target.closest("[data-legend]");
@@ -244,7 +256,9 @@ window.mountChart = function (W) {
       else if (hidden.size < r.compare.length - 1) hidden.add(s);
       update();
     }
-  });
+  };
+  document.addEventListener("click", click);
+  window.waneyeChart = { state: () => ({selected, frame, compare, hidden:[...hidden]}), destroy: () => {observer.disconnect(); window.removeEventListener("themechange", draw); document.removeEventListener("click", click);} };
   update();
   resize();
 };
