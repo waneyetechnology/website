@@ -1,0 +1,721 @@
+{
+  "analysis": {
+    "analysis_date": "December 03, 2026",
+    "analysis_time": "00:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Nvidia dominates market volatility: CEO Jensen Huang faced an 11-hour Congressional grilling amid DOJ Megaspeed subpoenas and foreign buyer restrictions, while reports of a potential U.S. government stake and a shock Cerebras partnership (+25%) whipsawed tech shares and sparked rotation out of mega-cap tech.",
+        "AI disruption fears hit legacy enterprise software as Salesforce plunged 13% on weak revenue guidance, while chipmakers Marvell and Credo sold off post-earnings despite beating estimates, signaling elevated valuation sensitivity.",
+        "Macro and rates remain finely balanced: Pictet warns the U.S. 10-year yield could briefly spike to 5.5% before retreating, while RBC argues policy rates may already be overly restrictive.",
+        "Energy markets show diverging forces: U.S. retail gas fell below $3.50/gallon for the first time since the early Iran war and the House passed a major energy permitting bill, offsetting Middle East supply risks after a drone strike stalled Iraq's Khor Mor gas field restart.",
+        "Financials and M&A show resilience: BMO beat profit estimates and hiked its dividend, Point72 and Millennium posted November gains, Patria struck a $1B UnitedHealth asset deal, and Gold Fields pursued Northern Star.",
+        "Consumer spending is bifurcated: Cyber Monday e-commerce hit a record $15.6B aided by AI shopping tools, yet surging holiday airfares are curbing travel demand.",
+        "Markets mourn legendary investor Warren Buffett, who passed away at 96, putting renewed institutional focus on Berkshire Hathaway's post-Buffett capital allocation."
+      ],
+      "market_sentiment_score": 54,
+      "overall_sentiment": "neutral",
+      "headline_sources": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        16,
+        20,
+        22,
+        27,
+        29,
+        32,
+        35,
+        37,
+        40,
+        41,
+        45,
+        46,
+        48,
+        49,
+        51,
+        52
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "High-volatility rotation driven by regulatory risk, strategic AI partnerships, and SaaS disruption.",
+          "implications": "DOJ subpoenas and export curbs create headline overhang for Nvidia, though a potential U.S. stake and Cerebras deal underscore sovereign AI tailwinds. Post-earnings drops in Salesforce (-13%), Marvell, and Credo show markets are punishing narrow beats and legacy SaaS business models vulnerable to AI displacement.",
+          "headline_sources": [
+            7,
+            9,
+            13,
+            14,
+            16,
+            20,
+            24,
+            29,
+            30,
+            40,
+            45,
+            49,
+            52
+          ]
+        },
+        {
+          "sector": "Energy & Utilities",
+          "trend": "Policy deregulation and easing fuel prices counterbalance geopolitical supply disruptions.",
+          "implications": "House passage of energy project permitting reform is a structural tailwind for U.S. infrastructure, midstream, and power developers. Sub-$3.50 gasoline eases consumer inflation pressure, even as the Iraq Khor Mor drone strike and rising crude keep a geopolitical risk premium in oil and gas.",
+          "headline_sources": [
+            1,
+            12,
+            26,
+            37,
+            38,
+            39,
+            50,
+            51
+          ]
+        },
+        {
+          "sector": "Financials & Capital Markets",
+          "trend": "Resilient bank earnings, active cross-border M&A, and strong multi-strategy hedge fund performance.",
+          "implications": "BMO's earnings beat and dividend hike highlight healthy North American banking fundamentals, while Nasdaq's IPO lead over NYSE and Patria's $1B acquisition reflect thawing capital markets. However, Virtu scrapping its brokerage sale signals selective PE buyer appetite.",
+          "headline_sources": [
+            5,
+            8,
+            17,
+            19,
+            22,
+            25,
+            27,
+            32,
+            35,
+            42
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary & Travel",
+          "trend": "Value-seeking e-commerce boom contrasted against price-sensitive holiday travel pullback.",
+          "implications": "Record $15.6B Cyber Monday sales powered by AI deal-discovery tools favor scaled digital retailers like Amazon over traditional brick-and-mortar peers, while skyrocketing airfares threaten airline load factors and Q4 travel margins.",
+          "headline_sources": [
+            11,
+            15,
+            46,
+            48
+          ]
+        },
+        {
+          "sector": "Materials & Industrials",
+          "trend": "Gold mining consolidation accelerates alongside heightened aerospace/defense regulatory scrutiny.",
+          "implications": "Gold Fields' renewed bid for Northern Star underscores ongoing M&A appetite in precious metals amid macro uncertainty. Meanwhile, heightened federal oversight of L3Harris following an FAA outage adds compliance and contract risk for federal IT and defense contractors.",
+          "headline_sources": [
+            3,
+            6,
+            41
+          ]
+        }
+      ],
+      "key_themes": [
+        "Sovereign AI & Regulatory Friction: Simultaneous U.S. legal/export scrutiny of Nvidia alongside rumored federal equity interest and strategic domestic chip alliances.",
+        "AI Winners vs. Legacy SaaS Losers: Sharp repricing in enterprise software (Salesforce -13%) and high-expectation chip names (Marvell, Credo) vs. AI infrastructure disruptors (Cerebras +25%).",
+        "Yield Volatility & Rate Peak Debate: Competing views between a brief spike to 5.5% on the U.S. 10-year yield and arguments that rates are already too high.",
+        "U.S. Energy Permitting Tailwinds vs. Middle East Risk: Legislative easing of U.S. energy builds colliding with Iran-war-era geopolitical fragility in Iraq.",
+        "K-Shaped Holiday Consumer: Record AI-assisted online bargain hunting alongside pullback in discretionary air travel due to high fares.",
+        "Generational Leadership Transition: Warren Buffett's passing at 96 marks the end of an era for value investing and corporate governance."
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        13,
+        14,
+        16,
+        20,
+        29,
+        32,
+        37,
+        40,
+        41,
+        45,
+        46,
+        48,
+        49,
+        51,
+        52
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Export Controls & Antitrust Enforcement",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Diversify semiconductor exposure across domestic compute ecosystems and avoid concentrated single-name leverage ahead of DOJ and Congressional actions.",
+        "headline_sources": [
+          7,
+          9,
+          16,
+          20,
+          30,
+          47
+        ]
+      },
+      {
+        "risk_factor": "Long-End Treasury Yield Spike to 5.5%",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain balanced duration exposure, keep dry powder to lock in yields above 5.0%, and tilt equity exposure toward cash-generative financials and value stocks.",
+        "headline_sources": [
+          2,
+          4
+        ]
+      },
+      {
+        "risk_factor": "Enterprise Software Valuation Compression from AI Disruption",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim seat-based legacy SaaS names showing decelerating top-line growth; require demonstrable AI monetization before adding exposure.",
+        "headline_sources": [
+          14,
+          29,
+          40,
+          45
+        ]
+      },
+      {
+        "risk_factor": "Middle East Energy Infrastructure Attacks",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Retain a strategic allocation to North American energy producers and midstream operators insulated from Middle East transit and production disruptions.",
+        "headline_sources": [
+          1,
+          12,
+          26,
+          37,
+          50
+        ]
+      },
+      {
+        "risk_factor": "Government Contract & Regulatory Oversight Risk",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Screen defense and federal tech holdings for execution or outage vulnerabilities and avoid chasing speculative, politically linked crypto tokens.",
+        "headline_sources": [
+          6,
+          19,
+          34
+        ]
+      },
+      {
+        "risk_factor": "Consumer Travel Demand Destruction & Regional Weather Disruptions",
+        "impact": "Low",
+        "likelihood": "Medium",
+        "mitigation": "Underweight leisure airlines facing fare elasticity and monitor short-term insurance/retail disruption from severe California storms.",
+        "headline_sources": [
+          43,
+          48
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight U.S. Energy Infrastructure & Permitting Beneficiaries",
+          "rationale": "House passage of major energy permitting legislation reduces project bottlenecks for pipelines, power generation, and data-center-linked energy builds while hedging Middle East supply shocks.",
+          "tickers": [
+            "XLE",
+            "AMLP",
+            "ENB",
+            "VST"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            13,
+            38,
+            51
+          ]
+        },
+        {
+          "recommendation": "Rotate Selectively into North American Banks & Capital Markets",
+          "rationale": "BMO's earnings beat and dividend hike, accelerating Nasdaq IPO activity, and resilient M&A deal flow favor diversified banks and exchanges over crowded tech multiples.",
+          "tickers": [
+            "BMO",
+            "NDAQ",
+            "XLF",
+            "PAX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            25,
+            27,
+            35,
+            40
+          ]
+        },
+        {
+          "recommendation": "Position in E-Commerce & AI-Enabled Retail Leaders",
+          "rationale": "Record $15.6B Cyber Monday spending powered by AI shopping tools demonstrates durable market share gains for scaled digital commerce platforms.",
+          "tickers": [
+            "AMZN",
+            "SHOP",
+            "XLY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            46
+          ]
+        },
+        {
+          "recommendation": "Tactically Add Long-Duration Treasuries on Any Spike Toward 5.5%",
+          "rationale": "With Pictet flagging a brief 5.5% overshoot before yields slide and RBC citing overly restrictive policy rates, yield spikes offer an asymmetric entry for fixed income.",
+          "tickers": [
+            "TLT",
+            "IEF",
+            "MUB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            2,
+            4,
+            17
+          ]
+        },
+        {
+          "recommendation": "Selective Precious Metals Exposure Amid Gold M&A",
+          "rationale": "Gold Fields' renewed bid for Northern Star highlights strong balance-sheet consolidation in gold miners and provides a macro hedge against yield and geopolitical volatility.",
+          "tickers": [
+            "GFI",
+            "GDX",
+            "GLD"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            1,
+            4,
+            41
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim Legacy Seat-Based Enterprise Software & High-Multiple Chip Names",
+          "rationale": "Salesforce's 13% slide and negative earnings reactions in Marvell and Credo show heightened vulnerability to AI cannibalization and priced-for-perfection valuations.",
+          "tickers": [
+            "CRM",
+            "MRVL",
+            "CRDO",
+            "IGV"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            14,
+            29,
+            40,
+            45
+          ]
+        },
+        {
+          "recommendation": "Hedge Nvidia Headline Volatility Rather Than Chasing Rallies",
+          "rationale": "Conflicting catalysts—DOJ subpoenas and export curbs versus rumored U.S. equity stakes and the Cerebras deal—create elevated two-way event risk warranting collars or position sizing discipline.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            16,
+            20,
+            24,
+            49,
+            52
+          ]
+        },
+        {
+          "recommendation": "Reduce Exposure to Airlines & Federal Oversight-Exposed Contractors",
+          "rationale": "Skyrocketing holiday fares are denting passenger volumes, while FAA outage scrutiny creates contract overhang for L3Harris.",
+          "tickers": [
+            "JETS",
+            "LHX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            6,
+            48
+          ]
+        },
+        {
+          "recommendation": "Monitor Berkshire Hathaway Post-Buffett Sentiment & Avoid Speculative Crypto",
+          "rationale": "Warren Buffett's passing may induce temporary sentimental volatility in Berkshire shares despite entrenched succession, while the collapse of politically linked crypto tokens reinforces avoiding speculative digital assets.",
+          "tickers": [
+            "BRK.B"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            32,
+            33,
+            34
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Choppy and rotation-heavy over the next 1-3 months. Equities face tug-of-war dynamics between strong holiday e-commerce, energy permitting momentum, and tech/AI regulatory and earnings recalibration, while bond yields threaten a brief push toward 5.5%.",
+      "long_term": "Constructive over 6-12 months as easing gasoline prices and potentially lower policy rates support real incomes, U.S. energy deregulation expands infrastructure capacity, and capital markets/M&A broaden leadership beyond mega-cap tech.",
+      "key_catalysts": [
+        "Presidential action on the House-passed energy permitting reform bill",
+        "DOJ Megaspeed investigation updates, export control rules, and clarity on any proposed U.S. stake in Nvidia",
+        "U.S. 10-year Treasury yield trajectory relative to the 5.5% threshold and upcoming central bank rate decisions",
+        "Remaining retail earnings (including Macy's Q3 readout) and full holiday season e-commerce vs. travel spend data",
+        "Resolution of Iraq's Khor Mor gas field outage and broader Middle East geopolitical developments",
+        "Gold Fields' takeover offer outcome for Northern Star and broader Q4 M&A/IPO pipeline"
+      ],
+      "watch_list": [
+        "U.S. 10-Year Treasury Yield (5.0%-5.5% resistance zone)",
+        "NVDA regulatory filings, export restriction guidance, and Cerebras partnership terms",
+        "IGV / Enterprise SaaS revenue guidance revisions following Salesforce's 13% drop",
+        "WTI/Brent crude oil and U.S. national average retail gas prices ($3.50/gal pivot)",
+        "BRK.B trading stability and succession commentary following Warren Buffett's passing",
+        "FAA oversight directives affecting L3Harris (LHX) and holiday airline passenger throughput"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        15,
+        16,
+        20,
+        25,
+        32,
+        37,
+        39,
+        41,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Iraq’s Khor Mor Gas Field Restart in Limbo After Drone Strike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
+      "publishedAt": "2026-12-02T16:45:41+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/rates-may-be-higher-than-needed-says-rbc-s-lascelles-video",
+      "publishedAt": "2026-12-02T23:09:37+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Severfield hires Stephen O’Rourke to run UK business",
+      "url": "https://www.constructionenquirer.com/2026/12/02/severfield-hires-stephen-orourke-to-run-uk-business/",
+      "publishedAt": "2026-12-02T12:00:36Z"
+    },
+    {
+      "index": 4,
+      "headline": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/pictet-says-us-10-year-yield-may-briefly-hit-5-5-before-sliding",
+      "publishedAt": "2026-12-02T23:36:18+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "IDBI restructuring to protect staff terms, pension benefits: DIPAM secy",
+      "url": "https://www.business-standard.com/companies/news/idbi-restructuring-to-protect-staff-terms-pension-benefits-dipam-secy-126120200863_1.html",
+      "publishedAt": "2026-12-02T11:55:24Z"
+    },
+    {
+      "index": 6,
+      "headline": "Duffy Says More L3Harris Oversight Needed After FAA Outage",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/duffy-says-l3harris-oversight-needed-after-faa-outage-video",
+      "publishedAt": "2026-12-02T21:39:55+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+      "publishedAt": "2026-12-01T10:00:42+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/virtu-scraps-sale-of-brokerage-unit-after-weighing-offers-from-pe-banks",
+      "publishedAt": "2026-12-02T20:31:03+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Jensen Huang surprises Nvidia’s D.C. conference as lawmakers grill company’s top lawyer",
+      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+      "publishedAt": "2026-12-02T17:22:57+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Buffett Gave Investors ' A Lot of Great Things,' Says Bill Smead ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-gave-investors-a-lot-of-great-things-says-bill-smead",
+      "publishedAt": "2026-12-02T21:57:30+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Amazon’s Cyber Monday sale may be over, but these 43 deals are still available - CNN",
+      "url": "https://www.cnn.com/cnn-underscored/deals/amazon-cyber-monday-2026-12-01",
+      "publishedAt": "2026-12-01T20:25:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Current price of oil as of Dec. 2, 2026",
+      "url": "https://fortune.com/article/price-of-oil-12-02-2026/",
+      "publishedAt": "2026-12-02T12:00:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "A hedge fund’s superintelligence bet, and AWS’s CEO on the data center backlash",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060845/a-hedge-funds-superintelligence-bet-and-awss-ceo-on-the-data-center-backlash",
+      "publishedAt": "2026-12-02T12:00:00Z"
+    },
+    {
+      "index": 14,
+      "headline": "Credo Technology Posts Beat-And-Raise Report, But Stock Drops Late - Investor's Business Daily",
+      "url": "https://www.investors.com/news/technology/credo-stock-crdo-fiscal-q2-2027-earnings/",
+      "publishedAt": "2026-12-01T21:34:00Z"
+    },
+    {
+      "index": 15,
+      "headline": "Macy's (M) Q3 2026 earnings",
+      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "publishedAt": "2026-12-02T11:57:10Z"
+    },
+    {
+      "index": 16,
+      "headline": "Nvidia to restrict foreign chip buyers, as Anthropic CEO calls for export controls ",
+      "url": "https://www.nbcnews.com/business/business-news/nvidia-foreign-chip-buyers-anthropic-export-controls-rcna611995",
+      "publishedAt": "2026-11-30T16:14:27+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/drug-rehab-chain-wants-to-tap-muni-market-for-616-million-deal",
+      "publishedAt": "2026-12-02T16:28:07+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Why Australia Doesn’t Have US-Style 30-Year Fixed-Rate Mortgages",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/why-australia-doesn-t-have-us-style-30-year-fixed-rate-mortgages",
+      "publishedAt": "2026-12-02T22:41:54+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
+      "publishedAt": "2026-12-02T22:49:22+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "DOJ served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang",
+      "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+      "publishedAt": "2026-12-02T04:41:56+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "General Catalyst Chair Ken Chenault on Buffett’s Friendship, Advice and Lessons",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/fmr-american-express-ceo-ken-chenault-remembers-buffett-video",
+      "publishedAt": "2026-12-02T22:38:23+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Point72, Millennium Defy November Market Ruction With Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-funds-navigated-november-selloff-with-modest-gains-losses",
+      "publishedAt": "2026-12-02T14:14:48+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "December 2026 Freebies: Photos With Santa, Cookies, More",
+      "url": "https://www.today.com/video/december-2026-freebies-photos-with-santa-cookies-more-274495045967",
+      "publishedAt": "2026-12-02T14:19:13+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage) - Investor's Business Daily",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/",
+      "publishedAt": "2026-12-01T20:37:00Z"
+    },
+    {
+      "index": 25,
+      "headline": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
+      "publishedAt": "2026-12-02T22:49:34+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Asian Stocks Set for Modest Gains, Crude Oil Rises: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-02T22:03:46+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal",
+      "publishedAt": "2026-12-02T21:26:24+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Drunken passenger forces TUI flight from Birmingham to Orlando to divert",
+      "url": "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing",
+      "publishedAt": "2026-12-02T12:00:09Z"
+    },
+    {
+      "index": 29,
+      "headline": "Marvell stock tumbles as Q3 results narrowly top estimates - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+      "publishedAt": "2026-12-01T21:24:17Z"
+    },
+    {
+      "index": 30,
+      "headline": "Nvidia CEO testifies live updates: Jensen Huang testifies before members of Congress while company hosts GTC conference across town - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
+      "publishedAt": "2026-12-01T22:21:01Z"
+    },
+    {
+      "index": 31,
+      "headline": "Oaktree's Howard Marks Remembers Warren Buffett",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/oaktree-s-howard-marks-remembers-warren-buffett-video",
+      "publishedAt": "2026-12-02T21:45:55+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "publishedAt": "2026-12-01T23:05:09+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Business titans and world leaders pay tribute to Buffett’s ‘wisdom, kindness, and integrity’",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+      "publishedAt": "2026-12-02T01:25:26+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "'Daily Show' roasts the collapse of Trump family's crypto token",
+      "url": "https://mashable.com/entertainment/daily-show-trump-family-crypto-token-collapse",
+      "publishedAt": "2026-12-02T11:50:45Z"
+    },
+    {
+      "index": 35,
+      "headline": "BMO beats profit estimates with boost from Canadian, U.S. banking; hikes dividend",
+      "url": "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/",
+      "publishedAt": "2026-12-02T11:57:42Z"
+    },
+    {
+      "index": 36,
+      "headline": "Huang says Nvidia donated to White House ballroom during testimony ",
+      "url": "https://www.nbcnews.com/now/video/huang-says-nvidia-donated-to-white-house-ballroom-during-testimony-274478149800",
+      "publishedAt": "2026-12-02T03:41:31+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Gas prices fall below $3.50 for the first time since early days of Iran war",
+      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+      "publishedAt": "2026-12-01T20:42:16+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Enbridge Announces Leadership Team Changes Effective January 1, 2027",
+      "url": "https://boereport.com/2026/12/02/enbridge-announces-leadership-team-changes-effective-january-1-2027/",
+      "publishedAt": "2026-12-02T12:00:00Z"
+    },
+    {
+      "index": 39,
+      "headline": "National Average for Gas Prices Falls Below $3.50 a Gallon",
+      "url": "https://www.today.com/video/national-gas-prices-fall-below-3-50-for-first-time-since-march-274491973778",
+      "publishedAt": "2026-12-02T13:15:55+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "S&P 500 Muted as Nvidia’s Huang Triggers Rotation Out of Tech",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
+      "publishedAt": "2026-12-02T12:41:47+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Northern Star Assessing New Takeover Bid From Gold Fields",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid",
+      "publishedAt": "2026-12-02T21:58:03+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "It Takes A Globe To Do An IPO: Grippi",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video",
+      "publishedAt": "2026-12-02T20:25:35+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Mayor warns millions in L.A. to ‘stay home’ as powerful storm slams California",
+      "url": "https://www.nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936",
+      "publishedAt": "2026-11-30T09:14:36+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means. - Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "publishedAt": "2026-12-01T19:17:08Z"
+    },
+    {
+      "index": 45,
+      "headline": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/salesforce-slides-on-weak-outlook-closing-bell-video",
+      "publishedAt": "2026-12-02T21:28:08+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
+      "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals",
+      "publishedAt": "2026-12-01T19:11:00Z"
+    },
+    {
+      "index": 47,
+      "headline": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+      "url": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
+      "publishedAt": "2026-12-02T12:01:43Z"
+    },
+    {
+      "index": 48,
+      "headline": "Fewer Americans Plan to Fly During Holidays as Prices Skyrocket",
+      "url": "https://www.today.com/video/how-to-navigate-travel-tuesday-2026-amid-skyrocketing-prices-274417733684",
+      "publishedAt": "2026-12-01T12:45:40+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-01T17:41:13Z"
+    },
+    {
+      "index": 50,
+      "headline": "Latest Oil Market News and Analysis for Dec. 3",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+      "publishedAt": "2026-12-02T23:03:31+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "publishedAt": "2026-12-01T22:56:25+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "Cerebras Stock Jumps 25%. A Shock Nvidia Deal Turns Threat into Ally. - Barron's",
+      "url": "https://www.barrons.com/articles/cerebras-stock-price-nvidia-amazon-df5b9e09",
+      "publishedAt": "2026-12-01T18:35:00Z"
+    }
+  ]
+}
