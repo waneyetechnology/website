@@ -1,0 +1,795 @@
+{
+  "analysis": {
+    "analysis_date": "December 03, 2026",
+    "analysis_time": "16:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Risk-off sentiment grips equities and crypto as Nvidia CEO Jensen Huang's contentious 11-hour Congressional testimony, DOJ subpoenas over Megaspeed chip diversion to China, and plans to restrict foreign buyers stall the tech rebound.",
+        "Bitcoin plunges toward $40,000 with fear gauges hitting post-FTX highs after urgent warnings from tech giants that AI threats could undermine digital security.",
+        "Safe-haven demand drives gold higher while BlackRock advises adding non-traditional portfolio diversifiers; US-Japan currency coordination supports a firmer yen.",
+        "Warren Buffett dies at 96, marking a historic leadership transition at Berkshire Hathaway under CEO Greg Abel amid otherwise record corporate stock buybacks.",
+        "Energy markets diverge sharply: US gasoline drops below $3.50 and the House passes an energy permitting bill, while European power spikes above €900 on low wind and gas stockpile drawdowns.",
+        "US labor signals remain subdued and noisy (76,000 private payrolls added; jobless claims decline flagged as potentially distorted), while Ford faces acute restructuring pressure from a 700,000+ vehicle recall and the closure of Cologne production."
+      ],
+      "market_sentiment_score": 36,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        13,
+        16,
+        17,
+        19,
+        23,
+        30,
+        32,
+        34,
+        35,
+        43,
+        44,
+        45,
+        46,
+        50,
+        51,
+        52,
+        58
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Semiconductors & AI Hardware",
+          "trend": "Bearish / Heightened Regulatory & Legal Pressure",
+          "implications": "DOJ subpoenas over Megaspeed, contradictory testimony between Nvidia's CEO and general counsel, and new restrictions on foreign chip buyers create near-term revenue headwinds and multiple compression across AI chipmakers.",
+          "headline_sources": [
+            5,
+            6,
+            21,
+            28,
+            30,
+            32,
+            42,
+            45,
+            50,
+            58
+          ]
+        },
+        {
+          "sector": "Cryptocurrency & Cybersecurity",
+          "trend": "Severe Crypto Sell-Off / Secular Cybersecurity Tailwind",
+          "implications": "Warnings from major tech firms on AI-enabled cyber threats triggered a Bitcoin rout toward $40,000 and highlighted breach risks (e.g., Monash IVF), accelerating enterprise urgency to upgrade security infrastructure.",
+          "headline_sources": [
+            1,
+            5,
+            16,
+            43,
+            49,
+            51,
+            52
+          ]
+        },
+        {
+          "sector": "Precious Metals & Safe Havens",
+          "trend": "Bullish Breakout",
+          "implications": "Flight from digital assets and tech volatility is fueling inflows into gold and silver, reinforcing institutional calls from BlackRock to broaden portfolio hedges.",
+          "headline_sources": [
+            1,
+            2,
+            47
+          ]
+        },
+        {
+          "sector": "Energy & Utilities",
+          "trend": "Regional Divergence (US Supply Easing vs. European Power Crunch)",
+          "implications": "Falling US fuel costs (<$3.50/gal) and the House energy permitting bill support US energy infrastructure and consumers, whereas European power spiking above €900 strains Eurozone industrial margins and boosts LNG/gas demand.",
+          "headline_sources": [
+            3,
+            34,
+            40,
+            44
+          ]
+        },
+        {
+          "sector": "Automotive",
+          "trend": "Legacy OEM Retrenchment vs. Emerging Market Expansion",
+          "implications": "Ford faces rising warranty and restructuring costs from a 700,000+ vehicle carbon monoxide recall and ending Cologne production, contrasting with aggressive new entrant volume targets in India.",
+          "headline_sources": [
+            8,
+            13,
+            20
+          ]
+        },
+        {
+          "sector": "Financials, Private Credit & Conglomerates",
+          "trend": "Mixed (Institutional Flows Resilient, Governance & Transition Focus)",
+          "implications": "Berkshire Hathaway enters the post-Buffett era under Greg Abel; meanwhile, wealth inflows are returning to private credit (Blue Owl), record corporate buybacks underpin equities, and fintech exits continue (Razorpay IPO), though Turkish bank regulation adds EM banking risk.",
+          "headline_sources": [
+            9,
+            17,
+            19,
+            23,
+            36,
+            39,
+            53,
+            55
+          ]
+        },
+        {
+          "sector": "Media, Healthcare & Consumer",
+          "trend": "AI Disruption & Structural Margin Pressure",
+          "implications": "AI search is eroding digital publisher economics (Business Insider 25% layoffs) and prompting retail safety rules (Amazon AI toys), while Trump's medical AI reimbursement roadmap creates a catalyst for healthcare AI; legacy retail (David Jones) and dairy commodities (whey) remain under pressure.",
+          "headline_sources": [
+            10,
+            14,
+            22,
+            25,
+            37,
+            38
+          ]
+        }
+      ],
+      "key_themes": [
+        "Escalating US export control enforcement and legal scrutiny on AI chip diversion to China",
+        "AI-driven digital security risks triggering crypto capitulation and urgent cybersecurity upgrades",
+        "Safe-haven rotation into gold, yen, and diversified defensive hedges",
+        "Historic leadership transition at Berkshire Hathaway following Warren Buffett's passing",
+        "Transatlantic energy divergence: US permitting reform and lower gasoline vs. European power crisis",
+        "Record stock buybacks cushioning equity markets despite softening US hiring and tech turbulence",
+        "Emerging market debt restructuring and FX defense (Venezuela PDVSA, Argentina peso, Guatemala, Turkey)"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        16,
+        17,
+        19,
+        23,
+        24,
+        25,
+        27,
+        30,
+        34,
+        35,
+        38,
+        43,
+        44,
+        45,
+        46,
+        51,
+        52,
+        57,
+        58
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Semiconductor Export Control & DOJ Enforcement Escalation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated single-stock exposure in high-multiple AI chipmakers and hedge semiconductor beta with puts or broader equal-weight tech allocations.",
+        "headline_sources": [
+          5,
+          6,
+          28,
+          30,
+          32,
+          42,
+          45,
+          50,
+          58
+        ]
+      },
+      {
+        "risk_factor": "AI-Enabled Cybersecurity Breaches & Crypto Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce leveraged digital asset exposure, avoid crypto-proxy equities during peak fear, and reallocate toward enterprise cybersecurity leaders.",
+        "headline_sources": [
+          16,
+          43,
+          49,
+          51,
+          52
+        ]
+      },
+      {
+        "risk_factor": "European Energy Price Shock & Gas Depletion",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Underweight energy-intensive European industrials and autos; hold exposure to US LNG exporters and diversified energy infrastructure.",
+        "headline_sources": [
+          13,
+          34,
+          40
+        ]
+      },
+      {
+        "risk_factor": "US Labor Market Deterioration Masked by Noisy Data",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Prioritize quality balance sheets with strong free cash flow and active buyback programs over cyclical consumer discretionary names.",
+        "headline_sources": [
+          4,
+          10,
+          23,
+          35
+        ]
+      },
+      {
+        "risk_factor": "Emerging Market FX & Regulatory Volatility",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Limit unhedged exposure to Argentine peso assets and Turkish banks; maintain selective EM positioning focused on sovereign/corporate restructuring catalysts.",
+        "headline_sources": [
+          9,
+          24,
+          27,
+          57
+        ]
+      },
+      {
+        "risk_factor": "Legacy Auto Warranty, Recall & Restructuring Drag",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid legacy OEMs facing simultaneous safety recalls and European capacity shutdowns until restructuring charges stabilize.",
+        "headline_sources": [
+          8,
+          13
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate enterprise cybersecurity leaders benefiting from urgent AI security upgrade mandates.",
+          "rationale": "Tech giants' urgent warnings over AI digital security threats and active corporate breaches (e.g., Monash IVF) create non-discretionary enterprise spending tailwinds.",
+          "tickers": [
+            "PANW",
+            "CRWD",
+            "ZS",
+            "FTNT",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            16,
+            49,
+            52
+          ]
+        },
+        {
+          "recommendation": "Add exposure to US energy infrastructure and LNG exporters poised to benefit from US permitting reform and European gas demand.",
+          "rationale": "The House energy permitting bill lowers project development friction domestically, while European power topping €900 accelerates winter gas stockpile drawdowns.",
+          "tickers": [
+            "LNG",
+            "XLE",
+            "AMLP",
+            "KMI"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            34,
+            40,
+            44
+          ]
+        },
+        {
+          "recommendation": "Selectively position in medical AI and healthcare technology beneficiaries of federal reimbursement clarity.",
+          "rationale": "Trump's roadmap to paying for medical AI removes a core commercial bottleneck for clinical AI adoption and revenue visibility.",
+          "tickers": [
+            "ISRG",
+            "GEHC",
+            "VEEV",
+            "XLV"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            38
+          ]
+        },
+        {
+          "recommendation": "Target high-cash-flow US large caps with robust buyback yields and alternative asset managers capturing private credit inflows.",
+          "rationale": "Record stock buybacks provide technical price support during tech drawdowns, while returning wealth-channel inflows strengthen private credit fee earnings.",
+          "tickers": [
+            "PKW",
+            "OWL",
+            "APO",
+            "ARES"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            23,
+            55
+          ]
+        },
+        {
+          "recommendation": "Monitor Berkshire Hathaway for any knee-jerk post-Buffett sentiment pullback as a long-term accumulation opportunity.",
+          "rationale": "Succession to Greg Abel has been well-telegraphed and Berkshire's diversified cash-generating subsidiaries and fortress balance sheet remain intact.",
+          "tickers": [
+            "BRK.B"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            17,
+            19,
+            39
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Increase allocations to physical gold, precious metals, and yen-hedged safe havens.",
+          "rationale": "Gold is breaking higher on crypto capitulation and equity risk aversion, while US-Japan currency coordination puts a floor under yen strength.",
+          "tickers": [
+            "GLD",
+            "IAU",
+            "SLV",
+            "FXY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            2,
+            46,
+            47
+          ]
+        },
+        {
+          "recommendation": "Trim overweight exposure to Nvidia and high-beta crypto proxies pending DOJ subpoena clarity and Bitcoin stabilization.",
+          "rationale": "Contradictory Congressional testimony, DOJ subpoenas, and foreign buyer curbs elevate headline risk for Nvidia, while Bitcoin testing $40,000 threatens further liquidations.",
+          "tickers": [
+            "NVDA",
+            "SMH",
+            "IBIT",
+            "COIN",
+            "MSTR"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            5,
+            28,
+            30,
+            43,
+            45,
+            50,
+            51,
+            52,
+            58
+          ]
+        },
+        {
+          "recommendation": "Reduce exposure to legacy US/European automakers and ad-dependent digital media.",
+          "rationale": "Ford's 700,000+ vehicle recall and Cologne plant closure signal deepening legacy auto stress, while AI search is structurally impairing digital media traffic and margins.",
+          "tickers": [
+            "F",
+            "CARZ"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            8,
+            13,
+            25
+          ]
+        },
+        {
+          "recommendation": "Broaden portfolio diversifiers beyond traditional stock-bond splits.",
+          "rationale": "Aligned with BlackRock's guidance, combining gold, short-duration Treasuries, and low-correlation private credit/managed futures improves resilience against correlated tech and crypto drawdowns.",
+          "tickers": [
+            "SGOV",
+            "DBMF",
+            "GLD"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            1,
+            2,
+            55
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Volatile and defensively skewed over the next 1-3 months. Near-term equity direction hinges on fallout from Nvidia's DOJ subpoena and export-control restrictions, Bitcoin's defense of the $40,000 psychological level, and winter European energy spikes, partially cushioned by historical December seasonality and record corporate buybacks.",
+      "long_term": "Constructively selective over 6-12 months. US energy permitting reform, moderating domestic fuel prices, medical AI reimbursement frameworks, and sustained enterprise cybersecurity and AI capital spending support earnings growth, though tighter export controls and AI disruption will widen dispersion between winners and laggards.",
+      "key_catalysts": [
+        "DOJ investigation developments and formal US export-control actions involving Nvidia and Megaspeed",
+        "Bitcoin price action around $40,000 and potential institutional/retail deleveraging",
+        "Presidential signature and implementation of the US energy permitting bill",
+        "Berkshire Hathaway capital allocation and governance commentary from CEO Greg Abel",
+        "US nonfarm payrolls and revised unemployment claims clarifying true labor market health",
+        "European winter weather, wind generation, and natural gas storage levels",
+        "Venezuela PDVSA commercial debt review by Kroll and Razorpay IPO pricing"
+      ],
+      "watch_list": [
+        "NVDA legal filings, foreign buyer restriction scope, and SOX semiconductor index support",
+        "Bitcoin $40,000 technical floor and crypto fear/greed sentiment gauges",
+        "Spot gold (XAU/USD) momentum and USD/JPY following US-Japan FX coordination",
+        "European baseload power prices (€/MWh) and TTF natural gas inventories",
+        "US retail gasoline prices (<$3.50/gal) and crude oil inventory trends",
+        "US labor indicators (continuing claims, private payrolls) and corporate buyback execution pace",
+        "Emerging market FX stress indicators (Argentine peso, Turkish bank liquidity rules)"
+      ],
+      "headline_sources": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        17,
+        18,
+        23,
+        27,
+        30,
+        34,
+        35,
+        36,
+        38,
+        40,
+        44,
+        45,
+        46,
+        51,
+        57,
+        58
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Gold Jumps as Bitcoin Rout Spurs Rush to Safe-Haven Assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+      "publishedAt": "2026-12-03T00:13:25+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Blackrock Urges ‘Diverse Set of Diversifiers’ for Portfolios",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/blackrock-says-no-one-hedge-works-for-portfolios-now-video",
+      "publishedAt": "2026-12-03T13:44:58+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Gas prices fall below $3.50 for the first time since early days of Iran war",
+      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+      "publishedAt": "2026-12-01T20:42:16+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "US Initial Jobless Claims Fall, But They May Be 'Junk'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
+      "publishedAt": "2026-12-03T14:45:53+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "S&P 500 Slips as Huang Testifies in Congress, Crypto Fear Mounts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+      "publishedAt": "2026-12-03T12:47:28+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "'I did not believe Megaspeed was diverting chips to China'",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+      "publishedAt": "2026-12-03T03:42:00Z"
+    },
+    {
+      "index": 7,
+      "headline": "Lakshmi Venu urges Madras HC to restrain her father Venu Srinivasan from alienating ₹1,000 crore worth properties",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/lakshmi-venu-urges-madras-hc-to-restrain-her-father-venu-srinivasan-from-alienating-1000-crore-worth-properties/article71768445.ece",
+      "publishedAt": "2026-12-03T03:45:19Z"
+    },
+    {
+      "index": 8,
+      "headline": "Ford recalls over 700,000 vehicles over lethal carbon monoxide risk - ClickOnDetroit | WDIV Local 4",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/02/ford-recalls-over-700000-vehicles-over-lethal-carbon-monoxide-risk/",
+      "publishedAt": "2026-12-02T13:29:38Z"
+    },
+    {
+      "index": 9,
+      "headline": "Turkey to Drop Immunity for Banks Handling Fund Liquidations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkey-to-drop-immunity-for-banks-handling-fund-liquidations",
+      "publishedAt": "2026-12-03T13:32:13+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "David Jones collapse: Even more store closures to add to job losses, with another seven set to go",
+      "url": "https://thewest.com.au/business/retail/david-jones-collapse-even-more-store-closures-to-add-to-job-losses-with-another-seven-set-to-go--c-23247598",
+      "publishedAt": "2026-12-03T03:47:00Z"
+    },
+    {
+      "index": 11,
+      "headline": "Jensen Huang's Latest Ride Shows His Taste for Very Fancy Cars - Business Insider",
+      "url": "https://www.businessinsider.com/jensen-huang-fancy-cars-mercedes-maybach-2026-12#article",
+      "publishedAt": "2026-12-02T10:39:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Job hunting? Employers prefer critical-thinking skills to AI chops - NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+      "publishedAt": "2026-12-02T10:00:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Germany: Ford to end vehicle production in Cologne - DW.com",
+      "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
+      "publishedAt": "2026-12-02T11:37:30Z"
+    },
+    {
+      "index": 14,
+      "headline": "Whey Prices Plunge as Companies Turn to Protein Alternatives",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/whey-prices-plunge-as-companies-turn-to-protein-alternatives",
+      "publishedAt": "2026-12-03T14:18:15+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "ETFs to Watch: Magnificent 7 Minus Tesla and Betting on Venezuela",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/etfs-to-watch-magnificent-7-minus-tesla-and-betting-on-venezuela",
+      "publishedAt": "2026-12-03T14:31:56+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "publishedAt": "2026-12-03T08:34:51+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html",
+      "publishedAt": "2026-12-02T14:00:18Z"
+    },
+    {
+      "index": 18,
+      "headline": "Wall Street just got a December start that's 11 for 11: Chart of the Day - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html",
+      "publishedAt": "2026-12-02T11:00:00Z"
+    },
+    {
+      "index": 19,
+      "headline": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "publishedAt": "2026-12-01T23:05:09+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "India’s Newest Carmaker Targets 100,000 Sales in First Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/newest-india-carmaker-eyes-100-000-unit-goal-in-first-full-year",
+      "publishedAt": "2026-12-03T14:50:13+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "What the embattled Nvidia CEO plans to tell senators ",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+      "publishedAt": "2026-12-03T03:12:04+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Amazon Pulls Some AI Toys After NBC Report on Safety Concerns",
+      "url": "https://www.today.com/video/amazon-pulls-some-ai-toys-after-nbc-report-on-safety-concerns-274573381650",
+      "publishedAt": "2026-12-03T13:12:51+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Stock Buybacks Soar to Records Even as Cash Heads to AI Spending",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-buybacks-soar-to-records-even-as-cash-heads-to-ai-spending",
+      "publishedAt": "2026-12-03T13:55:49+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Debt-Shy Guatemala Urged to Spend Its Way to Investment Grade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
+      "publishedAt": "2026-12-03T14:42:19+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Business Insider to Cut 25% of Staff as AI Search Forces a Fight for Survival",
+      "url": "https://finance.biggo.com/news/e79cfbf9-c1c8-4cfb-97aa-37f1e6a884e4",
+      "publishedAt": "2026-12-03T03:55:00Z"
+    },
+    {
+      "index": 26,
+      "headline": "CAAP Expresses Interest in Operating Zambia’s Main Airport",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/caap-expresses-interest-in-operating-zambia-s-main-aiport",
+      "publishedAt": "2026-12-03T15:20:51+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Kroll Hired by Venezuela’s PDVSA to Review Commercial Debt",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/kroll-hired-by-venezuela-s-pdvsa-to-review-commercial-debt",
+      "publishedAt": "2026-12-03T15:14:17+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+      "publishedAt": "2026-12-02T17:22:57+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Defence challenges link between Mondlane’s speeches and border unrest",
+      "url": "https://www.zitamar.com/defence-challenges-link-between-mondlanes-speeches-and-border-unrest/",
+      "publishedAt": "2026-12-03T15:47:12.000000Z"
+    },
+    {
+      "index": 30,
+      "headline": "Nvidia to restrict foreign chip buyers, as Anthropic CEO calls for export controls ",
+      "url": "https://www.nbcnews.com/business/business-news/nvidia-foreign-chip-buyers-anthropic-export-controls-rcna611995",
+      "publishedAt": "2026-11-30T16:14:27+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
+      "publishedAt": "2026-12-03T13:52:35+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+      "publishedAt": "2026-12-01T10:00:42+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Insurance’s AI Blind Spot: Lessons from College Football Replay",
+      "url": "https://iireporter.com/insurances-ai-blind-spot-lessons-from-college-football-replay/",
+      "publishedAt": "2026-12-03T15:35:38.000000Z"
+    },
+    {
+      "index": 34,
+      "headline": "European Power Tops €900 as Lack of Wind Draws on Gas Stockpiles",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles",
+      "publishedAt": "2026-12-03T11:54:25+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Private companies added 76,000 jobs in November, close to expectations - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZTOTF1MWRsOThGOFRhM0ZHSC1zb1ZyU3R6ZlNHY3E4bV90NTk5akdtOTBYa2JpcDFQcHVoamJNQW5ISTc5R1hmeTJBQVFCRUFNNEVxLW42NDlCSlBYNXpXekN2YTlUUDdpb2dnSVg2Y3dSR0F0UGhHMXJaOHd0dUJkcTlIS2x4bF9ucDlDZTAwak41OE45U0F3NVcyWmREMXp3Q0M5NznSAa4BQVVfeXFMTklSdVA0aWZwYXNDWDJhZ2NHNFgwUXBfeDg5S3dZVFZTMEVmSDg3ZDZfVXdJMnVocnFZZF94QmhqSGk2dTF0d0twR0pCb3p1dUJMei0yN0JtSWk0QmhObDlEd28yVG1CcDRjWVc3RkhjSmZNVHBJSzdOWFhlRm5hZXZ3YWpRcmdKYkFvNmpxVWlmNHhrY3prOWVlZTVUTFR5a3ZnZGpmUDFNYjlkZXNR?oc=5",
+      "publishedAt": "2026-12-02T13:15:01Z"
+    },
+    {
+      "index": 36,
+      "headline": "Razorpay IPO: Tiger, Ribbit, Matrix, GIC among investors selling shares; founders to offload 60 lakh shares each",
+      "url": "https://www.moneycontrol.com/technology/razorpay-ipo-tiger-ribbit-matrix-gic-among-investors-selling-shares-founders-to-offload-60-lakh-shares-each-article-14094553.html",
+      "publishedAt": "2026-12-03T03:42:15Z"
+    },
+    {
+      "index": 37,
+      "headline": "Amazon announces new rules on AI toys after NBC News investigation",
+      "url": "https://www.nbcnews.com/nightly-news/video/amazon-announces-new-rules-on-ai-toys-after-nbc-news-investigation-274543685845",
+      "publishedAt": "2026-12-02T23:52:41+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Trump's roadmap to paying for medical AI - Axios",
+      "url": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
+      "publishedAt": "2026-12-02T11:18:46Z"
+    },
+    {
+      "index": 39,
+      "headline": "Business titans and world leaders pay tribute to Buffett’s ‘wisdom, kindness, and integrity’",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+      "publishedAt": "2026-12-02T01:25:26+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Latest Oil Market News and Analysis for Dec. 3",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+      "publishedAt": "2026-12-02T23:03:31+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Best Holiday Decoration Sales to Deck Your Halls and Save Money",
+      "url": "https://www.today.com/video/best-holiday-decoration-sales-to-deck-the-halls-of-your-home-274571845718",
+      "publishedAt": "2026-12-03T12:49:35+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Jensen Huang testifies again as the Nvidia saga snowballs",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "publishedAt": "2026-12-03T10:00:41+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Stocks Fall as AI Risk Warnings Spur Bitcoin Rout: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-02T22:03:46+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "publishedAt": "2026-12-01T22:56:25+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "DOJ served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang",
+      "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+      "publishedAt": "2026-12-02T04:41:56+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Yen Holds Gains After Japan, US Vow Coordination on Currencies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
+      "publishedAt": "2026-12-03T03:33:39+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-3-december-thursday-check-24k-22k-gold-999-silver-rates-in-delhi-mumbai-and-kolkata-11796268272630.html",
+      "publishedAt": "2026-12-03T03:57:42Z"
+    },
+    {
+      "index": 48,
+      "headline": "AI users as satisfied with life as general public, Anthropic study says",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says",
+      "publishedAt": "2026-12-03T03:56:15Z"
+    },
+    {
+      "index": 49,
+      "headline": "Monash IVF Halts Trading After Disclosing 'Material' Data Breach",
+      "url": "https://finance.biggo.com/news/ba950780-b39f-4fed-b128-aa1514bdc7c9",
+      "publishedAt": "2026-12-03T03:35:00Z"
+    },
+    {
+      "index": 50,
+      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "publishedAt": "2026-12-02T10:11:12Z"
+    },
+    {
+      "index": 51,
+      "headline": "Bitcoin Fear Gauge Hits Post-FTX High as Traders Eye $40,000",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-fear-gauge-hits-post-ftx-high-as-traders-eye-40-000",
+      "publishedAt": "2026-12-03T13:31:49+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "Crypto prices plunge on concerns that AI could undermine digital security",
+      "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+      "publishedAt": "2026-12-03T15:35:03.000000Z"
+    },
+    {
+      "index": 53,
+      "headline": "Razorpay IPO: Tiger, Ribbit, Matrix, GIC among investors selling shares; founders to offload 60 lakh shares each",
+      "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/technology/razorpay-ipo-tiger-ribbit-matrix-gic-among-investors-selling-shares-founders-to-offload-60-lakh-shares-each-article-14094553.html",
+      "publishedAt": "2026-12-03T03:42:15Z"
+    },
+    {
+      "index": 54,
+      "headline": "How Lush Bath Bombs Are Made From Start to Finish",
+      "url": "https://www.today.com/video/lush-shares-exclusive-tour-of-their-bath-bombs-lab-274577989785",
+      "publishedAt": "2026-12-03T14:44:18+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
+      "publishedAt": "2026-12-03T15:00:00+00:00"
+    },
+    {
+      "index": 56,
+      "headline": "E and V dropped; gains S+ Shift, BLIS, RCTA, 360",
+      "url": "https://paultan.org/2026/12/03/2027-honda-civic-in-malaysia-e-and-v-dropped-gains-s-shift-blis-rcta-360-degree-cam-fr-rm149900/",
+      "publishedAt": "2026-12-03T03:39:06Z"
+    },
+    {
+      "index": 57,
+      "headline": "Argentina: Milei refuerza defensa del peso ante presión del dólar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-milei-refuerza-defensa-del-peso-ante-presion-del-dolar-mx7q9eso",
+      "publishedAt": "2026-12-03T15:46:38+00:00"
+    },
+    {
+      "index": 58,
+      "headline": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony - WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026",
+      "publishedAt": "2026-12-02T10:54:00Z"
+    }
+  ]
+}
