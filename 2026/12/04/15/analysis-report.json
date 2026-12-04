@@ -1,0 +1,822 @@
+{
+  "analysis": {
+    "analysis_date": "December 04, 2026",
+    "analysis_time": "15:04",
+    "executive_summary": {
+      "key_highlights": [
+        "US equities slid while Treasuries rallied after a surprise drop in payrolls and surging November layoff plans led traders to pare Federal Reserve rate-hike bets.",
+        "Fears that advanced AI could compromise digital encryption sparked a broad crypto selloff, dragging Bitcoin down and prompting urgent security upgrade warnings from major tech firms.",
+        "Nvidia faces intensifying legal and regulatory overhang following DOJ subpoenas linked to Megaspeed and a contentious Senate hearing where lawmakers said its top lawyer contradicted CEO Jensen Huang.",
+        "Global equity performance diverged sharply: the defensive FTSE 100 hit a record high, South Korea's SK Hynix topped 1,000 trillion won in market cap, and Anthropic surged 47% in six days ahead of its Nasdaq debut.",
+        "Warren Buffett's passing at 96 marks a generational transition for Berkshire Hathaway and global value investing.",
+        "Inflation pressures eased as US gas fell below $3.50 and the House passed energy-permitting reform, while China's PBOC injected net 300 billion yuan and India's RBI liberalized foreign corporate bond access."
+      ],
+      "market_sentiment_score": 38,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        12,
+        15,
+        16,
+        17,
+        23,
+        24,
+        25,
+        28,
+        29,
+        36,
+        37,
+        42,
+        43,
+        44,
+        45,
+        47,
+        55,
+        57,
+        59
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "Sharp divergence between US AI mega-cap pressure (Nvidia legal/Senate scrutiny, OpenAI revenue concerns, GPU efficiency cuts from 8 to 4 B200s) and surging momentum in Anthropic and Korean memory leaders SK Hynix and Samsung.",
+          "implications": "Valuation and governance risks in concentrated US AI hardware leaders are driving capital rotation toward Asian memory suppliers and emerging frontier-model platforms.",
+          "headline_sources": [
+            6,
+            7,
+            8,
+            9,
+            11,
+            16,
+            23,
+            35,
+            37,
+            43,
+            57
+          ]
+        },
+        {
+          "sector": "Cybersecurity & Digital Assets",
+          "trend": "Cryptocurrencies tumbled on fears AI could crack encryption, while tech giants urged immediate security upgrades and South Korea's KEPCO traced a 650,000-record breach to internal lookup flaws.",
+          "implications": "Elevated security risk premiums are weighing heavily on speculative digital assets while accelerating enterprise spending on AI-resilient and post-quantum cybersecurity.",
+          "headline_sources": [
+            4,
+            12,
+            27,
+            30,
+            43,
+            44
+          ]
+        },
+        {
+          "sector": "Financials & Fixed Income",
+          "trend": "US Treasuries rallied as soft jobs data sidelined Fed hikes; Icahn bondholders organized amid debt distress, UBS upgraded Goldman Sachs post-AI rout, and India/China enacted supportive bond and liquidity policies.",
+          "implications": "Lower yields favor duration and high-grade fixed income, while distressed US credit faces restructuring and Asian financial markets gain from easier liquidity and foreign inflows.",
+          "headline_sources": [
+            2,
+            15,
+            17,
+            21,
+            22,
+            25,
+            28,
+            40,
+            45,
+            46,
+            47,
+            55
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "US gasoline dropped below $3.50 alongside House passage of energy-permitting reform; gold stabilized on falling yields, while Brazilian rains and Malaysian storage bottlenecks disrupted coffee and palm oil.",
+          "implications": "Cheaper fuel and faster US energy buildout ease macro inflation, whereas localized weather and logistics constraints create price upside in agricultural commodities.",
+          "headline_sources": [
+            10,
+            20,
+            26,
+            36,
+            39,
+            42,
+            56,
+            58,
+            59
+          ]
+        },
+        {
+          "sector": "Consumer, Industrials & Autos",
+          "trend": "Hershey struck a $2.8B deal for protein-bar maker Built, GM patented winter EV battery/range tech, Levi's closed a Cape Town plant citing Shein/Temu competition, and Amazon warned of NYC delivery-bill job cuts.",
+          "implications": "Scale, brand M&A, and EV innovation offer margin resilience, while ultra-low-cost e-commerce and municipal labor mandates pressure traditional apparel and logistics operators.",
+          "headline_sources": [
+            3,
+            5,
+            48,
+            52,
+            53,
+            60
+          ]
+        }
+      ],
+      "key_themes": [
+        "Cooling US labor market (payrolls miss, rising layoffs, lagging real wages) halting Fed rate-hike expectations",
+        "AI-driven cryptographic vulnerabilities triggering crypto liquidation and an urgent enterprise cybersecurity cycle",
+        "Escalating legal and congressional scrutiny on Nvidia juxtaposed with broadening global AI leadership (Anthropic, SK Hynix, Samsung)",
+        "Defensive and geographic rotation toward US Treasuries, gold, the record-high FTSE 100, and policy-supported Asian markets",
+        "Emerging-market policy divergence: capital-friendly reforms in India and China versus a proposed 40% investor tax in Colombia",
+        "Historic leadership transition in US value investing following Warren Buffett's death"
+      ],
+      "headline_sources": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        15,
+        16,
+        18,
+        20,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        32,
+        35,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        52,
+        55,
+        57,
+        59,
+        60
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI-Driven Cryptographic & Cybersecurity Shock",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim speculative crypto holdings, rotate into enterprise cybersecurity providers, and evaluate portfolio exposure to operational IT disruptions.",
+        "headline_sources": [
+          4,
+          12,
+          27,
+          30,
+          43,
+          44,
+          53
+        ]
+      },
+      {
+        "risk_factor": "US Labor Market Deterioration & Stagflationary Squeeze",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Add duration in US Treasuries and overweight cash-generative defensive equities as hiring stalls and real wages lag inflation.",
+        "headline_sources": [
+          9,
+          15,
+          25,
+          28,
+          29,
+          33,
+          36,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Nvidia Legal, Regulatory & AI Monetization Overhang",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Reduce single-stock concentration in Nvidia and diversify AI exposure across memory semiconductors, diversified cloud, and security software.",
+        "headline_sources": [
+          7,
+          8,
+          9,
+          11,
+          23,
+          35,
+          37,
+          43,
+          57
+        ]
+      },
+      {
+        "risk_factor": "Short-Covering Bear-Market Trap",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid chasing sharp intraday technical rebounds driven by short covering; deploy capital gradually with strict risk limits.",
+        "headline_sources": [
+          13,
+          15,
+          43
+        ]
+      },
+      {
+        "risk_factor": "Corporate Credit Distress & Abrupt Sovereign Tax Shifts",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid leveraged distressed issuers (e.g., Icahn debt) and jurisdictions proposing retroactive or punitive investor taxes such as Colombia; monitor UK cross-border tax challenges.",
+        "headline_sources": [
+          18,
+          22,
+          40,
+          54
+        ]
+      },
+      {
+        "risk_factor": "Soft Commodity & Energy Supply Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Monitor packaged-food margin exposure to Brazilian coffee rains and Malaysian palm oil mill halts alongside ongoing Middle East oil risks.",
+        "headline_sources": [
+          10,
+          26,
+          42,
+          58
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate enterprise cybersecurity and zero-trust software leaders",
+          "rationale": "Urgent warnings from tech giants over AI threats to encryption, paired with high-profile breaches, point to a durable acceleration in corporate security budgets.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "FTNT",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            4,
+            12,
+            27,
+            30,
+            43,
+            44
+          ]
+        },
+        {
+          "recommendation": "Broaden AI hardware exposure into Asian memory semiconductors",
+          "rationale": "SK Hynix surpassing 1,000 trillion won and Samsung reclaiming 210,000 won underscore resilient memory demand even as US GPU leaders face regulatory and efficiency headwinds.",
+          "tickers": [
+            "000660.KS",
+            "005930.KS",
+            "MU",
+            "EWY"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            6,
+            16,
+            35
+          ]
+        },
+        {
+          "recommendation": "Buy US energy infrastructure and selectively accumulate dislocated investment banks",
+          "rationale": "House passage of energy-permitting reform lowers project hurdles, while UBS highlights attractive risk/reward in Goldman Sachs following the AI-driven equity pullback.",
+          "tickers": [
+            "XLE",
+            "KMI",
+            "GS"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            46,
+            59
+          ]
+        },
+        {
+          "recommendation": "Allocate selectively to Indian credit/equities and liquidity-backed Chinese assets",
+          "rationale": "RBI's removal of the 15% FPI/NRI corporate bond cap, new Indian bank bond approvals, and PBOC's net 300B yuan liquidity injection provide strong policy tailwinds.",
+          "tickers": [
+            "INDA",
+            "INDY",
+            "FXI"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            45,
+            47,
+            55
+          ]
+        },
+        {
+          "recommendation": "Build a selective long-term position in GM on EV cold-weather innovation",
+          "rationale": "GM's new patent targeting winter EV performance addresses a key adoption bottleneck and enhances its competitive moat.",
+          "tickers": [
+            "GM"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            3
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Increase allocation to intermediate- and long-duration US Treasuries",
+          "rationale": "Weak US payrolls, rising corporate layoff plans, and retreating Fed rate-hike bets support bond prices and hedge equity drawdown risk.",
+          "tickers": [
+            "IEF",
+            "TLT",
+            "SHY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            15,
+            25,
+            28,
+            29,
+            36
+          ]
+        },
+        {
+          "recommendation": "Tilt equity portfolios toward UK defensives and US consumer staples",
+          "rationale": "The FTSE 100's record high confirms institutional appetite for defensive dividend markets, while Hershey's $2.8B Built acquisition highlights staples' balance-sheet strength.",
+          "tickers": [
+            "EWU",
+            "XLP",
+            "HSY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            24,
+            52
+          ]
+        },
+        {
+          "recommendation": "Maintain a core gold allocation as a macro and yield hedge",
+          "rationale": "Gold is holding gains as Treasury yields decline on weak US jobs data, offering effective portfolio insurance against tech and crypto volatility.",
+          "tickers": [
+            "GLD",
+            "IAU"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            20,
+            36,
+            56
+          ]
+        },
+        {
+          "recommendation": "Trim Nvidia, speculative crypto, and distressed high-yield credit exposure",
+          "rationale": "DOJ subpoenas and contradicted Senate testimony cloud Nvidia's near-term multiple, AI encryption fears pressure crypto, and Icahn debt stress flags credit fragility.",
+          "tickers": [
+            "NVDA",
+            "BTC-USD",
+            "IEP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            7,
+            8,
+            12,
+            23,
+            40,
+            43,
+            57
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious and volatile over the next 1-3 months. Weak US hiring, Nvidia's legal and congressional overhang, AI-driven crypto security fears, and fragile short-covering bounces point to choppy US equities, favoring Treasuries, gold, and defensive markets like the FTSE 100.",
+      "long_term": "Constructively selective over 6-12 months. Disinflation from sub-$3.50 gasoline, US energy-permitting deregulation, AI-driven productivity gains, and supportive liquidity and capital-market reforms in China, India, and Japan should underpin a broader global recovery once labor and security risks stabilize.",
+      "key_catalysts": [
+        "Upcoming Federal Reserve rate decision and policy guidance following soft payrolls",
+        "Anthropic's Nasdaq inclusion and broader AI sector valuation repricing",
+        "DOJ subpoena developments and Senate follow-up regarding Nvidia and Megaspeed",
+        "Presidential action on the House-passed US energy-permitting bill",
+        "Berkshire Hathaway leadership and capital-allocation transition following Warren Buffett's passing",
+        "Industry-wide cybersecurity standard upgrades addressing AI encryption threats"
+      ],
+      "watch_list": [
+        "US unemployment rate, Challenger layoff reports, and real wage growth versus inflation",
+        "US 10-year Treasury yields and Fed funds futures pricing",
+        "NVDA legal disclosures and enterprise B200 GPU demand elasticity",
+        "Bitcoin price stability and post-quantum cybersecurity advisories",
+        "BRK-B trading volatility and institutional flows post-Buffett",
+        "Arabica coffee, palm oil, crude oil, and gold price movements",
+        "Foreign capital inflows into Indian corporate/bank bonds and Colombia's 40% tax proposal"
+      ],
+      "headline_sources": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        18,
+        20,
+        24,
+        25,
+        26,
+        28,
+        29,
+        32,
+        33,
+        35,
+        36,
+        38,
+        41,
+        42,
+        44,
+        45,
+        47,
+        50,
+        55,
+        57,
+        58,
+        59
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Open letter calls for Canada to allow startups to crowdfund up to $5 million",
+      "url": "https://betakit.com/open-letter-calls-for-canada-to-allow-startups-to-crowdfund-up-to-5-million/",
+      "publishedAt": "2026-12-04T14:54:17.000000Z"
+    },
+    {
+      "index": 2,
+      "headline": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "publishedAt": "2026-12-01T23:05:09+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "GM's new patent could solve the biggest problem for EVs in winter - USA Today",
+      "url": "https://www.usatoday.com/story/cars/news/2026/12/03/general-motors-new-patent-electric-vehicle-driving-range/93055870007/",
+      "publishedAt": "2026-12-03T11:07:00Z"
+    },
+    {
+      "index": 4,
+      "headline": "Crypto prices plunge over concerns that AI could undermine digital security",
+      "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+      "publishedAt": "2026-12-03T15:35:03+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Shein and Temu are why Levi’s plant in Cape Town is closing, says Sactwu",
+      "url": "https://www.businessday.co.za/news/2026-12-04-sactwu-blames-shein-and-temu-for-levis-plant-shutdown/",
+      "publishedAt": "2026-12-04T03:00:00Z"
+    },
+    {
+      "index": 6,
+      "headline": "Anthropic Surges 47% in Six Days, Recoups $500 Billion in Lost Value; Set to Join Nasdaq",
+      "url": "https://finance.biggo.com/news/93129926-8fb1-4fb6-b7c9-64d66b453b89",
+      "publishedAt": "2026-12-04T02:36:00Z"
+    },
+    {
+      "index": 7,
+      "headline": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+      "publishedAt": "2026-12-03T22:50:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+      "publishedAt": "2026-12-02T17:22:57+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Stocks Slip on OpenAI Revenue Worries, Payrolls Estimates Miss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "publishedAt": "2026-12-04T12:26:06+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland",
+      "publishedAt": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "What the embattled Nvidia CEO plans to tell senators ",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+      "publishedAt": "2026-12-03T03:12:04+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto — Live Updates - WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026",
+      "publishedAt": "2026-12-03T11:33:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "publishedAt": "2026-12-04T13:40:11+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "The Onion takes over sponsorship of college football’s Holiday Bowl",
+      "url": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
+      "publishedAt": "2026-12-03T21:43:38+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Stocks Slide, Treasuries Climb on Weak Jobs Data: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-03T22:25:57+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "South Korea's SK Hynix Tops 1,000 Trillion Won in Intraday Market Cap; Samsung Electronics Also Reclaims 210,000 Won Level",
+      "url": "https://finance.biggo.com/news/33da4678-ab2e-4bd2-bff1-3a44c45a7ad7",
+      "publishedAt": "2026-12-04T02:35:00Z"
+    },
+    {
+      "index": 17,
+      "headline": "Business titans and world leaders pay tribute to Buffett’s ‘wisdom, kindness, and integrity’",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+      "publishedAt": "2026-12-02T01:25:26+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Colombia Woos Investors Then Proposes to Hit Them With 40% Tax",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax",
+      "publishedAt": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Best Holiday Decoration Sales to Deck Your Halls and Save Money",
+      "url": "https://www.today.com/video/best-holiday-decoration-sales-to-deck-the-halls-of-your-home-274571845718",
+      "publishedAt": "2026-12-03T12:49:35+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+      "publishedAt": "2026-12-03T11:01:50Z"
+    },
+    {
+      "index": 21,
+      "headline": "Brookfield Nears Deal for Stake in Gulf Eyewear Retailer Eyewa",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa",
+      "publishedAt": "2026-12-04T13:14:27+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Brookfield Faces UK Tax Challenge Over Inter-Company Loans",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-faces-uk-tax-challenge-over-inter-company-loans",
+      "publishedAt": "2026-12-04T08:19:38+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Jensen Huang’s testimony leaves Washington with more questions than answers",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "publishedAt": "2026-12-03T10:00:41+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+      "publishedAt": "2026-12-04T08:11:02+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
+      "publishedAt": "2026-12-04T13:40:04+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Malaysia Says Some Palm Oil Mills Halted as Storage Runs Out",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/malaysia-says-some-palm-oil-mills-halted-as-storage-runs-out",
+      "publishedAt": "2026-12-04T13:11:54+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "What a cybersecurity expert is doing to prepare for a digital doomsday - The Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/12/03/what-cybersecurity-expert-is-doing-prepare-digital-doomsday/",
+      "publishedAt": "2026-12-03T14:02:45Z"
+    },
+    {
+      "index": 28,
+      "headline": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
+      "publishedAt": "2026-12-04T14:56:23+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "U.S. Employer Layoff Plans Surged in November, Challenger Says - WSJ",
+      "url": "https://www.wsj.com/economy/jobs/u-s-employer-layoff-plans-surged-in-november-challenger-says-700959f9",
+      "publishedAt": "2026-12-03T11:08:00Z"
+    },
+    {
+      "index": 30,
+      "headline": "South Korea's Korea Electric Power Corporation traces leak of 650,000 customer records to call center 'quick lookup' feature, exposing gaps in triple",
+      "url": "https://finance.biggo.com/news/73feb389-44e2-4515-88df-b3176b01dfea",
+      "publishedAt": "2026-12-04T02:35:00Z"
+    },
+    {
+      "index": 31,
+      "headline": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
+      "url": "https://www.today.com/video/it-s-not-too-late-to-save-on-holiday-gifts-where-to-find-deals-274650181649",
+      "publishedAt": "2026-12-04T13:21:12+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Oriented Economy via \"Strong and Prosperous Japan\" Investment Framework — BigGo Finance",
+      "url": "https://finance.biggo.com/news/89df748b-0e72-45e0-8a72-5b7c7651c2db",
+      "publishedAt": "2026-12-04T02:36:00Z"
+    },
+    {
+      "index": 33,
+      "headline": "Unemployment Rate Is What Matters to Economist Dutta",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/unemployment-rate-is-what-matters-to-economist-dutta-video",
+      "publishedAt": "2026-12-04T14:03:00+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "How Lush Bath Bombs Are Made From Start to Finish",
+      "url": "https://www.today.com/video/lush-shares-exclusive-tour-of-their-bath-bombs-lab-274577989785",
+      "publishedAt": "2026-12-03T14:44:18+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Parameter 'Ergo,' Cutting B200 GPUs From 8 to 4 — BigGo Finance",
+      "url": "https://finance.biggo.com/news/29751c83-bbfd-4465-abdd-5d0ae5a44acf",
+      "publishedAt": "2026-12-04T02:56:00Z"
+    },
+    {
+      "index": 36,
+      "headline": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+      "publishedAt": "2026-12-03T23:49:51+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+      "publishedAt": "2026-12-03T12:00:00Z"
+    },
+    {
+      "index": 38,
+      "headline": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
+      "publishedAt": "2026-12-04T14:46:21+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Twiggy Forrest just built a green energy grid big enough to power Perth",
+      "url": "https://www.smh.com.au/environment/climate-change/twiggy-forrest-just-built-a-green-energy-grid-big-enough-to-power-perth-20261204-p61j88.html",
+      "publishedAt": "2026-12-04T02:53:59Z"
+    },
+    {
+      "index": 40,
+      "headline": "Icahn Bondholders Tap Davis Polk to Organize Amid Debt Collapse",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
+      "publishedAt": "2026-12-04T14:07:21+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Hiring in America is stalled and paychecks aren’t keeping up with inflation",
+      "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
+      "publishedAt": "2026-12-04T13:34:58+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Gas prices fall below $3.50 for the first time since early days of Iran war",
+      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+      "publishedAt": "2026-12-01T20:42:16+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-03T12:33:45Z"
+    },
+    {
+      "index": 44,
+      "headline": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "publishedAt": "2026-12-03T08:34:51+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "China's PBOC rolls over 800 billion yuan of outright reverse repos, injecting net 300 billion yuan to steady liquidity",
+      "url": "https://finance.biggo.com/news/4ac170ef-599d-49a1-89ef-126024e66ed2",
+      "publishedAt": "2026-12-04T02:55:00Z"
+    },
+    {
+      "index": 46,
+      "headline": "Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
+      "publishedAt": "2026-12-04T14:30:07+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-removes-15-limit-on-fpinri-investment-into-corporate-bonds/article71777478.ece",
+      "publishedAt": "2026-12-04T14:43:50.000000Z"
+    },
+    {
+      "index": 48,
+      "headline": "Amazon Pulls Some AI Toys After NBC Report on Safety Concerns",
+      "url": "https://www.today.com/video/amazon-pulls-some-ai-toys-after-nbc-report-on-safety-concerns-274573381650",
+      "publishedAt": "2026-12-03T13:12:51+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Paris Hilton’s Next Act: Building Her Own Hotel Empire - WSJ",
+      "url": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
+      "publishedAt": "2026-12-03T13:00:00Z"
+    },
+    {
+      "index": 50,
+      "headline": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+      "publishedAt": "2026-12-04T12:42:13+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "Look beyond Big Caring’s pharmacy retail business, says CIMB Securities",
+      "url": "https://theedgemalaysia.com/node/828459",
+      "publishedAt": "2026-12-04T02:33:48Z"
+    },
+    {
+      "index": 52,
+      "headline": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekNXQlVSVUFibkdwN0FJWWMxSzA0YjI4N2xCVWpSWGJjc21MY0F0TEk2dU5aRENWN3VkS3cyTVJjY1M0WmNtWVZ4cmpuMEJ0aUItV2hUa1pTNlhOdTJqMHFwdHBUamZPYk0zaTRaUHpMSWkwN1IwVkxSUHhtcU90dnVtMm5QNXBtdzJ6MmFZbV9ndXV2LXM1M0NoXzdhXzlLV2txYzF5N0k?oc=5",
+      "publishedAt": "2026-12-03T12:55:00Z"
+    },
+    {
+      "index": 53,
+      "headline": "Delta Air Lines technology disruption causes early morning flight delays - CBS News",
+      "url": "https://www.cbsnews.com/atlanta/news/delta-air-lines-technology-disruption-causes-early-morning-flight-delays/",
+      "publishedAt": "2026-12-03T11:18:38Z"
+    },
+    {
+      "index": 54,
+      "headline": "UK Stock Market Faces Threat as Listed Shares Shrink, Says Shore",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore",
+      "publishedAt": "2026-12-04T13:07:20+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "India to Let Banks Sell New Bonds to Ease Funding Strain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-plans-to-let-banks-sell-new-bonds-to-ease-funding-strain",
+      "publishedAt": "2026-12-04T07:06:59+00:00"
+    },
+    {
+      "index": 56,
+      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
+      "url": "https://www.thehindubusinessline.com/economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece",
+      "publishedAt": "2026-12-04T14:38:58.000000Z"
+    },
+    {
+      "index": 57,
+      "headline": "DOJ served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang",
+      "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+      "publishedAt": "2026-12-02T04:41:56+00:00"
+    },
+    {
+      "index": 58,
+      "headline": "Latest Oil Market News and Analysis for Dec. 4",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+      "publishedAt": "2026-12-03T23:02:34+00:00"
+    },
+    {
+      "index": 59,
+      "headline": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "publishedAt": "2026-12-01T22:56:25+00:00"
+    },
+    {
+      "index": 60,
+      "headline": "Amazon warns Mamdani delivery bill could cost 5,000 NYC jobs, raise prices",
+      "url": "https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition",
+      "publishedAt": "2026-12-04T02:37:13Z"
+    }
+  ]
+}
