@@ -1,0 +1,850 @@
+{
+  "analysis": {
+    "analysis_date": "December 04, 2026",
+    "analysis_time": "20:04",
+    "executive_summary": {
+      "key_highlights": [
+        "AI-trade unwind accelerates as Nvidia slides amid a delayed 10-Q, DOJ subpoenas tied to Megaspeed, a contentious Senate hearing with contradictory testimony, and reports of stalling OpenAI revenue versus rising AI capex.",
+        "US macro deterioration weighs on risk assets following weak/negative payrolls data, stalled hiring, and wage growth lagging inflation, boosting gold on shifting Fed rate-cut expectations.",
+        "Bitcoin plunges below $50,000 as AI-driven encryption vulnerabilities and an urgent NSA push for quantum-safe cryptography spark a broad crypto selloff and heighten enterprise cybersecurity urgency.",
+        "Global markets diverge sharply: US equities and Japan's Nikkei (<60,000) fall on semiconductor weakness, while the defensive FTSE 100 hits a record high and India's Sensex/Nifty rally despite a 50 bps RBI rate hike.",
+        "Credit and bond-market stress surfaces in US distressed debt (Icahn bondholders hiring advisers) and China's pure bond funds (Jinxin Minxing down 3% in a day, capping inflows).",
+        "Historic market transition as Warren Buffett dies at 96 with a $157B estate, while US equity markets prepare for 23/5 trading starting Sunday amid uneven broker adoption."
+      ],
+      "market_sentiment_score": 28,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        2,
+        6,
+        7,
+        10,
+        11,
+        12,
+        15,
+        18,
+        20,
+        22,
+        23,
+        25,
+        33,
+        34,
+        39,
+        42,
+        44,
+        45,
+        46,
+        48,
+        50,
+        57
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Semiconductors & AI Infrastructure",
+          "trend": "Sharp selloff and liquidity crunch across US and Asian chipmakers.",
+          "implications": "Governance, legal (DOJ subpoenas), and accounting scrutiny (delayed 10-Q) at Nvidia, combined with OpenAI monetization fatigue and Burry's WorldCom warning on Oracle, signal a valuation reset from capex-led hype to ROI scrutiny. Kioxia's confidential US ADS filing faces a tougher IPO window.",
+          "headline_sources": [
+            1,
+            6,
+            8,
+            10,
+            11,
+            12,
+            23,
+            34,
+            36,
+            39,
+            44,
+            45,
+            47,
+            49,
+            58
+          ]
+        },
+        {
+          "sector": "Cybersecurity & Software",
+          "trend": "Heightened enterprise security demand alongside selective software rotation.",
+          "implications": "Urgent warnings from tech giants and the NSA's quantum-safe transition mandate create a secular tailwind for identity, endpoint, and post-quantum security vendors (e.g., Okta, SentinelOne). In Asia, Morgan Stanley highlights renewed software localization momentum (Kingdee, Sangfor).",
+          "headline_sources": [
+            27,
+            29,
+            33,
+            37,
+            53
+          ]
+        },
+        {
+          "sector": "Digital Assets & Crypto",
+          "trend": "Severe drawdown with Bitcoin breaking below $50,000.",
+          "implications": "Existential fears over AI-assisted cryptographic breaks and accelerated post-quantum migration standards undermine institutional confidence, forcing higher risk premia and potential protocol upgrade costs across crypto assets.",
+          "headline_sources": [
+            7,
+            15,
+            33
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Mixed divergence: gold rallies, copper retreats, oil faces supply risks while US retail gas eases below $3.50.",
+          "implications": "Tanker attacks threaten Middle East oil recovery, yet House passage of energy-permitting reform supports long-term US energy infrastructure. Gold benefits from safe-haven flows and softer US jobs data, whereas copper reflects cyclical growth and AI data-center demand worries.",
+          "headline_sources": [
+            9,
+            17,
+            22,
+            24,
+            26,
+            28,
+            56
+          ]
+        },
+        {
+          "sector": "Global Equities & Defensive Sectors",
+          "trend": "Rotation out of US/Japan growth into defensive and select emerging markets.",
+          "implications": "FTSE 100's record high underscores investor preference for defensive, value-oriented, dividend-heavy indices. India's banks, IT, and FMCG stocks show resilience even after a hawkish 50 bps RBI repo hike, signaling strong domestic growth appetite.",
+          "headline_sources": [
+            18,
+            44,
+            57
+          ]
+        },
+        {
+          "sector": "Fixed Income & Credit",
+          "trend": "Localized credit stress and bond-fund outflows.",
+          "implications": "Icahn bondholders organizing amid a debt collapse highlights refinancing risks in leveraged US credit, while sharp losses across nearly half of Chinese pure bond funds point to liquidity fragility in China's onshore fixed-income market.",
+          "headline_sources": [
+            2,
+            20
+          ]
+        },
+        {
+          "sector": "Financials & Market Structure",
+          "trend": "Regulatory, compliance, and structural evolution amid leadership transitions.",
+          "implications": "23/5 stock trading launches Sunday with fragmented broker participation, raising overnight liquidity and gap-risk concerns. Banks face AML scrutiny over US-Venezuela flows, the SEC is prosecuting brokerage fraud, prediction-market rules face partisan friction, and Berkshire Hathaway enters the post-Buffett era.",
+          "headline_sources": [
+            19,
+            30,
+            35,
+            38,
+            46,
+            48,
+            50,
+            55
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI Trade De-Risking: Shift from unchecked capex enthusiasm to ROI, governance, and liquidity scrutiny across Nvidia, OpenAI, and Oracle.",
+        "Stagflationary Labor Pressure: Weak payrolls, stalled hiring, and slow wage growth squeezing consumers even as global billionaire wealth approaches $20T.",
+        "AI-Era Cryptographic Vulnerability: Convergence of AI security threats and NSA quantum-safe mandates pressuring crypto while boosting cybersecurity.",
+        "Global Market Rotation: Flight from high-multiple US/Japanese tech toward defensive UK equities, gold, and resilient Indian equities.",
+        "Rising Regulatory & Geopolitical Friction: DOJ/Senate pressure on AI leaders, Middle East tanker attacks, US energy-permitting deregulation, and potential ECB leadership change.",
+        "Market Microstructure Shift: Rollout of 23/5 equity trading introducing new overnight volatility dynamics."
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        18,
+        20,
+        22,
+        24,
+        25,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        42,
+        44,
+        45,
+        46,
+        48,
+        56,
+        57
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Capex & Governance Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated exposure to high-beta AI hardware and leveraged AI cloud plays; require verified cash-flow conversion and clean filings before adding.",
+        "headline_sources": [
+          1,
+          6,
+          10,
+          11,
+          12,
+          23,
+          34,
+          36,
+          39,
+          45,
+          49
+        ]
+      },
+      {
+        "risk_factor": "US Labor Market Slowdown & Consumer Affordability Squeeze",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Underweight low-end discretionary retail and cyclical industrials; tilt toward quality balance sheets, staples, and duration/gold hedges.",
+        "headline_sources": [
+          10,
+          14,
+          25,
+          31,
+          42,
+          56
+        ]
+      },
+      {
+        "risk_factor": "AI & Quantum Cryptographic Disruption",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Reduce unhedged spot crypto allocations and hedge technology exposure with post-quantum and enterprise cybersecurity leaders.",
+        "headline_sources": [
+          7,
+          15,
+          33,
+          37
+        ]
+      },
+      {
+        "risk_factor": "Credit & Bond Market Liquidity Stress",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid distressed high-yield issuers and crowded Chinese onshore bond vehicles; favor investment-grade sovereign and short-duration liquidity.",
+        "headline_sources": [
+          2,
+          20,
+          45
+        ]
+      },
+      {
+        "risk_factor": "Middle East Energy Supply Shock",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Maintain modest energy exposure focused on US domestic producers and midstream infrastructure less exposed to Middle East maritime choke points.",
+        "headline_sources": [
+          9,
+          17,
+          24,
+          28
+        ]
+      },
+      {
+        "risk_factor": "Overnight Volatility from 23/5 Equity Trading Rollout",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Use limit orders rather than market orders during extended sessions and avoid thin overnight liquidity windows while broker adoption remains uneven.",
+        "headline_sources": [
+          46,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Central Bank Leadership & Policy Uncertainty",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Diversify currency and sovereign rate exposure across USD, GBP, and INR as the Fed weighs weak jobs, the RBI tightens, and ECB leadership faces potential transition.",
+        "headline_sources": [
+          18,
+          22,
+          35
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate Enterprise & Post-Quantum Cybersecurity Leaders",
+          "rationale": "NSA's immediate quantum-safe transition guidance and urgent tech-giant security warnings accelerate mandatory enterprise security upgrades.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "OKTA",
+            "S",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            27,
+            33,
+            37
+          ]
+        },
+        {
+          "recommendation": "Allocate to Gold & Precious Metals",
+          "rationale": "Weak US payrolls revive Fed easing expectations while AI, crypto, and geopolitical turbulence drive safe-haven inflows.",
+          "tickers": [
+            "GLD",
+            "IAU",
+            "GDX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            9,
+            10,
+            22,
+            25
+          ]
+        },
+        {
+          "recommendation": "Overweight US Energy Infrastructure & Permitting Beneficiaries",
+          "rationale": "House passage of major energy-project permitting reform provides a multi-year tailwind for US power, pipeline, and domestic energy buildout amid Middle East tanker risks.",
+          "tickers": [
+            "XLE",
+            "AMLP",
+            "KMI",
+            "ET"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            9,
+            24,
+            28
+          ]
+        },
+        {
+          "recommendation": "Selective International Exposure: UK Defensive Equities & India Growth",
+          "rationale": "FTSE 100's record high captures defensive value rotation, while India's Nifty/Sensex strength across banks, IT, and FMCG shows robust domestic momentum despite RBI tightening.",
+          "tickers": [
+            "EWU",
+            "INDA",
+            "HDB",
+            "INFY"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            18,
+            57
+          ]
+        },
+        {
+          "recommendation": "Tactical Exposure to Asian Software Localization Winners",
+          "rationale": "Morgan Stanley's upgrade of Kingdee and Sangfor highlights durable enterprise localization demand decoupled from US AI hardware froth.",
+          "tickers": [
+            "0268.HK",
+            "300454.SZ"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            53
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Reduce Concentrated AI Hardware & Leveraged Cloud Exposure",
+          "rationale": "Nvidia's delayed 10-Q, DOJ subpoenas, Senate scrutiny, OpenAI revenue stall, and short-covering head-fakes create asymmetric downside until filings and guidance clarify.",
+          "tickers": [
+            "NVDA",
+            "ORCL",
+            "SMH",
+            "SOXX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            6,
+            10,
+            11,
+            12,
+            23,
+            34,
+            36,
+            39,
+            45,
+            52
+          ]
+        },
+        {
+          "recommendation": "Trim Unhedged Crypto & Digital Asset Exposure",
+          "rationale": "Bitcoin's break below $50,000 on AI/quantum encryption fears signals a structural narrative shock with unclear near-term technical support.",
+          "tickers": [
+            "IBIT",
+            "FBTC",
+            "COIN",
+            "MSTR"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            15,
+            33
+          ]
+        },
+        {
+          "recommendation": "Rotate into Defensive Quality, Staples & Dividend Value",
+          "rationale": "Stalling US hiring and affordability pressures favor non-cyclical cash flows and lower-volatility retirement-style allocations over speculative growth.",
+          "tickers": [
+            "XLP",
+            "XLV",
+            "USMV",
+            "BRK.B"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            14,
+            25,
+            31,
+            41,
+            42,
+            48,
+            57
+          ]
+        },
+        {
+          "recommendation": "Avoid Distressed US High-Yield Credit & Chinese Pure Bond Funds",
+          "rationale": "Icahn bondholder restructuring talks and sharp drawdowns/redemption caps in Chinese bond funds point to rising idiosyncratic credit and liquidity risk.",
+          "tickers": [
+            "IEP",
+            "HYG",
+            "JNK"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            20
+          ]
+        },
+        {
+          "recommendation": "Underweight Cyclical Industrial Metals Near Term",
+          "rationale": "Copper's retreat reflects dual headwinds from cooling US labor data and potential deceleration in AI data-center capex momentum.",
+          "tickers": [
+            "CPER",
+            "FCX",
+            "SCCO"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            10,
+            12,
+            25,
+            56
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Bearish and volatile (1-3 months). Expect heightened equity and crypto swings as markets digest Nvidia's delayed 10-Q, DOJ probe fallout, negative/weak US payrolls, and thin initial liquidity during the Sunday rollout of 23/5 trading. Short-covering rallies remain vulnerable to selling until AI capex ROI and US labor trends stabilize, favoring gold, cash, and defensive indices (FTSE 100).",
+      "long_term": "Cautiously constructive with leadership rotation (6-12 months). While the AI trade undergoes a healthy valuation and governance reset, secular spending shifts toward cybersecurity/quantum-safe infrastructure, US energy buildout following permitting reform, and resilient international markets (India, software localization). Fed easing in response to labor softness could eventually put a floor under quality equities.",
+      "key_catalysts": [
+        "Release of Nvidia's delayed 10-Q filing and further disclosures on the DOJ Megaspeed subpoenas and Senate hearing contradictions.",
+        "Launch of 23/5 US stock trading this Sunday and resulting overnight liquidity/volatility behavior.",
+        "Presidential signing and implementation timeline of the House-passed US energy-permitting bill.",
+        "Upcoming Federal Reserve policy decision and rate-path guidance following weak/negative US payrolls.",
+        "ECB leadership developments following WEF's offer of Chair role to Christine Lagarde.",
+        "Berkshire Hathaway governance and capital-allocation updates following Warren Buffett's passing and $157B estate transition.",
+        "Finalization of US prediction market rules and regulatory/political response.",
+        "Progress on Kioxia's confidential US ADS IPO filing as a barometer for semiconductor capital-markets appetite."
+      ],
+      "watch_list": [
+        "Nvidia (NVDA) 10-Q filing status, DOJ inquiry updates, and AI hyperscaler capex guidance (OpenAI revenue trajectory, Oracle debt/capex).",
+        "US labor market indicators: payroll revisions, jobless claims, and real wage growth vs. inflation.",
+        "Bitcoin $50,000 psychological threshold and enterprise adoption timelines for NSA quantum-safe cryptography.",
+        "Brent/WTI crude spreads and Middle East tanker security incidents vs. US retail gasoline (<$3.50/gal).",
+        "Credit spreads, Icahn bondholder negotiations, and redemption pressures in Chinese pure bond funds.",
+        "Cross-asset risk gauges: Gold breakout levels, copper weakness, Nikkei 60,000 pivot, and FTSE 100 / Nifty 50 relative strength."
+      ],
+      "headline_sources": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        22,
+        23,
+        24,
+        25,
+        31,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        42,
+        44,
+        45,
+        46,
+        48,
+        50,
+        52,
+        56,
+        57
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "publishedAt": "2026-12-04T12:26:06+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
+      "publishedAt": "2026-12-04T14:07:21+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "The Onion takes over sponsorship of college football’s Holiday Bowl",
+      "url": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
+      "publishedAt": "2026-12-03T21:43:38+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion - AP News",
+      "url": "https://apnews.com/article/musk-huang-bezos-billionaires-ubs-522977308c68e76d72da4a7adbdd62d4",
+      "publishedAt": "2026-12-03T18:46:00Z"
+    },
+    {
+      "index": 5,
+      "headline": "Best Holiday Decoration Sales to Deck Your Halls and Save Money",
+      "url": "https://www.today.com/video/best-holiday-decoration-sales-to-deck-the-halls-of-your-home-274571845718",
+      "publishedAt": "2026-12-03T12:49:35+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+      "publishedAt": "2026-12-03T22:50:00+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Crypto prices plunge over concerns that AI could undermine digital security",
+      "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+      "publishedAt": "2026-12-03T15:35:03+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Kioxia Holdings Files Draft Registration Statement Confidentially with SEC for US ADS Listing",
+      "url": "https://finance.biggo.com/news/88886aec-3ce4-455d-a2de-e1cc7c993cc2",
+      "publishedAt": "2026-12-04T07:56:00Z"
+    },
+    {
+      "index": 9,
+      "headline": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
+      "publishedAt": "2026-12-04T16:45:48+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
+      "publishedAt": "2026-12-04T17:30:54+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+      "publishedAt": "2026-12-04T16:10:06+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "From Bad to Worse: OpenAI's Revenue Stalls While the AI Spending Machine Accelerates",
+      "url": "https://thedarksideoftheboom.substack.com/p/from-bad-to-worse-openais-revenue",
+      "publishedAt": "2026-12-04T08:01:50Z"
+    },
+    {
+      "index": 13,
+      "headline": "What the embattled Nvidia CEO plans to tell senators ",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+      "publishedAt": "2026-12-03T03:12:04+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/slow-wage-growth-driving-affordability-crisis-boushey-video",
+      "publishedAt": "2026-12-04T19:38:43+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "publishedAt": "2026-12-04T18:03:45+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Amazon Pulls Some AI Toys After NBC Report on Safety Concerns",
+      "url": "https://www.today.com/video/amazon-pulls-some-ai-toys-after-nbc-report-on-safety-concerns-274573381650",
+      "publishedAt": "2026-12-03T13:12:51+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Gas prices fall below $3.50 for the first time since early days of Iran war",
+      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+      "publishedAt": "2026-12-01T20:42:16+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Stock Market Today Live, December 4: Sensex up 500 pts, Nifty breaches 25,700; RBI hikes repo rate by 50 bps; Banks, IT, FMCG lead gains",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-4th-december-2026/article71773937.ece",
+      "publishedAt": "2026-12-04T07:58:57Z"
+    },
+    {
+      "index": 19,
+      "headline": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
+      "publishedAt": "2026-12-04T14:07:06+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "China's Jinxin Minxing Bond Fund Falls 3% in a Day, Caps Purchases at 10 Yuan as Nearly Half of Pure Bond Funds Post Losses Over Past Month",
+      "url": "https://finance.biggo.com/news/b0785979-7be0-4044-af8c-ea85c5775360",
+      "publishedAt": "2026-12-04T07:56:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Gold Rate Today December 4: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-4-2026/article71776311.ece",
+      "publishedAt": "2026-12-04T08:01:16Z"
+    },
+    {
+      "index": 22,
+      "headline": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+      "publishedAt": "2026-12-03T23:49:51+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+      "publishedAt": "2026-12-02T17:22:57+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "publishedAt": "2026-12-01T22:56:25+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-03T22:25:57+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
+      "publishedAt": "2026-12-04T19:14:02+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more - CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "publishedAt": "2026-12-03T17:52:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "Latest Oil Market News and Analysis for Dec. 4",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+      "publishedAt": "2026-12-03T23:02:34+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "My 2027 Software Outlook: 2 Stocks To Buy And 2 To Avoid",
+      "url": "https://seekingalpha.com/article/4974952-my-2027-software-outlook-2-stocks-to-buy-and-2-to-avoid",
+      "publishedAt": "2026-12-04T19:39:18.000000Z"
+    },
+    {
+      "index": 30,
+      "headline": "Banks fear potential money laundering amid US transactions with Venezuela",
+      "url": "https://theweek.com/business/banking/banks-potential-money-laundering-us-venezuela",
+      "publishedAt": "2026-12-04T19:50:55.000000Z"
+    },
+    {
+      "index": 31,
+      "headline": "Job market is ‘running out of road, not falling off a cliff,’ says KPMG’s Diane Swonk",
+      "url": "https://seekingalpha.com/news/4679697-job-market-is-running-out-of-road-not-falling-off-a-cliff-says-kpmg-s-diane-swonk",
+      "publishedAt": "2026-12-04T19:37:53.000000Z"
+    },
+    {
+      "index": 32,
+      "headline": "Backlash against Google grows as employees protest pushing AI into classrooms - NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/google-employees-protest-pushing-ai-classrooms-rcna612163",
+      "publishedAt": "2026-12-03T17:52:00Z"
+    },
+    {
+      "index": 33,
+      "headline": "NSA advises immediate transition to quantum-safe crypto. What you should know. - Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "publishedAt": "2026-12-03T19:28:02Z"
+    },
+    {
+      "index": 34,
+      "headline": "DOJ served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang",
+      "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+      "publishedAt": "2026-12-02T04:41:56+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+      "publishedAt": "2026-12-04T17:49:09+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Michael Burry Warns Oracle Could Be 'the Next WorldCom' - \"No Price Delivers 15% Annual Returns\"",
+      "url": "https://finance.biggo.com/news/bf0defd3-d22c-4368-9e2d-2b630b57c29e",
+      "publishedAt": "2026-12-04T07:56:00Z"
+    },
+    {
+      "index": 37,
+      "headline": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "publishedAt": "2026-12-03T08:34:51+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Landmark prediction market rule nears completion, setting up clash with Democrats - Politico",
+      "url": "https://www.politico.com/news/2026/12/03/prediction-market-rule-white-house-review-01191221",
+      "publishedAt": "2026-12-03T17:15:00Z"
+    },
+    {
+      "index": 39,
+      "headline": "Nvidia's Delayed 10-Q Adds to Anxiety",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video",
+      "publishedAt": "2026-12-04T19:42:03+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
+      "url": "https://www.today.com/video/it-s-not-too-late-to-save-on-holiday-gifts-where-to-find-deals-274650181649",
+      "publishedAt": "2026-12-04T13:21:12+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "‘Boring Works’ For Retirement Savings: PensionBee CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/-boring-works-for-retirement-savings-pensionbee-ceo-video",
+      "publishedAt": "2026-12-04T19:49:13+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Hiring in America is stalled and paychecks aren’t keeping up with inflation",
+      "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
+      "publishedAt": "2026-12-04T13:34:58+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "How Lush Bath Bombs Are Made From Start to Finish",
+      "url": "https://www.today.com/video/lush-shares-exclusive-tour-of-their-bath-bombs-lab-274577989785",
+      "publishedAt": "2026-12-03T14:44:18+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Nikkei Falls Below 60,000 for First Time in a Week as Semiconductor Stocks Sold on Reports of OpenAI Struggles",
+      "url": "https://finance.biggo.com/news/4951bb62-288c-4136-b565-03f688f380eb",
+      "publishedAt": "2026-12-04T07:56:00Z"
+    },
+    {
+      "index": 45,
+      "headline": "The Liquidity Crunch Comes for the AI Trade",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
+      "publishedAt": "2026-12-04T19:30:01+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Stock trading goes 23/5 starting this Sunday-but not every broker is getting on board",
+      "url": "https://fortune.com/2026/12/04/stock-trading-goes-23-5-starting-this-sunday-but-not-every-broker-is-getting-on-board/",
+      "publishedAt": "2026-12-04T08:00:00Z"
+    },
+    {
+      "index": 47,
+      "headline": "‘The board did not ask me to leave,’ Jensen Huang says - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "publishedAt": "2026-12-03T17:36:34Z"
+    },
+    {
+      "index": 48,
+      "headline": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "publishedAt": "2026-12-01T23:05:09+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Jensen Huang’s testimony leaves Washington with more questions than answers",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "publishedAt": "2026-12-03T10:00:41+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "Warren Buffett's net worth was $157 billion —here's where his fortune goes now - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/warren-buffetts-net-worth-was-157-billion-heres-where-his-fortune-goes-now-180108781.html",
+      "publishedAt": "2026-12-03T18:01:08Z"
+    },
+    {
+      "index": 51,
+      "headline": "MasaMasa Records ₦2 Billion in Transaction Volume Since August Launch",
+      "url": "https://techeconomy.ng/masamasa-records-2-billion-in-transaction-volume-since-august-launch",
+      "publishedAt": "2026-12-04T07:58:53Z"
+    },
+    {
+      "index": 52,
+      "headline": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "publishedAt": "2026-12-04T13:40:11+00:00"
+    },
+    {
+      "index": 53,
+      "headline": "Morgan Stanley Says Software Localization Theme Is Back, Names Kingdee and Sangfor to Overweight List",
+      "url": "https://finance.biggo.com/news/914ae8c3-ec23-4787-9ac0-f8aa9904a323",
+      "publishedAt": "2026-12-04T07:56:00Z"
+    },
+    {
+      "index": 54,
+      "headline": "Lamborghini CEO: Why We’re Staying in Italy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+      "publishedAt": "2026-12-04T17:46:24+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "Business titans and world leaders pay tribute to Buffett’s ‘wisdom, kindness, and integrity’",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+      "publishedAt": "2026-12-02T01:25:26+00:00"
+    },
+    {
+      "index": 56,
+      "headline": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+      "publishedAt": "2026-12-04T03:38:41+00:00"
+    },
+    {
+      "index": 57,
+      "headline": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+      "publishedAt": "2026-12-04T08:11:02+00:00"
+    },
+    {
+      "index": 58,
+      "headline": "Trump fires off lengthy post amid heated Huang hearing - The Hill",
+      "url": "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/",
+      "publishedAt": "2026-12-03T17:14:00Z"
+    }
+  ]
+}
