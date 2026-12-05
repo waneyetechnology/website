@@ -1,0 +1,799 @@
+{
+  "analysis": {
+    "analysis_date": "December 05, 2026",
+    "analysis_time": "13:02",
+    "executive_summary": {
+      "key_highlights": [
+        "US equities tumble (Nasdaq futures down 2.5%) as reports that OpenAI is struggling to meet revenue targets reignite AI valuation and monetization fears.",
+        "Nvidia faces a deepening governance and compliance crisis after delaying its 10-Q SEC filing amid an internal probe into undisclosed executive ties with Super Micro and contentious Congressional testimony from CEO Jensen Huang.",
+        "Bitcoin plunges below $42,000 to $41,679, liquidating $3.6B in leveraged bets on fears that AI could undermine digital encryption, putting Trump Media's $200M loan under pressure.",
+        "Stunningly weak US jobs data ahead of the Federal Reserve meeting, paired with paychecks lagging inflation, drives safe-haven gold near $3,800/oz.",
+        "AI-driven cyber threats escalate as tech giants and Bill Gates warn of systemic security risks and Woolworths discloses a 14M-customer data breach.",
+        "Global markets diverge: European stocks outperform bearish positioning, Fitch upgrades Hungary's outlook, and India considers capital gains/STT tax relief, while Saudi Arabia cuts January 2027 oil prices to Asia."
+      ],
+      "market_sentiment_score": 26,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        14,
+        17,
+        22,
+        23,
+        24,
+        25,
+        32,
+        35,
+        36,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        53,
+        54
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "Sharp risk-off selloff driven by AI monetization doubts and Nvidia governance turmoil.",
+          "implications": "OpenAI's reported revenue miss compresses AI multiples across Nasdaq leaders. Nvidia's delayed 10-Q, Super Micro executive probe, contradictory Congressional testimony, and waning White House certainty create severe near-term overhang for NVDA and SMCI, while AI safety and legal rulings add scrutiny for Amazon and OpenAI.",
+          "headline_sources": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            24,
+            42,
+            44,
+            47,
+            50,
+            53,
+            54
+          ]
+        },
+        {
+          "sector": "Digital Assets & Cybersecurity",
+          "trend": "Severe crypto deleveraging alongside surging enterprise urgency around AI-resilient security.",
+          "implications": "Bitcoin's slide to $41,679 ($3.6B liquidated) threatens crypto-collateralized borrowers like Trump Media ($200M loan). Simultaneously, encryption fears, the 14M-user Woolworths breach, and urgent warnings from tech leaders and Bill Gates provide a strong demand tailwind for cybersecurity vendors.",
+          "headline_sources": [
+            14,
+            23,
+            25,
+            36,
+            39,
+            45,
+            49,
+            52
+          ]
+        },
+        {
+          "sector": "Precious Metals & Macroeconomics",
+          "trend": "Safe-haven flight into gold as US labor data weakens amid persistent inflation pressure.",
+          "implications": "Weak US payrolls ahead of the Fed meeting heighten recession fears and rate-cut expectations, lifting gold near $3,800/oz while lagging real wages constrain consumer purchasing power.",
+          "headline_sources": [
+            10,
+            32,
+            41,
+            43
+          ]
+        },
+        {
+          "sector": "Energy & Utilities",
+          "trend": "Softening Asian oil demand pricing offset by Middle East transit risks and rising grid costs.",
+          "implications": "Saudi Arabia cutting all January 2027 oil prices to Asia signals weak demand and producer margin pressure, even as an attack on an Indian-flagged tanker off the UAE raises shipping risk premiums and UK power reliability grows costlier.",
+          "headline_sources": [
+            22,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "sector": "Consumer Retail & Aviation",
+          "trend": "Inflation-strained shoppers, regulatory/cyber headwinds in retail, and emerging-market airline distress.",
+          "implications": "Heavy holiday discounting reflects squeezed paychecks, Amazon faces a NYC delivery bill threatening 5,000 jobs plus AI toy recalls, Woolworths faces reputational/breach fallout, and SpiceJet's 6-day flight suspension underscores aviation liquidity stress.",
+          "headline_sources": [
+            1,
+            13,
+            18,
+            19,
+            36,
+            41,
+            51,
+            56
+          ]
+        },
+        {
+          "sector": "Global Markets & Financials",
+          "trend": "Regional equity and credit rotation alongside Wall Street's structural move to 24/7 trading.",
+          "implications": "European equities punish bears, Fitch's Hungary upgrade boosts CEE sovereign credit, and potential India capital gains/STT relief could lift local markets; meanwhile, hawkish Philippines central bank signals, Miami financial office demand, and overnight trading adoption reshape capital flows and liquidity risk.",
+          "headline_sources": [
+            5,
+            17,
+            20,
+            27,
+            33,
+            35,
+            37,
+            55
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI valuation repricing and monetization skepticism",
+        "Nvidia and Super Micro corporate governance and SEC filing risk",
+        "AI-driven encryption fears triggering a $3.6B crypto liquidation wave",
+        "Weak US payrolls vs. sticky inflation complicating Federal Reserve policy",
+        "Safe-haven surge pushing gold near $3,800/oz",
+        "Escalating enterprise and consumer cybersecurity threats",
+        "Global divergence favoring Europe and selective EM policy/credit catalysts over US mega-cap tech",
+        "Market-structure transition to 24/7 overnight trading"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        14,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        32,
+        33,
+        35,
+        36,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Capex & Valuation Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated AI/semiconductor exposure, rotate into cash-generative value sectors, and hedge Nasdaq downside with protective puts.",
+        "headline_sources": [
+          2,
+          6,
+          43,
+          54
+        ]
+      },
+      {
+        "risk_factor": "Nvidia & Super Micro Governance and SEC Compliance Fallout",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Avoid adding to NVDA and SMCI until the delayed 10-Q is filed and internal probe outcomes clarify financial and political exposure.",
+        "headline_sources": [
+          3,
+          7,
+          24,
+          42,
+          44,
+          50,
+          53
+        ]
+      },
+      {
+        "risk_factor": "Crypto Deleveraging & Collateralized Credit Spillover",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Eliminate leverage in digital assets, avoid crypto-collateralized equities (e.g., DJT), and limit spot allocation until encryption fears subside.",
+        "headline_sources": [
+          14,
+          23,
+          25,
+          39
+        ]
+      },
+      {
+        "risk_factor": "US Stagflation & Federal Reserve Policy Error",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Increase allocation to gold, intermediate Treasuries, and inflation-resilient defensive equities ahead of the Fed rate decision.",
+        "headline_sources": [
+          10,
+          32,
+          41,
+          43
+        ]
+      },
+      {
+        "risk_factor": "Systemic AI-Enabled Cyberattacks",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Underweight breached consumer-data operators and overweight enterprise cybersecurity leaders benefiting from urgent upgrade cycles.",
+        "headline_sources": [
+          23,
+          36,
+          39,
+          45,
+          49,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Asian Oil Demand Weakness & Gulf Shipping Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Reduce exposure to pure-play crude producers facing Asian price cuts while keeping modest geopolitical hedges.",
+        "headline_sources": [
+          22,
+          29,
+          30
+        ]
+      },
+      {
+        "risk_factor": "Overnight Trading Liquidity Gaps & Volatility",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Use strict limit orders and avoid thin overnight sessions during high-impact macro or corporate headline releases.",
+        "headline_sources": [
+          33,
+          37,
+          55
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight Enterprise Cybersecurity & Encryption-Upgrade Leaders",
+          "rationale": "Urgent security calls from tech giants, Bill Gates' cyberattack warnings, AI encryption threats, and the 14M-customer Woolworths breach accelerate non-discretionary enterprise security spending.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "FTNT",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            23,
+            36,
+            39,
+            45,
+            49
+          ]
+        },
+        {
+          "recommendation": "Maintain Tactical Long Exposure to Gold & Gold Miners",
+          "rationale": "Gold surging near $3,800/oz on weak US payrolls, Fed easing expectations, and tech/crypto volatility reinforces its role as the primary macro hedge.",
+          "tickers": [
+            "GLD",
+            "IAU",
+            "GDX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            10,
+            32,
+            43
+          ]
+        },
+        {
+          "recommendation": "Rotate Selectively into European Equities & Catalyst-Driven Emerging Markets",
+          "rationale": "European stocks are outperforming bearish positioning, Hungary secured a Fitch outlook upgrade, and India's review of capital gains and STT taxes offers a liquidity catalyst.",
+          "tickers": [
+            "VGK",
+            "EZU",
+            "INDA",
+            "EMB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            5,
+            17,
+            35
+          ]
+        },
+        {
+          "recommendation": "Selective Long-Term Exposure to 24/7 Trading Platforms & Miami Finance Growth",
+          "rationale": "Wall Street's expansion into overnight trading supports brokerage volume growth, while Miami's expanding finance hub underpins commercial banking and prime office demand.",
+          "tickers": [
+            "HOOD",
+            "IBKR",
+            "BAC"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            27,
+            33,
+            55
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "De-Risk Nvidia, Super Micro, and Concentrated AI Tech Exposure",
+          "rationale": "Nvidia's delayed 10-Q, executive relationship probes, contradictory testimony, political risk, and OpenAI revenue shortfalls create asymmetric near-term downside.",
+          "tickers": [
+            "NVDA",
+            "SMCI",
+            "QQQ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            3,
+            6,
+            7,
+            24,
+            42,
+            44,
+            50,
+            53,
+            54
+          ]
+        },
+        {
+          "recommendation": "Exit Leveraged Crypto Positions and Crypto-Linked Credit Risks",
+          "rationale": "With Bitcoin below $42,000, $3.6B liquidated, and AI-encryption fears unresolved, crypto proxies and loan-exposed firms like Trump Media face elevated drawdown risk.",
+          "tickers": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "DJT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            14,
+            23,
+            25,
+            39
+          ]
+        },
+        {
+          "recommendation": "Underweight Margin-Squeezed Retail, Distressed Airlines, and Crude Producers",
+          "rationale": "Inflation-pressured paychecks, Amazon's NYC labor bill and AI toy recalls, Woolworths' data breach, SpiceJet's flight suspension, and Saudi oil price cuts to Asia weigh on near-term earnings.",
+          "tickers": [
+            "AMZN",
+            "WOW.AX",
+            "XLE",
+            "JETS"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            13,
+            19,
+            22,
+            36,
+            41,
+            56
+          ]
+        },
+        {
+          "recommendation": "Increase Allocation to Quality Value Equities and Safe-Haven Treasuries",
+          "rationale": "Weak US jobs data strengthens the bid for Treasuries and favors Buffett-style cash-generative value names insulated from AI multiple compression.",
+          "tickers": [
+            "IEF",
+            "TLT",
+            "XLP",
+            "BRK.B"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            10,
+            28,
+            32,
+            37,
+            43
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Bearish and volatile over the next 1-3 months as equities absorb OpenAI revenue skepticism, Nvidia's 10-Q delay and governance probes, $3.6B in crypto liquidations, and weak US payrolls heading into the Federal Reserve meeting. Safe havens (gold, Treasuries) and cybersecurity should lead.",
+      "long_term": "Cautiously constructive over 6-12 months as potential Fed easing, enterprise cybersecurity upgrade cycles, and broader regional leadership in Europe and reform-driven emerging markets offset US mega-cap AI multiple normalization.",
+      "key_catalysts": [
+        "Upcoming Federal Reserve rate decision and policy guidance following weak US payrolls",
+        "Release of Nvidia's delayed 10-Q filing, internal probe results (including Super Micro ties), and White House/Congressional actions",
+        "Further clarity on OpenAI revenue growth and hyperscaler AI capex commitments",
+        "Indian government decision on capital gains tax and STT reforms",
+        "Philippines central bank (BSP) interest rate decision",
+        "Industry cryptographic response to AI-driven digital security threats"
+      ],
+      "watch_list": [
+        "Spot gold resistance at $3,800/oz and US Treasury yield curve moves",
+        "Bitcoin $40,000 support level and crypto futures liquidation volume",
+        "NVDA and SMCI SEC filing updates alongside Nasdaq 100 technical support",
+        "US real wage growth vs. inflation and holiday retail discounting depth",
+        "Crude oil prices following Saudi January 2027 Asia cuts and UAE maritime security",
+        "Wall Street overnight trading spreads and after-hours volatility"
+      ],
+      "headline_sources": [
+        2,
+        3,
+        5,
+        6,
+        10,
+        14,
+        17,
+        20,
+        22,
+        23,
+        25,
+        29,
+        32,
+        35,
+        39,
+        41,
+        42,
+        43,
+        44,
+        49,
+        50,
+        53,
+        54,
+        55
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Amazon Pulls Some AI Toys After NBC Report on Safety Concerns",
+      "url": "https://www.today.com/video/amazon-pulls-some-ai-toys-after-nbc-report-on-safety-concerns-274573381650",
+      "publishedAt": "2026-12-03T13:12:51+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+      "url": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+      "publishedAt": "2026-12-04T04:04:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "Jensen Huang’s testimony leaves Washington with more questions than answers",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "publishedAt": "2026-12-03T10:00:41+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "That Security Clearance Jensen Huang Wasn't Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests - Gizmodo",
+      "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
+      "publishedAt": "2026-12-04T03:49:14Z"
+    },
+    {
+      "index": 5,
+      "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/govt-considering-industry-demands-on-capital-gains-tax-stt-fm-sitharaman/article71780642.ece",
+      "publishedAt": "2026-12-05T12:41:15.000000Z"
+    },
+    {
+      "index": 6,
+      "headline": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-04T05:19:44Z"
+    },
+    {
+      "index": 7,
+      "headline": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+      "publishedAt": "2026-12-03T22:50:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "The Onion takes over sponsorship of college football’s Holiday Bowl",
+      "url": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
+      "publishedAt": "2026-12-03T21:43:38+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "McCain Smiles are back on Coles shelves after 15 years",
+      "url": "https://www.news.com.au/lifestyle/food/eat/mccain-brings-back-nostalgic-smiles-potato-bites-to-coles-after-15year-absence/news-story/3326611ccf16a103ff1b3b172ebfcf40",
+      "publishedAt": "2026-12-05T01:01:21Z"
+    },
+    {
+      "index": 10,
+      "headline": "Gold Climbs to Near $3,800 an Ounce on Weak US Jobs Report",
+      "url": "https://finance.biggo.com/news/00e3d71e-d59a-41db-bff4-86680d24f644",
+      "publishedAt": "2026-12-05T00:55:00Z"
+    },
+    {
+      "index": 11,
+      "headline": "What the embattled Nvidia CEO plans to tell senators ",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+      "publishedAt": "2026-12-03T03:12:04+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - AP News",
+      "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+      "publishedAt": "2026-12-04T05:01:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
+      "url": "https://www.today.com/video/it-s-not-too-late-to-save-on-holiday-gifts-where-to-find-deals-274650181649",
+      "publishedAt": "2026-12-04T13:21:12+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "publishedAt": "2026-12-04T21:53:34+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Global Trade and Economic Shifts: India-UK Scotch Dispute and Syria’s Post-Assad Recovery",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-trade-and-economic-shifts-india-uk-scotch-dispute-and-syrias-post-assad-recovery/75784/",
+      "publishedAt": "2026-12-05T12:38:39.000000Z"
+    },
+    {
+      "index": 16,
+      "headline": "Musk Calls Huang Senate Hearing ‘Fake’—As Handful Of Tech Figures Defend Nvidia CEO - Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/musk-mocks-senate-grilling-of-jensen-huang-as-nvidia-ceo-draws-some-support-from-tech-leaders/",
+      "publishedAt": "2026-12-04T06:57:39Z"
+    },
+    {
+      "index": 17,
+      "headline": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "publishedAt": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Best Holiday Decoration Sales to Deck Your Halls and Save Money",
+      "url": "https://www.today.com/video/best-holiday-decoration-sales-to-deck-the-halls-of-your-home-274571845718",
+      "publishedAt": "2026-12-03T12:49:35+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
+      "publishedAt": "2026-12-05T05:05:02+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "publishedAt": "2026-12-05T09:45:02+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Mike Pence Says Nvidia CEO Jensen Huang ‘Should’ve Stayed Gone’ After Reinstatement, and Crypto Bettors A - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63861175/mike-pence-jensen-huang-nvidia-polymarket",
+      "publishedAt": "2026-12-04T03:25:10Z"
+    },
+    {
+      "index": 22,
+      "headline": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "publishedAt": "2026-12-05T08:22:43+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Crypto prices plunge over concerns that AI could undermine digital security",
+      "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+      "publishedAt": "2026-12-03T15:35:03+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+      "publishedAt": "2026-12-02T17:22:57+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Bitcoin Plunges to $41,679 as $3.6 Billion in Leveraged Bets Wiped Out",
+      "url": "https://finance.biggo.com/news/ba07551f-64a6-46ef-a8b4-124968ecfbbb",
+      "publishedAt": "2026-12-05T00:55:00Z"
+    },
+    {
+      "index": 26,
+      "headline": "How Lush Bath Bombs Are Made From Start to Finish",
+      "url": "https://www.today.com/video/lush-shares-exclusive-tour-of-their-bath-bombs-lab-274577989785",
+      "publishedAt": "2026-12-03T14:44:18+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "publishedAt": "2026-12-05T03:15:20+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+      "publishedAt": "2026-12-05T00:03:34+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "publishedAt": "2026-12-05T10:35:45+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+      "publishedAt": "2026-12-05T10:59:54+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+      "publishedAt": "2026-12-05T06:00:00+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "‘I don’t believe it’: US jobs data stuns ahead of Federal Reserve meeting",
+      "url": "https://www.news.com.au/finance/economy/world-economy/i-dont-believe-it-us-jobs-data-stuns-ahead-of-federal-reserve-meeting/news-story/ce720082853bbc96fc0bbe309c030443",
+      "publishedAt": "2026-12-05T00:44:38Z"
+    },
+    {
+      "index": 33,
+      "headline": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+      "publishedAt": "2026-12-04T22:18:13+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "US lawmakers say Nvidia CEO could not recall answers to key questions",
+      "url": "https://www.rnz.co.nz/news/world/3027538/us-lawmakers-say-nvidia-ceo-could-not-recall-answers-to-key-questions",
+      "publishedAt": "2026-12-05T00:50:18Z"
+    },
+    {
+      "index": 35,
+      "headline": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+      "publishedAt": "2026-12-04T22:15:57+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Woolworths Says Hackers Stole Data on 14 Million Customers as CEO Apologizes",
+      "url": "https://finance.biggo.com/news/c6ebeaeb-888c-405c-83aa-0232435a3ecf",
+      "publishedAt": "2026-12-05T00:55:00Z"
+    },
+    {
+      "index": 37,
+      "headline": " Buffett's Legacy, Consumer Myths, Overnight Trading",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+      "publishedAt": "2026-12-04T21:57:34+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "My husband and I love different things as empty nesters. Traveling without him has been good for me and our marriage.",
+      "url": "https://www.businessinsider.com/empty-nesters-husband-stays-home-wife-travels-solo-2026-12",
+      "publishedAt": "2026-12-05T12:32:26.000000Z"
+    },
+    {
+      "index": 39,
+      "headline": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "publishedAt": "2026-12-04T18:03:45+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+      "publishedAt": "2026-12-05T00:13:10+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Paychecks in America aren’t keeping up with inflation",
+      "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
+      "publishedAt": "2026-12-04T13:34:58+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "publishedAt": "2026-12-04T21:54:49+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-03T22:25:57+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+      "publishedAt": "2026-12-04T22:07:57+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Bill Gates warns major cyberattacks could become a weekly reality - Axios",
+      "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
+      "publishedAt": "2026-12-04T02:08:00Z"
+    },
+    {
+      "index": 46,
+      "headline": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "publishedAt": "2026-12-05T02:07:25+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "OpenAI loses bid to keep Tumbler Ridge shooter’s ChatGPT logs secret",
+      "url": "https://globalnews.ca/news/12179914/openai-tumbler-ridge-shooter-chatgpt-logs-court/",
+      "publishedAt": "2026-12-05T01:00:44Z"
+    },
+    {
+      "index": 48,
+      "headline": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "publishedAt": "2026-12-05T00:01:27+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "publishedAt": "2026-12-03T08:34:51+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "Trump says he could 'very easily' change his mind on Jensen Huang - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id\\\\u003d138650085",
+      "publishedAt": "2026-12-04T01:18:45Z"
+    },
+    {
+      "index": 51,
+      "headline": "Woolworths defends common Direct to Boot issue leaving shoppers frustrated",
+      "url": "https://au.lifestyle.yahoo.com/woolworths-defends-common-direct-to-boot-issue-leaving-shoppers-frustrated-010000939.html",
+      "publishedAt": "2026-12-05T01:00:00Z"
+    },
+    {
+      "index": 52,
+      "headline": "Singapore, HK police, FBI and DBS Bank seize $28.9m linked to investment-related scam in joint operation",
+      "url": "https://www.asiaone.com/singapore/singapore-hong-kong-police-fbi-dbs-bank-investment-scam",
+      "publishedAt": "2026-12-05T01:00:00Z"
+    },
+    {
+      "index": 53,
+      "headline": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
+      "url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
+      "publishedAt": "2026-12-05T00:45:00Z"
+    },
+    {
+      "index": 54,
+      "headline": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "publishedAt": "2026-12-04T12:26:06+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+      "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+      "publishedAt": "2026-12-04T21:56:22+00:00"
+    },
+    {
+      "index": 56,
+      "headline": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition - Fox News",
+      "url": "https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition",
+      "publishedAt": "2026-12-04T02:37:13Z"
+    }
+  ]
+}
