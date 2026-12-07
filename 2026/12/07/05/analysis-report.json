@@ -1,0 +1,680 @@
+{
+  "analysis": {
+    "analysis_date": "December 07, 2026",
+    "analysis_time": "05:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Nvidia governance crisis deepens: a 10-Q filing delay, ongoing internal probes over undisclosed senior management relationships, congressional hearings, and a chip shipment review triggered a 5% plunge in Taiwan equities and weighed on broader US tech stocks.",
+        "Bitcoin crashed to a nearly three-year low after OpenAI and Anthropic confirmed AI-discovered weaknesses in internet cryptography, compounding quantum encryption fears and proposed EU MiCA DeFi liability rules.",
+        "Macro headwinds intensify ahead of an expected 25 bps Federal Reserve rate hike, sparking bond sell-offs, gold weakness, and political friction as President Trump demands a 'giant' rate cut while US wages lag inflation.",
+        "Wall Street officially launched 23-hour, 5-day-a-week trading beginning in Asia, marking a structural shift in global equity liquidity and overnight price discovery.",
+        "Regional divergence widens in Asia: Indian equities and private banks remain resilient following a local rate hike, while China's tight copper spreads contrast with iron ore disputes and ringgit weakness."
+      ],
+      "market_sentiment_score": 28,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        4,
+        9,
+        15,
+        16,
+        21,
+        25,
+        30,
+        31,
+        33,
+        36,
+        37,
+        41,
+        48,
+        49
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "Sharp bearish reversal driven by Nvidia governance, regulatory, and supply-chain scrutiny.",
+          "implications": "Nvidia's 10-Q delay, internal probes, and chip shipment review threaten near-term AI capex momentum and Asian semiconductor suppliers (Taiwan -5%). Congressional hearings signal broader bipartisan regulatory risk for Big Tech, though legal assurances from Todd Blanche temper worst-case criminal fears.",
+          "headline_sources": [
+            13,
+            15,
+            22,
+            24,
+            27,
+            30,
+            33,
+            37,
+            40
+          ]
+        },
+        {
+          "sector": "Cryptocurrency & Cybersecurity",
+          "trend": "Severe sell-off in digital assets coupled with heightened urgency for post-quantum cryptography.",
+          "implications": "AI-identified cryptographic flaws confirmed by OpenAI and Anthropic undermine core security assumptions for blockchain networks, driving Bitcoin to a ~3-year low. Crypto-linked credit (e.g., Trump Media loans) is showing early strain, and France's push for MiCA DeFi liability raises compliance costs for exchanges.",
+          "headline_sources": [
+            1,
+            25,
+            36,
+            46
+          ]
+        },
+        {
+          "sector": "Fixed Income, Macro & Financials",
+          "trend": "Hawkish repricing with falling bonds and elevated rate uncertainty for 2027.",
+          "implications": "An anticipated 25 bps Fed hike amid sticky inflation pressures US duration and strengthens the dollar against EM currencies like the Malaysian ringgit. Political pressure on the Fed adds term-premium risk. Conversely, Wall Street's 23-hour trading rollout boosts exchange infrastructure volumes, and Indian private banks benefit from rising domestic rates.",
+          "headline_sources": [
+            4,
+            18,
+            21,
+            28,
+            31,
+            37,
+            38,
+            39,
+            48,
+            49
+          ]
+        },
+        {
+          "sector": "Commodities",
+          "trend": "Divergent performance: tight industrial metals vs. softer gold and agricultural prices.",
+          "implications": "Flaring China copper spreads point to acute physical tightness, supporting copper producers. Gold faces headwinds from hawkish Fed expectations, wheat is pressured by stronger supply outlooks, and China-Australia iron ore friction adds volatility to bulk miners.",
+          "headline_sources": [
+            5,
+            8,
+            16,
+            41
+          ]
+        },
+        {
+          "sector": "Real Estate, Consumer & Travel",
+          "trend": "Mixed fundamentals with deal cancellations, inflation-squeezed consumers, and regional geopolitical disruption.",
+          "implications": "Warburg Pincus abandoning its Ingenia takeover highlights tighter M&A discipline in property, while Seoul redevelopment (92,500 displaced homes) points to 2027 Korean rental inflation. US real wage erosion and hemp-vs-alcohol regulatory battles weigh on discretionary staples, while Middle East safety cancellations disrupt cruise operators.",
+          "headline_sources": [
+            2,
+            14,
+            17,
+            20,
+            31,
+            34,
+            42
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI governance and semiconductor supply-chain contagion",
+        "AI-driven cryptographic vulnerabilities and crypto capitulation",
+        "Fed hawkishness vs. White House rate-cut pressure and sticky inflation",
+        "Global market microstructure modernization (23-hour US trading, India closing auctions)",
+        "Asian market divergence (India resilience vs. Taiwan tech sell-off and ASEAN FX pressure)",
+        "Physical tightness in copper alongside broad commodity dispersion"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        9,
+        15,
+        16,
+        18,
+        21,
+        25,
+        30,
+        31,
+        32,
+        33,
+        37,
+        39,
+        48,
+        49
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Nvidia Accounting, Governance & Shipment Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated semiconductor and AI-beta exposure; use collar hedges on NVDA and Taiwan tech proxies until the delayed 10-Q is filed and shipment reviews conclude.",
+        "headline_sources": [
+          15,
+          22,
+          24,
+          27,
+          30,
+          33,
+          37
+        ]
+      },
+      {
+        "risk_factor": "AI/Quantum Cryptographic Disruption",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Reduce unhedged digital asset and crypto-lender exposure; rotate technology risk budgets toward enterprise cybersecurity and post-quantum encryption providers.",
+        "headline_sources": [
+          1,
+          25,
+          36,
+          46
+        ]
+      },
+      {
+        "risk_factor": "Monetary Policy Shock & Fed Independence Friction",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Keep fixed-income duration short (1-3 years), hold TIPS for sticky inflation protection, and avoid leveraged rate-sensitive equities ahead of the FOMC decision.",
+        "headline_sources": [
+          4,
+          28,
+          31,
+          37,
+          41,
+          48
+        ]
+      },
+      {
+        "risk_factor": "Semiconductor Export Curbs & EM Currency Spillover",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Hedge ASEAN and export-heavy Asian FX exposure (e.g., MYR, TWD) against USD; favor domestic-demand-driven EMs such as India.",
+        "headline_sources": [
+          9,
+          33,
+          38,
+          39
+        ]
+      },
+      {
+        "risk_factor": "Overnight Liquidity Gaps in 23-Hour Trading",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Use limit orders rather than market orders during Asian-session US equity hours to avoid wide bid-ask spreads during initial rollout.",
+        "headline_sources": [
+          18,
+          21,
+          49
+        ]
+      },
+      {
+        "risk_factor": "Middle East Geopolitical Travel & Trade Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Underweight Middle East-exposed leisure and cruise operators; maintain selective energy hedges.",
+        "headline_sources": [
+          7,
+          42
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate copper producers and copper ETFs on tight physical spreads",
+          "rationale": "Flaring Chinese copper spreads indicate acute supply-demand tightness independent of US tech volatility, offering an inflation-resistant real asset play.",
+          "tickers": [
+            "FCX",
+            "SCCO",
+            "COPX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            16
+          ]
+        },
+        {
+          "recommendation": "Overweight Indian equities with a tilt toward private-sector banks",
+          "rationale": "Indian markets remain bullish despite a local rate hike, and private banks are narrowing the valuation and performance gap with state lenders in a higher-rate regime.",
+          "tickers": [
+            "INDA",
+            "HDB",
+            "IBN"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            9,
+            32,
+            38
+          ]
+        },
+        {
+          "recommendation": "Build positions in exchange operators benefiting from 23-hour trading",
+          "rationale": "The rollout of 23-hour, 5-day-a-week US equity trading expands cross-border retail and institutional volume from Asia, boosting fee-based exchange revenues.",
+          "tickers": [
+            "ICE",
+            "NDAQ",
+            "IBKR"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            18,
+            21,
+            49
+          ]
+        },
+        {
+          "recommendation": "Allocate to cybersecurity leaders positioned for cryptographic remediation",
+          "rationale": "Confirmations by OpenAI and Anthropic of AI-exposed internet cryptography weaknesses will accelerate enterprise spending on quantum-resistant security upgrades.",
+          "tickers": [
+            "PANW",
+            "CRWD",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            25
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "De-risk concentrated AI semiconductor and Taiwan equity exposure",
+          "rationale": "Nvidia's delayed 10-Q, internal governance probes, congressional scrutiny, and chip shipment review create asymmetric downside risk across the AI supply chain.",
+          "tickers": [
+            "NVDA",
+            "TSM",
+            "EWT",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            15,
+            22,
+            24,
+            27,
+            30,
+            33,
+            37
+          ]
+        },
+        {
+          "recommendation": "Reduce exposure to Bitcoin, crypto platforms, and crypto-backed credit",
+          "rationale": "Cryptographic vulnerability fears, EU MiCA DeFi liability proposals, and distressed crypto-linked loans point to continued deleveraging and regulatory overhang.",
+          "tickers": [
+            "IBIT",
+            "COIN",
+            "MSTR",
+            "DJT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            25,
+            36,
+            46
+          ]
+        },
+        {
+          "recommendation": "Shorten bond duration and park cash in short-term Treasury bills",
+          "rationale": "An imminent 25 bps Fed hike, wide 2027 rate-path dispersion, and political friction over Fed policy increase volatility in long-duration Treasuries and gold.",
+          "tickers": [
+            "SGOV",
+            "SHY",
+            "STIP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            28,
+            31,
+            37,
+            41,
+            48
+          ]
+        },
+        {
+          "recommendation": "Avoid Middle East-exposed cruise lines and rate-sensitive alcohol/hemp battles",
+          "rationale": "Safety-driven Dubai cruise cancellations and ongoing US hemp-ban regulatory fights create near-term earnings headwinds alongside squeezed US consumer paychecks.",
+          "tickers": [
+            "NCLH",
+            "STZ",
+            "BF-B"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            31,
+            42
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Defensive and volatile over the next 1-3 months. Equities face dual pressure from an expected 25 bps Fed rate hike and a valuation reset in the AI/semiconductor trade driven by Nvidia's 10-Q delay and chip shipment review. Crypto markets risk further capitulation as markets digest AI cryptographic flaw disclosures and tighter EU liability rules, while short-term Treasuries and copper offer relative stability.",
+      "long_term": "Constructive selectivity over the next 6-12 months. Once Nvidia resolves its regulatory filings and the Fed clarifies its 2027 rate trajectory, capital should rotate from crowded mega-cap AI hardware into cybersecurity, exchange infrastructure benefiting from 23-hour global access, physical commodities (copper), and resilient domestic-growth emerging markets like India.",
+      "key_catalysts": [
+        "Upcoming Federal Reserve FOMC meeting and expected 25 bps rate hike decision",
+        "Nvidia delayed Form 10-Q filing, internal probe findings, and chip shipment review outcome",
+        "Further congressional hearings on Big Tech governance and potential funding restrictions",
+        "Technical security patches and industry guidance following OpenAI/Anthropic cryptography findings",
+        "EU legislative progress on France's MiCA DeFi platform liability proposal",
+        "Early volume and liquidity metrics from Wall Street's 23-hour trading rollout in Asia"
+      ],
+      "watch_list": [
+        "NVDA Form 10-Q filing date and TSM/Taiwan equity stabilization",
+        "US 2Y/10Y Treasury yields and Fed funds futures pricing for 2027",
+        "US real wage growth vs. CPI inflation prints",
+        "Bitcoin key technical support levels and crypto-linked loan defaults",
+        "Shanghai/LME copper spreads and USD/MYR exchange rate",
+        "Gold support around FOMC commentary and Middle East maritime/travel alerts"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        15,
+        16,
+        18,
+        21,
+        24,
+        25,
+        27,
+        28,
+        30,
+        31,
+        33,
+        36,
+        39,
+        41,
+        42,
+        46,
+        48,
+        49
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808",
+      "publishedAt": "2026-12-05T16:29:00Z"
+    },
+    {
+      "index": 2,
+      "headline": "The fight over the pending hemp ban is morphing into an alcohol industry battle - Politico",
+      "url": "https://www.politico.com/news/2026/12/05/big-booze-fighting-about-future-of-hemp-01194575",
+      "publishedAt": "2026-12-05T21:00:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+      "publishedAt": "2026-12-07T03:20:56+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+      "publishedAt": "2026-12-07T00:40:00+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
+      "publishedAt": "2026-12-07T03:59:35+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Parametric investigation of turbulent flow characteristics and energy losses in circular to rectangular transition ducts",
+      "url": "https://www.nature.com/articles/s41598-026-83724-8?error=cookies_not_supported&code=9a225f45-5c67-4d79-a92a-cf1105b58586",
+      "publishedAt": "2026-12-06T16:23:01Z"
+    },
+    {
+      "index": 7,
+      "headline": "Latest Oil Market News and Analysis for Dec. 7",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "publishedAt": "2026-12-06T23:03:02+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "'Strong for Australia and Strong for China': Fortescue Founder on China Iron Ore Dispute",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/fortescue-founder-on-china-iron-ore-dispute-video",
+      "publishedAt": "2026-12-07T02:44:28+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
+      "publishedAt": "2026-12-07T02:54:30+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Zhu Min Diagnoses RMB Internationalization: Status Mismatched With Real Economy Strength, Proposes \"Two",
+      "url": "https://finance.biggo.com/news/85da451b-144c-462a-96f2-55bdfc51facd",
+      "publishedAt": "2026-12-06T16:25:00Z"
+    },
+    {
+      "index": 11,
+      "headline": "‘This victory belongs to all Ladakhis’: Congress celebrates LAHDC Leh win, targets BJP",
+      "url": "https://economictimes.indiatimes.com/news/short-videos/this-victory-belongs-to-all-ladakhis-congress-celebrates-lahdc-leh-win-targets-bjp/videoshow/136515228.cms",
+      "publishedAt": "2026-12-07T04:50:02.000000Z"
+    },
+    {
+      "index": 12,
+      "headline": "I Struggled to Make Friends After Moving to Bangkok so I Built a Group",
+      "url": "https://www.businessinsider.com/expat-how-to-make-friends-abroad-bangkok-2026-12",
+      "publishedAt": "2026-12-06T16:58:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
+      "publishedAt": "2026-12-05T16:27:54Z"
+    },
+    {
+      "index": 14,
+      "headline": "JFK's new Terminal 6 is a $4B piece of the airport's rebuild - The Points Guy",
+      "url": "https://thepointsguy.com/news/first-new-terminal-new-york-jfk-opens",
+      "publishedAt": "2026-12-05T17:23:28Z"
+    },
+    {
+      "index": 15,
+      "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony - CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "publishedAt": "2026-12-05T20:57:40Z"
+    },
+    {
+      "index": 16,
+      "headline": "China’s Copper Spread Flares Again in Warning of Tight Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "publishedAt": "2026-12-07T04:44:31+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+      "publishedAt": "2026-12-06T22:46:08+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "NYSE President on 23-Hour Trading Day",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+      "publishedAt": "2026-12-07T03:49:43+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Saturday assorted links - Marginal REVOLUTION",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html",
+      "publishedAt": "2026-12-05T16:43:51Z"
+    },
+    {
+      "index": 20,
+      "headline": "South Korea's Seoul, Gyeonggi Redevelopment to Displace 92,500 Homes, Squeezing 2027 Rental Market",
+      "url": "https://finance.biggo.com/news/e74f24f5-f23c-47e4-9f02-355ad6c9abba",
+      "publishedAt": "2026-12-06T16:35:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Wall Street Starts 23-hour trading, 5 Days a Week",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-starts-23-hour-trading-5-days-a-week-video",
+      "publishedAt": "2026-12-07T02:59:26+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "publishedAt": "2026-12-05T00:01:27+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Former DHS secretary Kristi L. Noem’s divorce is finalized - The Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/05/former-dhs-secretary-kristi-l-noems-divorce-has-been-finalized/",
+      "publishedAt": "2026-12-05T22:32:29Z"
+    },
+    {
+      "index": 24,
+      "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming - BBC",
+      "url": "https://www.bbc.com/news/articles/cmlywz07290po",
+      "publishedAt": "2026-12-06T01:04:36Z"
+    },
+    {
+      "index": 25,
+      "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "publishedAt": "2026-12-05T18:12:00Z"
+    },
+    {
+      "index": 26,
+      "headline": "ChinaAMC and iFAST CEOs on New Singapore-Listed ETFs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/chinaamc-and-ifast-ceos-on-new-singapore-listed-etfs-video",
+      "publishedAt": "2026-12-07T03:52:43+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
+      "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+      "publishedAt": "2026-12-06T14:53:09+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "publishedAt": "2026-12-06T19:53:07+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Air India responds after passenger flags pilot’s conduct on Kolkata-Delhi flight: ‘The flight operated and landed normally’",
+      "url": "https://www.hindustantimes.com/trending/air-india-responds-after-passenger-flags-pilot-s-conduct-on-kolkata-delhi-flight-the-flight-operated-and-landed-normally-101796573077913.html",
+      "publishedAt": "2026-12-06T16:19:19Z"
+    },
+    {
+      "index": 30,
+      "headline": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+      "publishedAt": "2026-12-04T22:07:57+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Paychecks in America aren’t keeping up with inflation",
+      "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
+      "publishedAt": "2026-12-04T13:34:58+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "India Puts Revamped Stock Closing Auction Rules to the Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+      "publishedAt": "2026-12-07T01:00:00+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "publishedAt": "2026-12-07T01:31:08+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+      "publishedAt": "2026-12-07T04:54:11+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "50 Plus Finance",
+      "url": "http://www.50plusfinance.com/feeds/5507141466118553920/comments/default",
+      "publishedAt": "2026-12-07T04:53:33.000000Z"
+    },
+    {
+      "index": 36,
+      "headline": "France Pushes MiCA Liability Rule That Could Make Crypto Platforms Pay for DeFi Failures",
+      "url": "https://finance.biggo.com/news/a79f926e-6bb1-4213-b3cb-33b1dea99a5b",
+      "publishedAt": "2026-12-06T16:35:00Z"
+    },
+    {
+      "index": 37,
+      "headline": "Stocks Slip as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "publishedAt": "2026-12-06T22:12:43+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/india-private-banks-narrow-gap-with-state-lenders-as-rates-rise",
+      "publishedAt": "2026-12-07T02:38:01+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+      "publishedAt": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+      "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+      "publishedAt": "2026-12-06T15:10:46+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "publishedAt": "2026-12-06T23:32:20+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Norwegian Sun's 21-night Dubai cruise canceled over Middle East safety",
+      "url": "https://www.foxnews.com/travel/major-cruise-line-abruptly-cancels-upcoming-sailing-due-security-concerns",
+      "publishedAt": "2026-12-06T16:58:40Z"
+    },
+    {
+      "index": 43,
+      "headline": "Trying Ham Sandwiches at Subway, Jimmy John's, Jersey Mike's, Best One",
+      "url": "https://www.businessinsider.com/which-chain-best-ham-sandwich-subway-jimmy-johns-jersey-mikes-2026-12",
+      "publishedAt": "2026-12-06T16:18:00Z"
+    },
+    {
+      "index": 44,
+      "headline": "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never",
+      "url": "https://247wallst.com/personal-finance/2026/12/06/she-worked-as-a-secretary-at-abbott-laboratories-for-43-years-lived-in-a-one-bedroom-cottage-and-bought-her-clothes-at-rummage-sales-in-1935-she-spent-180-on-three-shares-of-company-stock-and-never/",
+      "publishedAt": "2026-12-06T16:18:00Z"
+    },
+    {
+      "index": 45,
+      "headline": "50 Plus Finance",
+      "url": "http://www.50plusfinance.com/feeds/4750690268978655444/comments/default",
+      "publishedAt": "2026-12-07T04:53:33.000000Z"
+    },
+    {
+      "index": 46,
+      "headline": "Trump Media’s week-old loans from the president’s crypto allies are already under strain",
+      "url": "https://www.citationneeded.news/trump-media-bitcoin-loans-margin-calls/",
+      "publishedAt": "2026-12-06T16:30:53Z"
+    },
+    {
+      "index": 47,
+      "headline": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
+      "url": "https://www.today.com/video/it-s-not-too-late-to-save-on-holiday-gifts-where-to-find-deals-274650181649",
+      "publishedAt": "2026-12-04T13:21:12+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+      "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+      "publishedAt": "2026-12-06T18:09:29+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+      "publishedAt": "2026-12-06T23:00:00+00:00"
+    }
+  ]
+}
