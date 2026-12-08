@@ -1,0 +1,723 @@
+{
+  "analysis": {
+    "analysis_date": "December 08, 2026",
+    "analysis_time": "05:02",
+    "executive_summary": {
+      "key_highlights": [
+        "Fed Policy Clash & 23-Hour Trading Launch: U.S. equity futures are mixed-to-firm as Nasdaq and NYSE initiate historic 23-hour, 5-day trading ahead of an expected Fed rate hike, despite President Trump publicly demanding a 'giant' rate cut.",
+        "Nvidia Governance & National Security Crisis: NVDA shares extend losses after CEO Jensen Huang's personal affair delayed financial filings, compounded by congressional scrutiny over personal devices taken to China and potential Senate funding holds.",
+        "AI Trade Repricing & Mega-Deal Collapses: AI valuations face a reality check as Oracle nears a technical death cross, Microsoft reprices beyond OpenAI exposure, and AI startup Anything folds; meanwhile, Tesla-SpaceX merger talks and Brighthouse's $4.1B sale collapsed.",
+        "China Commodity Restocking & Cheap Credit: China rebuilt oil stockpiles above pre-war import levels, surged November copper imports via arbitrage, reiterated stock and property support, and saw booming yuan and Panda bond borrowing.",
+        "APAC Macro Divergence & Retail Froth: Japan's revised GDP showed a deeper export-driven contraction while Australian business confidence weakened, yet leveraged retail speculation hit records in India and surged in Taiwan ETFs.",
+        "Crypto Stress & Selective PE Deployment: Plummeting bitcoin prices are straining crypto-exposed equities like Trump Media, while institutional capital remains active via TPG and Canada Pension Fund's $6.5B ParetoHealth buyout."
+      ],
+      "market_sentiment_score": 46,
+      "overall_sentiment": "neutral",
+      "headline_sources": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        18,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        30,
+        32,
+        34,
+        35,
+        36,
+        41,
+        44,
+        47,
+        49,
+        50,
+        51
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Bifurcated and pressured by governance shocks, technical breakdowns, and AI monetization scrutiny.",
+          "implications": "Nvidia's delayed financial filing and China-device testimony heighten regulatory and export-control risks across semiconductors, reinforced by reports of $7.5B in U.S. funding backing SE Asia data centers serving Chinese AI firms. Oracle's approaching death cross, Microsoft's valuation reset, and Anything's shutdown signal rotation away from AI hype toward scaled distribution such as Meta's EU WhatsApp AI agent.",
+          "headline_sources": [
+            2,
+            5,
+            7,
+            16,
+            18,
+            27,
+            28,
+            29,
+            30,
+            48,
+            50,
+            51
+          ]
+        },
+        {
+          "sector": "Commodities & Energy",
+          "trend": "Resilient copper and steady gold contrasted with softer crude prices despite Chinese restocking.",
+          "implications": "China's copper arbitrage surge and oil stock rebuilding above pre-war levels provide a physical demand floor, while Australia's rare-earth investor lawsuit underscores resource nationalism. Gold holds steady as investors hedge Fed rate-hike uncertainty.",
+          "headline_sources": [
+            1,
+            4,
+            15,
+            35,
+            38,
+            43,
+            46,
+            47
+          ]
+        },
+        {
+          "sector": "Financials, Market Infrastructure & Crypto",
+          "trend": "Structural expansion in U.S. trading hours alongside M&A friction, crypto drawdowns, and elevated APAC retail leverage.",
+          "implications": "NYSE and Nasdaq's 23-hour trading rollout boosts long-term exchange volume and data potential while introducing overnight liquidity risk. Brighthouse's failed $4.1B sale reflects insurance M&A hurdles, bitcoin's plunge pressures crypto-proxy stocks like Trump Media, and record leveraged retail bets in India and Taiwan elevate correction risk.",
+          "headline_sources": [
+            9,
+            11,
+            13,
+            22,
+            24,
+            25,
+            41,
+            42
+          ]
+        },
+        {
+          "sector": "Global Fixed Income & Rates",
+          "trend": "Divergent global rate paths featuring hawkish Fed expectations, stabilizing JGBs, and cheap yuan funding.",
+          "implications": "An expected Fed hike amid White House cut demands raises U.S. policy volatility and central-bank credibility risk. Conversely, firm Japan 30-year JGB auction demand, Japanese buying of German Bunds at a 20-month high, and iron ore giants tapping China's Panda bond market reflect active global carry and duration reallocation.",
+          "headline_sources": [
+            10,
+            12,
+            19,
+            23,
+            38,
+            44,
+            47
+          ]
+        },
+        {
+          "sector": "Healthcare, Industrials & Defense",
+          "trend": "Large-scale private equity healthcare buyouts and Indian defense wins offset terminated mega-mergers.",
+          "implications": "TPG and Canada Pension Fund's $6.5B ParetoHealth buyout highlights institutional appetite for healthcare cost-management platforms. Bharat Forge's fifth-gen fighter jet consortium win bolsters India's defense indigenization theme, while Tesla and SpaceX ending merger talks removes a major speculative overhang.",
+          "headline_sources": [
+            6,
+            26,
+            49
+          ]
+        }
+      ],
+      "key_themes": [
+        "Federal Reserve independence tension ahead of an expected rate hike",
+        "Historic Wall Street shift to 23-hour, 5-day equity trading",
+        "Corporate governance, delayed-filing, and U.S.-China national security risk at Nvidia",
+        "AI valuation rationalization vs. consumer/enterprise automation adoption",
+        "China's commodity restocking, stimulus vows, and low-rate yuan financing boom",
+        "APAC divergence: Japan/Australia economic softening vs. India/Taiwan retail leverage froth"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14,
+        15,
+        18,
+        19,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        38,
+        41,
+        43,
+        44,
+        47,
+        49,
+        50,
+        51
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Nvidia Governance, Filing Delay & U.S.-China Tech Restrictions",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim single-stock NVDA concentration, deploy protective collars, and diversify semiconductor exposure away from China-sensitive bottlenecks.",
+        "headline_sources": [
+          7,
+          16,
+          27,
+          28,
+          29,
+          51
+        ]
+      },
+      {
+        "risk_factor": "Fed Rate-Hike Shock & Political Interference Volatility",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Maintain intermediate bond duration, hold gold as a policy-uncertainty hedge, and avoid portfolio leverage ahead of the FOMC decision.",
+        "headline_sources": [
+          8,
+          23,
+          38,
+          44
+        ]
+      },
+      {
+        "risk_factor": "Overnight Liquidity Gaps Under 23-Hour U.S. Trading",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Use limit orders exclusively during extended sessions and calibrate stop-losses for thinner overnight order books.",
+        "headline_sources": [
+          25,
+          34,
+          41
+        ]
+      },
+      {
+        "risk_factor": "APAC Retail Leverage Unwind & Macro Deterioration",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid leveraged retail ETFs in Taiwan and crowded momentum equities in India; underweight Japan export cyclicals and Australian domestic exposure.",
+        "headline_sources": [
+          11,
+          14,
+          22,
+          32
+        ]
+      },
+      {
+        "risk_factor": "AI Valuation Reset & Crypto Drawdown Contagion",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Focus AI allocations on cash-generative incumbents with technical support and avoid speculative crypto-proxy equities.",
+        "headline_sources": [
+          13,
+          18,
+          30,
+          50
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate copper producers and China-linked industrial metals on pullbacks",
+          "rationale": "China's November copper import jump, oil stock rebuilding, and renewed stimulus pledges support physical demand even amid Fed tightening.",
+          "tickers": [
+            "FCX",
+            "SCCO",
+            "COPX",
+            "BHP"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            4,
+            36,
+            43,
+            47
+          ]
+        },
+        {
+          "recommendation": "Build long-term positions in U.S. exchange operators benefiting from 23-hour trading",
+          "rationale": "Expanding Nasdaq and NYSE to 23-hour, 5-day trading unlocks global retail/institutional volume, market-data fees, and clearing growth.",
+          "tickers": [
+            "NDAQ",
+            "ICE"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            25,
+            34,
+            41
+          ]
+        },
+        {
+          "recommendation": "Favor scaled AI consumer/enterprise platforms over pure-play AI hype",
+          "rationale": "Meta's EU launch of its Muse AI agent across WhatsApp shows tangible product monetization while startups like Anything fold and hardware leaders face governance turmoil.",
+          "tickers": [
+            "META"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            2,
+            18,
+            27
+          ]
+        },
+        {
+          "recommendation": "Target Indian defense and selective primary-market beneficiaries",
+          "rationale": "Bharat Forge's fifth-gen fighter jet consortium win provides multi-year backlog visibility, while Tata Sons' IPO planning and Cholamandalam's $540M sale signal active institutional demand.",
+          "tickers": [
+            "BHARATFORG.NS",
+            "INDA"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            9,
+            26,
+            42
+          ]
+        },
+        {
+          "recommendation": "Allocate selectively to healthcare services and alternative asset managers",
+          "rationale": "TPG and CPP's $6.5B ParetoHealth buyout demonstrates active private capital deployment and resilient demand for employer healthcare cost-containment platforms.",
+          "tickers": [
+            "TPG",
+            "XLV"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            49
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim overweight Nvidia exposure and hedge semiconductor risk",
+          "rationale": "Delayed SEC filings linked to CEO governance issues and escalating congressional national-security scrutiny create asymmetric headline and multiple-compression risk.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            16,
+            27,
+            28,
+            51
+          ]
+        },
+        {
+          "recommendation": "Hold gold and core sovereign bonds as Fed-week hedges",
+          "rationale": "Gold is steadying ahead of an expected Fed hike amid White House criticism, while strong Japanese demand for German Bunds and 30-year JGBs anchors global duration.",
+          "tickers": [
+            "GLD",
+            "IEF",
+            "BNDX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            10,
+            19,
+            23,
+            38,
+            44
+          ]
+        },
+        {
+          "recommendation": "Reduce technically vulnerable enterprise tech and crypto-proxy equities",
+          "rationale": "Oracle is nearing a death cross ahead of earnings, Microsoft is repricing away from OpenAI-proxy status, and plunging bitcoin is squeezing leveraged proxies like Trump Media.",
+          "tickers": [
+            "ORCL",
+            "MSFT",
+            "DJT",
+            "IBIT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            30,
+            50
+          ]
+        },
+        {
+          "recommendation": "Underweight Japan export-heavy equities and Australian cyclicals",
+          "rationale": "Japan's deeper revised GDP contraction on weak exports and deteriorating Australian business confidence signal near-term earnings pressure.",
+          "tickers": [
+            "EWJ",
+            "EWA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            14,
+            32
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Expect elevated two-way volatility over the next 1-3 months as markets digest this week's expected Fed rate hike amid political pushback, early liquidity discovery under Wall Street's 23-hour trading regime, Nvidia's delayed financial filing and congressional fallout, and Oracle's earnings test.",
+      "long_term": "Constructive but highly selective over 6-12 months: global market-structure expansion, scaled AI application monetization, private equity deal activity, China's commodity restocking, and India's defense and capital-markets growth offer durable upside, tempered by U.S.-China tech decoupling and tighter-for-longer U.S. policy.",
+      "key_catalysts": [
+        "Federal Reserve rate decision and forward guidance amid White House pressure for cuts",
+        "Nvidia's delayed financial filing release and potential Senate funding or export-control actions",
+        "Oracle earnings report testing technical death-cross levels and enterprise AI demand",
+        "Early volume, spread, and overnight gap behavior in NYSE/Nasdaq 23-hour trading",
+        "Cholamandalam's $540M share sale next week and Tata Sons IPO structuring progress",
+        "Concrete policy follow-through on China's vows to support equities and real estate"
+      ],
+      "watch_list": [
+        "FOMC rate-hike path, dot plot, and U.S. Treasury yield curve reaction",
+        "NVDA SEC filing timeline, congressional probes, and scrutiny of SE Asia AI data-center funding",
+        "Extended-hours bid-ask spreads and overnight volatility on NYSE and Nasdaq",
+        "Bitcoin price floor and balance-sheet stress across crypto-proxy stocks",
+        "Retail margin debt in India and leveraged ETF inflows in Taiwan",
+        "Copper, crude oil, and gold trends relative to China import data and USD moves",
+        "Japan export momentum, 30-year JGB yields, and Australian business confidence readings"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        19,
+        22,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30,
+        32,
+        34,
+        36,
+        38,
+        41,
+        42,
+        43,
+        44,
+        49,
+        51
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+      "publishedAt": "2026-12-08T02:52:08+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Meta Launches Muse AI Agent In EU, Bringing Task Automation To WhatsApp And Connected Apps",
+      "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-launches-muse-ai-agent-164636475.html",
+      "publishedAt": "2026-12-07T16:46:36Z"
+    },
+    {
+      "index": 3,
+      "headline": "Bus maker Alexander Dennis sues combined authority over 'unfair' deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3174vzwk8nlo",
+      "publishedAt": "2026-12-07T16:53:24Z"
+    },
+    {
+      "index": 4,
+      "headline": "China Copper Imports Jumped in November as Arbitrage Window Open",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+      "publishedAt": "2026-12-08T03:38:15+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers - BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "publishedAt": "2026-12-06T21:27:55Z"
+    },
+    {
+      "index": 6,
+      "headline": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "publishedAt": "2026-12-07T12:03:13+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
+      "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+      "publishedAt": "2026-12-06T14:53:09+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-07T01:14:50Z"
+    },
+    {
+      "index": 9,
+      "headline": "Cholamandalam Is Said to Plan $540 Million Share Sale Next Week",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/cholamandalam-is-said-to-plan-540-million-share-sale-next-week",
+      "publishedAt": "2026-12-08T04:34:16+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+      "publishedAt": "2026-12-08T02:16:27+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings",
+      "publishedAt": "2026-12-07T23:57:54+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/yuan-borrowing-booms-even-as-foreign-demand-wanes-bis-says",
+      "publishedAt": "2026-12-07T12:00:00+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "publishedAt": "2026-12-07T17:00:03Z"
+    },
+    {
+      "index": 14,
+      "headline": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
+      "publishedAt": "2026-12-07T23:56:50+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Australia Sues China-Linked Rare Earth Firm Investors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
+      "publishedAt": "2026-12-07T23:35:22+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "What the Transcript From Jensen Huang’s Testimony Reveals",
+      "url": "https://www.today.com/video/new-details-on-jensen-huang-s-private-testimony-with-congress-274764869686",
+      "publishedAt": "2026-12-07T12:30:19+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Breach at Hong Kong Cinema Chain Broadway Circuit Exposes Data of 30,000 Members",
+      "url": "https://oodaloop.com/briefs/cyber/breach-at-hong-kong-cinema-chain-broadway-circuit-exposes-data-of-30000-members/",
+      "publishedAt": "2026-12-07T16:59:08Z"
+    },
+    {
+      "index": 18,
+      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedAt": "2026-12-06T21:42:49Z"
+    },
+    {
+      "index": 19,
+      "headline": "Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
+      "publishedAt": "2026-12-08T03:41:09+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster - Fox Business",
+      "url": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster",
+      "publishedAt": "2026-12-06T23:31:43Z"
+    },
+    {
+      "index": 21,
+      "headline": "UK urges India to resolve Scotch whisky tariff dispute as bulk shipments remain stuck at customs",
+      "url": "https://www.livemint.com/news/world/uk-urges-india-to-resolve-scotch-whisky-tariff-dispute-as-bulk-shipments-remain-stuck-at-customs-details-11796702580390.html",
+      "publishedAt": "2026-12-08T04:36:48.000000Z"
+    },
+    {
+      "index": 22,
+      "headline": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
+      "publishedAt": "2026-12-08T02:31:00+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
+      "publishedAt": "2026-12-06T23:29:06Z"
+    },
+    {
+      "index": 24,
+      "headline": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian",
+      "publishedAt": "2026-12-07T06:45:03+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Wall Street Begins 23-Hour Trading Day for Nasdaq, NYSE",
+      "url": "https://www.today.com/video/wall-street-begins-23-hour-trading-day-for-nasdaq-nyse-274763333907",
+      "publishedAt": "2026-12-07T12:36:04+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Bharat Forge-led consortium wins project to develop India's fifth-gen fighter jet",
+      "url": "https://www.indiatoday.in/india/story/amca-project-bharat-forge-beml-data-patterns-win-indigenous-stealth-fighter-bid-3056293-2026-12-07",
+      "publishedAt": "2026-12-07T16:47:05Z"
+    },
+    {
+      "index": 27,
+      "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.com/news/articles/cmvg2ljp9lrdo",
+      "publishedAt": "2026-12-07T16:46:39Z"
+    },
+    {
+      "index": 28,
+      "headline": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "publishedAt": "2026-12-07T21:28:13+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "US$7.5B in US funding said to fuel Southeast Asia data centers serving Chinese AI firms",
+      "url": "https://www.digitimes.com/news/a20261208VL213/data-asia-data-center-investment-nvidia.html",
+      "publishedAt": "2026-12-08T04:41:07.000000Z"
+    },
+    {
+      "index": 30,
+      "headline": "Oracle Stock Edges Toward a Death Cross: Will Earnings Help to Turn the Tide? - Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide",
+      "publishedAt": "2026-12-06T22:00:05Z"
+    },
+    {
+      "index": 31,
+      "headline": "Sea business owners object to Greggs restaurant plans",
+      "url": "https://www.bbc.com/news/articles/cmj4r0zkjye2o",
+      "publishedAt": "2026-12-07T16:55:17Z"
+    },
+    {
+      "index": 32,
+      "headline": "Australian Business Confidence Deteriorates as Economy Weakens",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens",
+      "publishedAt": "2026-12-08T00:30:00+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Inside Look at Which Subscription Services Are Really Worth It",
+      "url": "https://www.today.com/video/do-you-really-get-bang-for-your-buck-with-subscription-services-274769477788",
+      "publishedAt": "2026-12-07T14:29:34+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
+      "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0",
+      "publishedAt": "2026-12-06T23:27:00Z"
+    },
+    {
+      "index": 35,
+      "headline": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "publishedAt": "2026-12-07T22:06:56+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "China Repeats Vow to Support Stocks, Real Estate",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
+      "publishedAt": "2026-12-08T00:42:27+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Bus maker Alexander Dennis sues combined authority over 'unfair' deal",
+      "url": "https://www.bbc.com/news/articles/c3174vzwk8nlo",
+      "publishedAt": "2026-12-07T16:53:24Z"
+    },
+    {
+      "index": 38,
+      "headline": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+      "publishedAt": "2026-12-07T23:30:12+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Amal Clooney proves a festive red knit can look sophisticated as she makes new career announcement",
+      "url": "https://www.harpersbazaar.com/uk/fashion/shopping/a74630625/amal-clooney-red-knitwear/",
+      "publishedAt": "2026-12-07T16:40:59Z"
+    },
+    {
+      "index": 40,
+      "headline": "Lower Sackville hospital wait times spiking, NDP says",
+      "url": "https://halifax.citynews.ca/2026/12/07/nova-scotias-ndp-calls-for-fixes-to-halifax-area-hospitals-growing-wait-times/",
+      "publishedAt": "2026-12-07T17:01:27Z"
+    },
+    {
+      "index": 41,
+      "headline": "Wall Street begins trading 23 hours a day, 5 days a week",
+      "url": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
+      "publishedAt": "2026-12-07T17:38:47+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
+      "publishedAt": "2026-12-07T11:29:00+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+      "publishedAt": "2026-12-08T02:08:51+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+      "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+      "publishedAt": "2026-12-06T18:09:29+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Rabbi Dov Berkowitz, 78, AH - Anash.org",
+      "url": "https://anash.org/rabbi-dov-berkowitz-78-ah/",
+      "publishedAt": "2026-12-06T20:58:04Z"
+    },
+    {
+      "index": 46,
+      "headline": "Latest Oil Market News and Analysis for Dec. 8",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+      "publishedAt": "2026-12-07T23:03:28+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond",
+      "publishedAt": "2026-12-07T21:00:00+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+      "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+      "publishedAt": "2026-12-06T15:10:46+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
+      "publishedAt": "2026-12-07T18:47:11+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists",
+      "url": "https://seekingalpha.com/article/4975642-microsoft-stock-market-dumping-openai-proxy-that-no-longer-exists",
+      "publishedAt": "2026-12-08T04:50:53.000000Z"
+    },
+    {
+      "index": 51,
+      "headline": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says - CBS News",
+      "url": "https://www.cbsnews.com/news/jensen-huang-lingering-questions-affair-china-chips-60-minutes/",
+      "publishedAt": "2026-12-07T00:37:07Z"
+    }
+  ]
+}
