@@ -1,0 +1,753 @@
+{
+  "analysis": {
+    "analysis_date": "December 09, 2026",
+    "analysis_time": "05:06",
+    "executive_summary": {
+      "key_highlights": [
+        "Risk-off sentiment grips equities as S&P 500 posts back-to-back losses and Nasdaq futures slip on AI governance, safety, and earnings concerns, while US Treasuries catch a safe-haven bid.",
+        "Nvidia faces an acute corporate and political crisis, racing to file its 10-Q to preserve shelf-registration fundraising access while congressional scrutiny intensifies over China technology agreements and Jensen Huang's testimony.",
+        "The Federal Reserve is poised for its second rate hike of 2026 amid overt political friction after Trump demanded a 'giant' rate cut, keeping gold range-bound and raising 2027 rate-path uncertainty.",
+        "Crypto-exposed balance sheets are under severe stress as Bitcoin's slump leaves Strategy $23.7B underwater and triggers a margin call for Trump Media.",
+        "US market structure enters a new era as NYSE and Nasdaq begin 23-hour, 5-day-a-week trading, increasing overnight liquidity and cross-session volatility risks.",
+        "Asian markets show sharp divergence: Citi slashed Korea's Kospi target by 25% and Chinese/Philippine property developers face acute credit stress, while India's equity placements surpass $10B.",
+        "Standout bright spots include Eli Lilly's next-gen GLP-1 candidate outperforming Zepbound, AutoZone's 20.9% EPS jump, and Intuit's QuickBooks integration with Anthropic's Claude."
+      ],
+      "market_sentiment_score": 34,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        2,
+        3,
+        11,
+        12,
+        13,
+        15,
+        17,
+        20,
+        22,
+        24,
+        25,
+        26,
+        32,
+        33,
+        35,
+        38,
+        40,
+        43,
+        45,
+        46,
+        53
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Broad sell-off driven by Nvidia filing/governance risks, AI safety litigation, and regulatory pressure.",
+          "implications": "Near-term multiple compression for megacap AI hardware and foundation-model leaders as Nvidia's 10-Q delay threatens capital-raising flexibility and Microsoft pushes mandatory AI safety controls; enterprise workflow integrations like Intuit-Anthropic remain a resilient monetization channel.",
+          "headline_sources": [
+            1,
+            2,
+            3,
+            13,
+            18,
+            20,
+            22,
+            26,
+            34,
+            39,
+            44,
+            45,
+            47,
+            50,
+            53
+          ]
+        },
+        {
+          "sector": "Financials & Market Infrastructure",
+          "trend": "Structural trading-hours expansion paired with rising crypto-leverage and Asian credit stress.",
+          "implications": "NYSE and Nasdaq's 23x5 trading launch and SGX's planned prediction market boost exchange volumes and fee diversity, but overnight gap risks and margin-call spillovers from Bitcoin's slump tighten risk-management scrutiny.",
+          "headline_sources": [
+            9,
+            12,
+            15,
+            24,
+            25,
+            38,
+            46
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Tug-of-war between Middle East maritime disruption and structural 2027 oversupply.",
+          "implications": "Fujairah supertanker U-turns inject short-term geopolitical risk premium into crude, yet Morgan Stanley's Brent downgrade signals medium-term headwinds; copper strengthens on Fed demand signals while gold consolidates ahead of the rate decision and M&A stalls after Gold Fields dropped its Northern Star bid.",
+          "headline_sources": [
+            4,
+            6,
+            19,
+            21,
+            23,
+            35,
+            42,
+            51,
+            52
+          ]
+        },
+        {
+          "sector": "Healthcare & Pharmaceuticals",
+          "trend": "Continued innovation leadership in metabolic and obesity therapies.",
+          "implications": "Eli Lilly's experimental GLP-1 showing stronger efficacy than Zepbound reinforces its competitive moat and provides defensive growth insulation during tech-led equity drawdowns.",
+          "headline_sources": [
+            43
+          ]
+        },
+        {
+          "sector": "Consumer, Automotive & Industrials",
+          "trend": "Selective earnings resilience offset by M&A retrenchment and FX headwinds.",
+          "implications": "AutoZone's 20.9% EPS beat demonstrates aftermarket durability despite peso headwinds and softer November trends; Tesla and SpaceX ending merger talks removes mega-deal speculation, while US defense modularity programs create contract opportunities across seven aerospace bidders.",
+          "headline_sources": [
+            28,
+            33,
+            36
+          ]
+        },
+        {
+          "sector": "Global Real Estate & Emerging Markets",
+          "trend": "Credit deterioration in Asian property and rising North American rental vacancies, contrasted with Indian equity inflows.",
+          "implications": "Vista Land's looming bond miss, a $3.6B Chinese developer selloff, and Canada's highest apartment vacancy rate since 1997 point to global real estate pressure under higher-for-longer rates; India's $10B+ share placement boom and Indonesia's 25% IPO pop highlight selective EM capital rotation away from Korea's Kospi.",
+          "headline_sources": [
+            11,
+            25,
+            29,
+            31,
+            38,
+            46,
+            48
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI Reckoning: Governance, Filing Risk, and Mandatory Safety Regulation",
+        "Hawkish Fed vs. Political Pressure Ahead of Second 2026 Rate Hike",
+        "Market Structure Evolution: 23x5 Wall Street Trading & Asian Prediction Markets",
+        "Crypto Leverage Unwind and Corporate Treasury Contagion",
+        "Geopolitical Energy Shocks vs. 2027 Oil Surplus Outlook",
+        "Asia-Pacific Divergence: India Fundraising Boom vs. Korea Earnings Cuts and Property Credit Stress"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        9,
+        11,
+        12,
+        15,
+        17,
+        21,
+        24,
+        25,
+        26,
+        38,
+        40,
+        41,
+        46,
+        51
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Nvidia 10-Q Delay & Congressional/China Governance Fallout",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated semiconductor and AI-beta exposure; use Nasdaq put spreads or collar strategies until filing status and legislative funding threats clarify.",
+        "headline_sources": [
+          2,
+          3,
+          20,
+          22,
+          26,
+          50,
+          53
+        ]
+      },
+      {
+        "risk_factor": "Federal Reserve Rate Hike & Central Bank Independence Friction",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce exposure to long-duration unprofitable tech; stagger Treasury duration and maintain cash/short-term bill buffers ahead of the FOMC statement and 2027 dot-plot guidance.",
+        "headline_sources": [
+          17,
+          32,
+          40,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Crypto-Equity Margin Call Contagion",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid leveraged corporate Bitcoin proxies and high-beta crypto equities; enforce strict stop-losses and monitor forced liquidation flows.",
+        "headline_sources": [
+          12
+        ]
+      },
+      {
+        "risk_factor": "AI Regulatory & Litigation Overhang",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Favor AI adopters with clear enterprise compliance frameworks over consumer-facing LLM operators exposed to liability and mandatory safety restrictions.",
+        "headline_sources": [
+          1,
+          18,
+          34,
+          39,
+          45
+        ]
+      },
+      {
+        "risk_factor": "Middle East Oil Transit Disruption vs. 2027 Supply Glut",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid chasing crude oil spikes on Fujairah tanker attacks; prefer fee-based midstream infrastructure over upstream producers exposed to 2027 Brent price weakness.",
+        "headline_sources": [
+          19,
+          21,
+          23,
+          51,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Asian Property Debt Defaults & Korean Earnings Downgrades",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Underweight Chinese and Southeast Asian high-yield property developers and Korea export-heavy indices; rotate EM allocations toward India domestic growth.",
+        "headline_sources": [
+          11,
+          25,
+          38,
+          46
+        ]
+      },
+      {
+        "risk_factor": "Overnight Liquidity Gaps Under 23-Hour US Equity Trading",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Use limit orders exclusively during extended sessions and avoid thin-liquidity market orders around macro releases or single-stock headlines.",
+        "headline_sources": [
+          15,
+          24
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate Eli Lilly on clinical GLP-1 pipeline leadership",
+          "rationale": "Stronger-than-Zepbound experimental GLP-1 data extends growth visibility and offers high-margin defensive healthcare exposure during tech volatility.",
+          "tickers": [
+            "LLY"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            43
+          ]
+        },
+        {
+          "recommendation": "Gain exposure to US and Asian exchange operators",
+          "rationale": "NYSE and Nasdaq launching 23x5 trading and SGX pioneering Asian prediction markets expand trading volumes, market-data revenue, and product innovation.",
+          "tickers": [
+            "NDAQ",
+            "ICE",
+            "S68.SI"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            9,
+            15,
+            24
+          ]
+        },
+        {
+          "recommendation": "Favor enterprise AI workflow integrators and resilient specialty retail",
+          "rationale": "Intuit's QuickBooks-Claude integration monetizes AI within established enterprise workflows, while AutoZone's 20.9% EPS jump shows strong pricing power in auto aftermarket.",
+          "tickers": [
+            "INTU",
+            "AZO"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            33,
+            45
+          ]
+        },
+        {
+          "recommendation": "Rotate selective EM equity allocation toward India over Korea",
+          "rationale": "India's $10B+ corporate share placement surge reflects robust capital-market momentum, contrasting with Citi's 25% Kospi target cut.",
+          "tickers": [
+            "INDA",
+            "EPI"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            11,
+            25
+          ]
+        },
+        {
+          "recommendation": "Selectively position in fee-based energy midstream and copper",
+          "rationale": "Midstream operators like ONEOK and AltaGas benefit from export infrastructure expansion with lower 2027 Brent price sensitivity, while copper tracks resilient industrial demand signals.",
+          "tickers": [
+            "OKE",
+            "ALA.TO",
+            "COPX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            6,
+            19,
+            21,
+            52
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Increase allocation to intermediate US Treasuries and gold",
+          "rationale": "Treasuries are attracting safe-haven flows amid AI drawdown risks, and gold provides a hedge against Fed-political friction and Middle East shipping attacks.",
+          "tickers": [
+            "IEF",
+            "TLT",
+            "GLD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            17,
+            26,
+            32,
+            35,
+            40,
+            51
+          ]
+        },
+        {
+          "recommendation": "Trim or hedge concentrated Nvidia, Nasdaq, and Tesla exposure",
+          "rationale": "Nvidia's 10-Q deadline pressure and China probe create binary headline risk for Nasdaq, while collapsed Tesla-SpaceX merger talks remove a major speculative catalyst.",
+          "tickers": [
+            "NVDA",
+            "QQQ",
+            "TSLA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            3,
+            13,
+            20,
+            22,
+            26,
+            36,
+            53
+          ]
+        },
+        {
+          "recommendation": "Exit or avoid leveraged corporate Bitcoin proxies and distressed Asian property debt",
+          "rationale": "Strategy's $23.7B unrealized loss, Trump Media's margin call, Vista Land's missed-payment risk, and Chinese developer dilution present severe downside convexity.",
+          "tickers": [
+            "MSTR",
+            "DJT",
+            "EWY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            12,
+            38,
+            46
+          ]
+        },
+        {
+          "recommendation": "Hedge AUD/NZD long FX positions and avoid residential REIT overexposure",
+          "rationale": "Strategists call a peak in AUD/NZD on central bank rate divergence, while rising rental vacancies (highest since 1997 in Canada) pressure residential landlords' pricing power.",
+          "tickers": [
+            "FXA",
+            "VNQ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            29
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious to bearish over the next 1-3 months. Equities face a dual overhang from the Fed's expected second 2026 rate hike and Nvidia's 10-Q/China governance crisis, while 23-hour US trading may amplify overnight volatility. Treasuries, gold, and defensive healthcare/retail leaders should outperform high-beta AI and crypto proxies.",
+      "long_term": "Constructive but highly selective over the next 6-12 months. Once FOMC 2027 rate guidance stabilizes and AI safety standards clarify, capital should rotate from speculative AI hardware and leveraged crypto plays toward enterprise AI software monetization, GLP-1 pharma leaders, market infrastructure exchanges, and Indian equities, while oil faces structural 2027 surplus pressure.",
+      "key_catalysts": [
+        "Federal Reserve FOMC interest-rate decision and 2027 rate outlook guidance",
+        "Nvidia 10-Q filing deadline resolution and congressional response to Jensen Huang's testimony",
+        "Potential mandatory AI safety legislation and court proceedings involving consumer AI platforms",
+        "Escalation or de-escalation of tanker attacks near Fujairah and Strait of Hormuz transit routes",
+        "Margin-call and liquidation cascade monitoring across Bitcoin-leveraged public companies",
+        "Early liquidity and volatility behavior during NYSE/Nasdaq 23x5 overnight sessions",
+        "Asian developer debt restructuring outcomes (Vista Land and Chinese property issuers)"
+      ],
+      "watch_list": [
+        "NVDA 10-Q SEC filing status and WKSI/shelf-registration eligibility",
+        "FOMC rate statement, dissenting votes, and 2027 dot-plot projections",
+        "US 2-year and 10-year Treasury yields and Nasdaq 100 technical support levels",
+        "Bitcoin spot price and MSTR / DJT collateral coverage ratios",
+        "Brent crude forward curve and Fujairah shipping/insurance rates",
+        "Gold spot range breakout post-Fed and copper demand indicators",
+        "AUD/NZD rate-differential spreads and Kospi forward EPS revisions"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11,
+        12,
+        13,
+        15,
+        17,
+        21,
+        24,
+        26,
+        32,
+        34,
+        35,
+        38,
+        40,
+        41,
+        43,
+        45,
+        46,
+        51,
+        53
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Microsoft Calls for Mandatory AI Safety Controls",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-calls-for-mandatory-ai-safety-controls/",
+      "publishedAt": "2026-12-08T16:57:31Z"
+    },
+    {
+      "index": 2,
+      "headline": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
+      "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+      "publishedAt": "2026-12-08T02:22:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+      "publishedAt": "2026-12-09T01:22:46+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Gold Fields Pulls Northern Star Bid after Second Rejection",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+      "publishedAt": "2026-12-07T21:30:32+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Toronto councillor says he's lost faith in TTC CEO",
+      "url": "https://www.cp24.com/local/toronto/2026/12/08/toronto-councillor-says-he-has-lost-confidence-in-ttc-ceo/",
+      "publishedAt": "2026-12-08T17:00:09Z"
+    },
+    {
+      "index": 6,
+      "headline": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting",
+      "publishedAt": "2026-12-09T02:35:06+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping",
+      "url": "https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564",
+      "publishedAt": "2026-12-08T21:02:33+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say",
+      "publishedAt": "2026-12-09T04:39:00+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Singapore Exchange Aims to Start Prediction Market in Asia First",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-exchange-aims-to-start-prediction-market-in-asia-first",
+      "publishedAt": "2026-12-09T01:59:57+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Morgan Motors fined after worker's cancer diagnosis",
+      "url": "https://www.bbc.com/news/articles/ckn80pjegnqxo",
+      "publishedAt": "2026-12-08T16:52:26Z"
+    },
+    {
+      "index": 11,
+      "headline": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+      "publishedAt": "2026-12-09T01:23:06+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Bitcoin Slump Leaves Strategy $23.7 Billion Underwater as Trump Media Faces Margin Call",
+      "url": "https://finance.biggo.com/news/a869ff49-0a68-48b5-8b60-ab2986d36479",
+      "publishedAt": "2026-12-08T16:55:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-08T03:45:46Z"
+    },
+    {
+      "index": 14,
+      "headline": "Inside Look at Which Subscription Services Are Really Worth It",
+      "url": "https://www.today.com/video/do-you-really-get-bang-for-your-buck-with-subscription-services-274769477788",
+      "publishedAt": "2026-12-07T14:29:34+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Wall Street begins trading 23 hours a day, 5 days a week",
+      "url": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
+      "publishedAt": "2026-12-07T17:38:47+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Lower East Side salon owner: Attack followed anti-Asian rant - ABC7 New York",
+      "url": "https://abc7ny.com/post/lower-east-side-nail-salon-owner-says-attack-followed-anti-chinese-slurs/20128737/",
+      "publishedAt": "2026-12-07T23:03:35Z"
+    },
+    {
+      "index": 17,
+      "headline": "The Federal Reserve is poised to hike interest rates for the second time this year",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+      "publishedAt": "2026-12-09T00:00:40+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic?",
+      "url": "https://www.fool.com/investing/2026/12/08/could-openai-s-struggles-be-a-sign-of-things-to-come-for-anthropic/",
+      "publishedAt": "2026-12-08T16:55:01Z"
+    },
+    {
+      "index": 19,
+      "headline": "ONEOK, Inc. (OKE) Presents at 25th Annual Wells Fargo Energy and Power Symposium 2026 Transcript",
+      "url": "https://seekingalpha.com/article/4976106-oneok-inc-oke-presents-at-25th-annual-wells-fargo-energy-and-power-symposium-2026-transcript",
+      "publishedAt": "2026-12-09T04:35:09.000000Z"
+    },
+    {
+      "index": 20,
+      "headline": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "publishedAt": "2026-12-07T21:28:13+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
+      "publishedAt": "2026-12-09T02:54:15+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows - AP News",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+      "publishedAt": "2026-12-07T23:50:00Z"
+    },
+    {
+      "index": 23,
+      "headline": "Latest Oil Market News and Analysis for Dec. 9",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+      "publishedAt": "2026-12-08T23:05:14+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Wall Street Begins 23-Hour Trading Day for Nasdaq, NYSE",
+      "url": "https://www.today.com/video/wall-street-begins-23-hour-trading-day-for-nasdaq-nyse-274763333907",
+      "publishedAt": "2026-12-07T12:36:04+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush",
+      "publishedAt": "2026-12-09T02:33:15+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Nasdaq Futures Fall on AI Worries, Treasuries Gain: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-08T22:08:46+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "He spent 4 decades climbing Accenture's career ladder. Then he got fired. - Business Insider",
+      "url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12#article",
+      "publishedAt": "2026-12-07T23:59:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "A Massed Modular Aircraft built to haul a 2,800-pound payload went into design at seven companies, including the one that builds the 66-foot MQ-9 Reaper, and Air Force leaders said in September they want the bare airframe at about $10 million - Autonocion.com",
+      "url": "https://www.autonocion.com/us/massed-modular-aircraft-2800-pound-payload/",
+      "publishedAt": "2026-12-07T23:30:00Z"
+    },
+    {
+      "index": 29,
+      "headline": "Rent increases slow as apartment vacancies hit highest mark since 1997, CMHC says",
+      "url": "https://www.cbc.ca/news/business/cmhc-rental-report-2026-9.7452602",
+      "publishedAt": "2026-12-08T16:47:34Z"
+    },
+    {
+      "index": 30,
+      "headline": "How India’s Powerful Home Minister Scored a Key Win for Modi",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/how-india-s-powerful-home-minister-scored-a-key-win-for-modi",
+      "publishedAt": "2026-12-09T04:01:05+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+      "publishedAt": "2026-12-09T03:27:37+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+      "publishedAt": "2026-12-09T03:43:18+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "[AutoZone Q1 2027 Earnings Call] AutoZone Posts 20.9% EPS Surge to $37.51 as Sales Top $5 Billion, But Warns of $0.80 Peso Headwind and Choppy November - BigGo Finance",
+      "url": "https://finance.biggo.com/news/US_AZO_2026-12-08",
+      "publishedAt": "2026-12-08T16:54:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "ChatGPT spoke about ‘executing children’: AI helped teenager plan mass shooting, newly-released court documents allege",
+      "url": "https://www.livemint.com/news/world/chatgpt-spoke-about-executing-children-ai-helped-teenager-plan-mass-shooting-newly-released-court-documents-allege-11796788480631.html",
+      "publishedAt": "2026-12-09T04:29:21.000000Z"
+    },
+    {
+      "index": 35,
+      "headline": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+      "publishedAt": "2026-12-08T23:26:45+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "publishedAt": "2026-12-07T12:03:13+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Govt tables 5 Bills to revise 2027 tax measures – Zambia: News Diggers!",
+      "url": "https://diggers.news/business/2026/12/09/govt-tables-5-bills-to-revise-2027-tax-measures/",
+      "publishedAt": "2026-12-09T04:30:41.000000Z"
+    },
+    {
+      "index": 38,
+      "headline": "Philippine Builder Vista Land Risks First Bond Payment Miss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+      "publishedAt": "2026-12-09T00:48:57+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.com/news/articles/c5vg2zxnz743o",
+      "publishedAt": "2026-12-08T16:51:37Z"
+    },
+    {
+      "index": 40,
+      "headline": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+      "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+      "publishedAt": "2026-12-06T18:09:29+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/garretty-sees-fed-cautious-on-2027-interest-rate-outlook-video",
+      "publishedAt": "2026-12-09T02:54:37+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
+      "publishedAt": "2026-12-09T04:24:38+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says - The Washington Post",
+      "url": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/",
+      "publishedAt": "2026-12-08T03:52:35Z"
+    },
+    {
+      "index": 44,
+      "headline": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+      "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+      "publishedAt": "2026-12-06T15:10:46+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Intuit and Anthropic Let Businesses Use QuickBooks in Claude",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/",
+      "publishedAt": "2026-12-08T16:47:31Z"
+    },
+    {
+      "index": 46,
+      "headline": "Chinese Developer’s Rights Issue Triggers $3.6 Billion Selloff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
+      "publishedAt": "2026-12-08T13:11:42+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Politics/vance-huang-investigation-relationship-alleged-chinese-spy/story?id\\\\u003d138732870",
+      "publishedAt": "2026-12-08T02:37:29Z"
+    },
+    {
+      "index": 48,
+      "headline": "Luxury Villa Operator NOTA Shares Tumble 23% on Tokyo Debut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+      "publishedAt": "2026-12-09T00:18:45+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Buss Family Nears Deal to Sell Remaining Shares of LA Lakers",
+      "url": "https://www.today.com/video/buss-family-nears-deal-to-sell-remaining-shares-of-la-lakers-274881093912",
+      "publishedAt": "2026-12-08T18:39:54+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "What the Transcript From Jensen Huang’s Testimony Reveals",
+      "url": "https://www.today.com/video/new-details-on-jensen-huang-s-private-testimony-with-congress-274764869686",
+      "publishedAt": "2026-12-07T12:30:19+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "Oil Supertankers Bound for Fujairah U-Turn After Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+      "publishedAt": "2026-12-08T07:04:37+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "AltaGas to proceed expanding B.C. petroleum gas export terminal",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/altagas-vopak-approve-next-expansion-to-bc-petroleum-gas-export-terminal/",
+      "publishedAt": "2026-12-08T16:54:58Z"
+    },
+    {
+      "index": 53,
+      "headline": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
+      "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+      "publishedAt": "2026-12-06T14:53:09+00:00"
+    }
+  ]
+}
