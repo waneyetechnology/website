@@ -1,0 +1,754 @@
+{
+  "analysis": {
+    "analysis_date": "December 10, 2026",
+    "analysis_time": "05:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed Policy Shift: The Federal Reserve unanimously hiked rates despite White House pressure, with Chair Warsh signaling a protracted inflation fight and explicitly downplaying stock market support.",
+        "Bond-Equity Divergence: Treasuries rallied on strengthened Fed inflation credibility, while equities turned volatile and gold and copper fell on higher-for-longer rate expectations.",
+        "Nvidia Governance & Audit Crisis: Nvidia faces acute idiosyncratic risk after cutting CEO Jensen Huang's salary to $1 amid broader probes, stock-filing scandals, China device/smuggling scrutiny, and heightened PwC auditor oversight.",
+        "AI Safety & Antitrust Friction: Microsoft's warnings on autonomous AI agent collusion, Anthropic's model restrictions over hacking risks, and the UK's Meta WhatsApp AI probe heighten regulatory and deployment headwinds.",
+        "Global Macro & Liquidity Shifts: Wall Street launched 23/5 trading while Japan faces yen weakness, tepid JGB demand, and record Samurai bond issuance; Sinopec reported a record drop in Chinese oil demand following the Iran war."
+      ],
+      "market_sentiment_score": 38,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        4,
+        6,
+        7,
+        12,
+        17,
+        18,
+        23,
+        24,
+        28,
+        31,
+        32,
+        34,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        49,
+        50
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Semiconductors & AI",
+          "trend": "Severe governance pressure at Nvidia juxtaposed with massive infrastructure M&A and intensifying AI safety/antitrust scrutiny.",
+          "implications": "Nvidia faces valuation multiple compression and potential audit/regulatory overhang, potentially rotating capital toward data center M&A leaders like Samsung ($14.5B Modexus deal) and non-Nvidia compute alternatives, while China accelerates domestic chip self-sufficiency.",
+          "headline_sources": [
+            6,
+            12,
+            15,
+            18,
+            28,
+            36,
+            37,
+            40,
+            41,
+            54,
+            55
+          ]
+        },
+        {
+          "sector": "Fixed Income & Rates",
+          "trend": "Long-duration Treasuries strengthened on Fed credibility while Japanese sovereign demand weakened ahead of the BOJ decision.",
+          "implications": "An independent, inflation-focused Fed anchors long-term inflation expectations and supports US Treasuries, whereas BOJ policy lag risks further yen depreciation, currency intervention, and surging Samurai bond funding.",
+          "headline_sources": [
+            1,
+            4,
+            7,
+            23,
+            24,
+            31,
+            34,
+            43
+          ]
+        },
+        {
+          "sector": "Real Estate & Housing",
+          "trend": "Renewed monetary tightening is pressuring rate-sensitive property markets in the US, Hong Kong, and emerging Asia.",
+          "implications": "Higher mortgage and refinancing costs weigh on US homebuilders, threaten Hong Kong's fragile property rebound following its pegged hike, and elevate emerging-market developer default contagion risks (e.g., Vista Land).",
+          "headline_sources": [
+            27,
+            48,
+            52
+          ]
+        },
+        {
+          "sector": "Commodities & Agriculture",
+          "trend": "Broad hawkish macro pressure on metals and post-Iran war Chinese oil demand contraction, alongside US antitrust probes in agribusiness.",
+          "implications": "Gold and copper face near-term headwinds from rising real yields and slowing industrial demand; crude oil confronts Chinese demand destruction; fertilizer producers (MOS, NTR, CF) and foreign meatpackers (JBS) face legal and margin risks.",
+          "headline_sources": [
+            16,
+            17,
+            20,
+            38,
+            39,
+            44,
+            50
+          ]
+        },
+        {
+          "sector": "Financials & Market Infrastructure",
+          "trend": "Structural shift to near-24-hour trading, private equity take-privates in the UK, and tighter stablecoin compliance oversight.",
+          "implications": "23/5 Wall Street trading and extended Tokyo hours boost exchange volumes but risk thinner off-hours liquidity and wider spreads; PE buyouts (£8.8B Melrose bid) drain London equity listings; OCC warnings signal stricter enforcement under the GENIUS Act.",
+          "headline_sources": [
+            19,
+            26,
+            45,
+            49
+          ]
+        },
+        {
+          "sector": "Autos, Robotics & Telecom",
+          "trend": "Operational expansion in robotics and satellite direct-to-device connectivity offset by aborted mega-M&A and auto quality recalls.",
+          "implications": "Amazon's Austin delivery robots and Starlink's Mexico CRT approval expand logistics and telecom moats, while the collapse of Tesla-SpaceX merger talks removes deal-premium speculation and Ford's 56,000+ vehicle recall pressures auto margins.",
+          "headline_sources": [
+            9,
+            10,
+            13,
+            30,
+            53
+          ]
+        }
+      ],
+      "key_themes": [
+        "End of the 'Fed Put' and reassertion of central bank independence amid political friction",
+        "Governance, audit, and export-control contagion centered on Nvidia",
+        "Escalating AI security, alignment ('Neuralese'), and antitrust oversight",
+        "Global liquidity fragmentation under 23/5 US trading, longer Tokyo hours, and UK delistings",
+        "Cross-border divergence in Asia: BOJ yen vulnerability, HK property strain, and Chinese oil demand slump"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        20,
+        23,
+        24,
+        26,
+        27,
+        28,
+        31,
+        34,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Protracted Fed Tightening & Political Clash",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce exposure to high-beta, rate-sensitive equities and homebuilders; extend duration selectively into high-grade US Treasuries.",
+        "headline_sources": [
+          1,
+          4,
+          22,
+          23,
+          27,
+          31,
+          42,
+          47,
+          50,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Nvidia Governance, Audit & Export-Control Fallout",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated NVDA positions, hedge semiconductor beta via options or sector diversification, and monitor PwC audit disclosures closely.",
+        "headline_sources": [
+          18,
+          28,
+          36,
+          37,
+          41,
+          54
+        ]
+      },
+      {
+        "risk_factor": "AI Regulatory & Cybersecurity Restrictions",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Favor AI infrastructure and enterprise cybersecurity beneficiaries over unregulated consumer-facing AI platforms exposed to antitrust or model-deployment curbs.",
+        "headline_sources": [
+          6,
+          12,
+          40
+        ]
+      },
+      {
+        "risk_factor": "BOJ Policy Misstep & Yen Volatility",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Hedge JPY currency exposure on Japanese equities and avoid unhedged carry trades ahead of the BOJ decision and potential FX intervention.",
+        "headline_sources": [
+          7,
+          19,
+          24,
+          34
+        ]
+      },
+      {
+        "risk_factor": "Emerging-Market Credit & Property Contagion",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid leveraged Asian real estate developers (Hong Kong and Philippines) and rotate into quality sovereigns or investment-grade credit.",
+        "headline_sources": [
+          48,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Off-Hours Market Liquidity Gaps",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Use limit orders exclusively during overnight 23/5 US and extended Tokyo sessions to prevent slippage during thin liquidity windows.",
+        "headline_sources": [
+          19,
+          49
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate Intermediate-to-Long US Treasuries",
+          "rationale": "Fed's unanimous hike and Warsh's anti-inflation stance bolster long-end bond credibility, driving real yield attractiveness and capital appreciation potential.",
+          "tickers": [
+            "TLT",
+            "IEF",
+            "UST"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            4,
+            23,
+            31
+          ]
+        },
+        {
+          "recommendation": "Overweight AI Data Center Infrastructure & Autonomous Logistics Leaders",
+          "rationale": "Samsung's $14.5B Modexus acquisition and Amazon's Austin delivery robot rollout confirm durable capex and automation adoption outside of Nvidia's single-name governance risk.",
+          "tickers": [
+            "AMZN",
+            "005930.KS",
+            "AVGO"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            10,
+            15,
+            18,
+            41
+          ]
+        },
+        {
+          "recommendation": "Position in Financial Exchanges & Market-Structure Beneficiaries",
+          "rationale": "The rollout of 23/5 Wall Street trading creates structural tailwinds for exchange transaction fees, clearing volumes, and market data subscriptions.",
+          "tickers": [
+            "ICE",
+            "NDAQ",
+            "CME"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            49
+          ]
+        },
+        {
+          "recommendation": "Selective UK Mid-Cap Value / Take-Private Event-Driven Exposure",
+          "rationale": "Advent and Bain's £8.8B bid for Melrose highlights persistent private equity appetite for undervalued UK industrial equities.",
+          "tickers": [
+            "MRO.L",
+            "EWU"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            45
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim or Hedge Nvidia Exposure Pending Audit & Probe Clarity",
+          "rationale": "Multiple concurrent overhangs—salary cut to $1, PwC audit leverage, stock-filing scandals, and China chip/device probes—create asymmetric downside risk.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            18,
+            28,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "recommendation": "Underweight Rate-Sensitive Housing, HK Property, and Cyclical Commodities",
+          "rationale": "Hawkish Fed and HKMA hikes directly pressure homebuilders, Hong Kong property valuations, gold, copper, and oil amid China's post-Iran war demand slump.",
+          "tickers": [
+            "XHB",
+            "ITB",
+            "GLD",
+            "COPX",
+            "USO"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            17,
+            27,
+            38,
+            50,
+            52
+          ]
+        },
+        {
+          "recommendation": "Avoid Antitrust-Exposed Agribusiness & High-Premium Closed-End Funds",
+          "rationale": "Missouri's price-fixing lawsuit against fertilizer majors, US probes into foreign meatpackers, and evaporating CEF premiums (PTY) present near-term valuation and legal drags.",
+          "tickers": [
+            "MOS",
+            "NTR",
+            "CF",
+            "JBSAY",
+            "PTY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            20,
+            43,
+            44
+          ]
+        },
+        {
+          "recommendation": "Hedge Yen Exposure and Reduce Leveraged EM Property Debt",
+          "rationale": "BOJ policy hesitation risks sharp yen volatility and intervention, while Vista Land's distress signals rising default risk in leveraged Asian real estate.",
+          "tickers": [
+            "FXY",
+            "EWJ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            24,
+            34,
+            48
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious and volatile over the next 1-3 months. Equities face valuation compression as markets price out the 'Fed put' under Chair Warsh and absorb single-stock mega-cap governance shocks at Nvidia. US Treasuries should outperform cyclical commodities and rate-sensitive real estate, while overnight 23/5 trading amplifies intraday swings.",
+      "long_term": "Constructively selective over 6-12 months. If the Fed's front-loaded credibility contains inflation without triggering a severe credit crunch, quality growth in enterprise automation, data centers, and upcoming 2027 AI IPOs (e.g., OpenAI/Altman) should reassert leadership once regulatory frameworks for AI safety and stablecoins stabilize.",
+      "key_catalysts": [
+        "Upcoming Bank of Japan (BOJ) interest rate decision and potential Ministry of Finance yen intervention",
+        "PwC audit findings and regulatory/congressional developments regarding Nvidia's governance and China dealings",
+        "USDA crop report impacting agricultural commodities and wheat prices",
+        "UK CMA investigation milestones on Meta's WhatsApp AI integration",
+        "Progress toward the 2027 OpenAI IPO timeline and regulatory responses to AI safety restrictions"
+      ],
+      "watch_list": [
+        "US Treasury 2Y/10Y yield curve and inflation breakevens following Fed rate hike",
+        "NVDA filings, PwC audit sign-off status, and semiconductor export enforcement",
+        "USD/JPY exchange rate and JGB auction bid-to-cover ratios",
+        "US homebuilder order cancellations and Hong Kong residential property transaction volumes",
+        "Chinese crude oil import volumes and Sinopec demand revisions post-Iran war",
+        "Overnight bid-ask spreads and volume distribution under Wall Street's new 23/5 trading regime"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        6,
+        12,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        27,
+        28,
+        31,
+        34,
+        36,
+        37,
+        38,
+        40,
+        41,
+        48,
+        49,
+        50,
+        52,
+        54,
+        55
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Fed Raises Rates, Warsh Downplays Stock Market Focus in Policy Shift  ",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+      "publishedAt": "2026-12-10T01:14:46+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Premier Offers No Timeline for Response to Churchill Falls Findings",
+      "url": "https://vocm.com/2026/12/09/319360/",
+      "publishedAt": "2026-12-09T16:54:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "Dublin pub chain takes €400,000 income hit from disruption by roadworks",
+      "url": "https://www.irishtimes.com/business/2026/12/09/dublin-pub-chain-takes-400000-income-hit-from-disruption-by-roadworks/",
+      "publishedAt": "2026-12-09T16:52:19Z"
+    },
+    {
+      "index": 4,
+      "headline": "The Fed gears up for a longer fight against inflation",
+      "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+      "publishedAt": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "In-N-Out issues terse attack on jury who awarded $21M to 20-year-old Californian - New York Post",
+      "url": "https://nypost.com/2026/12/08/us-news/in-n-out-to-appeal-21-1m-jury-award-over-fired-teen-worker/",
+      "publishedAt": "2026-12-09T00:41:00Z"
+    },
+    {
+      "index": 6,
+      "headline": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don't Understand Called \"Neuralese\"",
+      "url": "https://futurism.com/artificial-intelligence/microsoft-president-ai-agents",
+      "publishedAt": "2026-12-09T16:54:11Z"
+    },
+    {
+      "index": 7,
+      "headline": "Samurai Bond Sales Hit Seven-Year High in Global Funding Race",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race",
+      "publishedAt": "2026-12-10T03:33:23+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Best End-of-Year Deals: Cars, Winter Apparel, More",
+      "url": "https://www.today.com/video/best-year-end-deals-what-to-shop-for-and-what-to-hold-off-on-274937925546",
+      "publishedAt": "2026-12-09T13:26:34+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "publishedAt": "2026-12-07T12:03:13+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Amazon’s delivery robots start rolling around Austin",
+      "url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+      "publishedAt": "2026-12-09T18:21:02+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Australian Coal Magnate Latimore Wins Race for Whyalla Plant",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks",
+      "publishedAt": "2026-12-09T08:29:20+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "UK launches investigation into Meta’s AI dominance on WhatsApp",
+      "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+      "publishedAt": "2026-12-09T16:59:57Z"
+    },
+    {
+      "index": 13,
+      "headline": "Starlink Wins Green Light from Mexico's CRT: Will Test Direct",
+      "url": "https://finance.biggo.com/news/7304926f-a278-4763-8309-8c213f7b8c7a",
+      "publishedAt": "2026-12-09T16:55:00Z"
+    },
+    {
+      "index": 14,
+      "headline": "Inside Look at Which Subscription Services Are Really Worth It",
+      "url": "https://www.today.com/video/do-you-really-get-bang-for-your-buck-with-subscription-services-274769477788",
+      "publishedAt": "2026-12-07T14:29:34+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+      "publishedAt": "2026-12-09T00:06:00Z"
+    },
+    {
+      "index": 16,
+      "headline": "Wheat Jumps Most in a Week on Dip-Buying Ahead of USDA Report",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
+      "publishedAt": "2026-12-10T04:52:45+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
+      "publishedAt": "2026-12-10T02:20:16+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+      "publishedAt": "2026-12-09T22:13:23+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Longer Tokyo Trading May Thin Liquidity, Strategists Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/extended-tokyo-stock-trading-may-thin-liquidity-strategists-say",
+      "publishedAt": "2026-12-10T01:21:04+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "JBS, National Beef Probed as US Aims at Foreign Meatpackers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+      "publishedAt": "2026-12-09T20:59:55+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/forecasters-improve-india-rupee-outlook-to-94-per-dollar-by-end-march",
+      "publishedAt": "2026-12-10T02:31:24+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+      "publishedAt": "2026-12-09T00:00:40+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+      "publishedAt": "2026-12-09T19:01:51+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b",
+      "publishedAt": "2026-12-10T03:38:05+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Pharmacist Who Started On $3 a Month Is Now Billionaire in India",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
+      "publishedAt": "2026-12-10T01:36:20+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Comptroller Jonathan Gould warns stablecoin industry not to give GENIUS Act critics an opening",
+      "url": "https://cryptobriefing.com/gould-warns-stablecoin-industry-genius-act/",
+      "publishedAt": "2026-12-09T16:55:23Z"
+    },
+    {
+      "index": 27,
+      "headline": "Homebuilder delivers a sobering warning about the US housing market",
+      "url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market",
+      "publishedAt": "2026-12-09T16:56:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "publishedAt": "2026-12-07T21:28:13+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Cashew can turn barren land into profitable farms, say experts",
+      "url": "https://www.thehindu.com/news/national/karnataka/cashew-can-turn-barren-land-into-profitable-farms-say-experts/article71795972.ece",
+      "publishedAt": "2026-12-10T04:41:30.000000Z"
+    },
+    {
+      "index": 30,
+      "headline": "JSW raises stake in MG Motor India to 47.5%, tightens control",
+      "url": "https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html",
+      "publishedAt": "2026-12-10T04:48:22.000000Z"
+    },
+    {
+      "index": 31,
+      "headline": "Treasuries Hold Gains as Fed’s Inflation Focus Buoys Confidence",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
+      "publishedAt": "2026-12-09T19:12:20+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-09T23:05:36+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Buss Family Nears Deal to Sell Remaining Shares of LA Lakers",
+      "url": "https://www.today.com/video/buss-family-nears-deal-to-sell-remaining-shares-of-la-lakers-274881093912",
+      "publishedAt": "2026-12-08T18:39:54+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
+      "publishedAt": "2026-12-10T01:53:46+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+      "url": "https://www.today.com/video/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026-274933829900",
+      "publishedAt": "2026-12-09T12:18:50+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "A second romantic scandal is blowing up Nvidia’s stock filings - SFGATE",
+      "url": "https://www.sfgate.com/tech/article/nvidia-ajay-puri-22569533.php",
+      "publishedAt": "2026-12-08T23:31:22Z"
+    },
+    {
+      "index": 37,
+      "headline": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+      "publishedAt": "2026-12-09T14:05:18+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
+      "publishedAt": "2026-12-10T04:18:16+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Latest Oil Market News and Analysis for Dec. 10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+      "publishedAt": "2026-12-09T23:02:18+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Anthropic restricts new Claude AI models over hacking fears - BBC",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "publishedAt": "2026-12-09T01:52:49Z"
+    },
+    {
+      "index": 41,
+      "headline": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang - WSJ",
+      "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+      "publishedAt": "2026-12-09T01:00:00Z"
+    },
+    {
+      "index": 42,
+      "headline": "Trump fumes after failed pressure campaign on Fed interest rates",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
+      "publishedAt": "2026-12-10T00:14:27+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "PTY: The Premium Has Left The Building",
+      "url": "https://seekingalpha.com/article/4976558-pty-the-premium-has-left-the-building",
+      "publishedAt": "2026-12-10T04:43:11.000000Z"
+    },
+    {
+      "index": 44,
+      "headline": "Missouri Sues Mosaic (MOS), Nutrien (NTR), CF (CF) Over Fertilizer Price-Fixing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/missouri-sues-mosaic-mos-nutrien-ntr-cf-cf-over-fertilizer-price-fixing",
+      "publishedAt": "2026-12-09T20:03:24+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Advent, Bain Launch £8.8bn Bid for Melrose in Fresh Blow to London Listings",
+      "url": "https://finance.biggo.com/news/38fa27e7-df2f-4ae9-a7d4-59a1b6d8853f",
+      "publishedAt": "2026-12-09T16:55:00Z"
+    },
+    {
+      "index": 46,
+      "headline": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says - AP News",
+      "url": "https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d",
+      "publishedAt": "2026-12-09T00:33:00Z"
+    },
+    {
+      "index": 47,
+      "headline": "Trump aide Natalie Harp emailed Fed officials to demand rate cut - Financial Times",
+      "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6\\\\u003d1",
+      "publishedAt": "2026-12-09T04:54:55Z"
+    },
+    {
+      "index": 48,
+      "headline": "Billionaire Villar’s Vista Land Faces Default Contagion Threat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/billionaire-villar-s-vista-land-faces-default-contagion-threat",
+      "publishedAt": "2026-12-10T03:18:19+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Wall Street begins trading 23 hours a day, 5 days a week",
+      "url": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
+      "publishedAt": "2026-12-07T17:38:47+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "publishedAt": "2026-12-09T23:33:11+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "Rotorua: New cafe Manaaki to open with access to mental health, wellbeing support",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/rotorua-new-cafe-manaaki-to-open-with-access-to-mental-health-wellbeing-support/SQZECF3LBBCJJBICL7GEAP6RTY/",
+      "publishedAt": "2026-12-09T17:00:00Z"
+    },
+    {
+      "index": 52,
+      "headline": "Hong Kong Follows Fed Rate Hike, Testing Property Rebound",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+      "publishedAt": "2026-12-09T23:48:38+00:00"
+    },
+    {
+      "index": 53,
+      "headline": "Ford recalls more than 56,000 vehicles due to a risk of engine fires - Fox Business",
+      "url": "https://www.foxbusiness.com/economy/ford-recalls-more-than-56000-vehicles-due-risk-engine-fires",
+      "publishedAt": "2026-12-09T03:22:00Z"
+    },
+    {
+      "index": 54,
+      "headline": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
+      "publishedAt": "2026-12-10T04:46:41+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "Waiting to Altman as IPO Clock Ticks Toward 2027 — BigGo Finance",
+      "url": "https://finance.biggo.com/news/780d3ce6-aaec-4ba9-ac70-a69780b89e8f",
+      "publishedAt": "2026-12-09T16:55:00Z"
+    }
+  ]
+}
