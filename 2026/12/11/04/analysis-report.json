@@ -1,0 +1,783 @@
+{
+  "analysis": {
+    "analysis_date": "December 11, 2026",
+    "analysis_time": "04:05",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed Hike Sparks Risk-Off Selloff: The Federal Reserve unanimously raised interest rates and signaled a prolonged inflation fight despite political pressure from President Trump, sending US and Asian equities sharply lower even as November CPI eased 0.1% MoM (3.7% YoY) on falling energy costs.",
+        "AI & Semiconductor Stress Deepens: Taiwan, South Korea, and Japan led an Asian tech rout amid mounting Nvidia export-control and legal probes (with Jensen Huang taking a $1 salary after forfeiting up to $189M), Nscale pausing an Anthropic data center over a cash crunch, and US-EU friction over chip curbs.",
+        "Global Monetary Divergence & Haven Flows: Strong USD and higher US rate bets weakened EM assets, pressured the yen, and weighed on spot gold, while driving haven rallies in Australian and Chinese government bonds as Beijing reaffirmed rate-cut and fiscal-support pledges.",
+        "Selective Structural Bright Spots: US equity futures stabilized modestly alongside a tentative Nvidia rebound, sovereign and retail gold demand stayed resilient (Texas $500M purchase, India mutual funds), Gulf oil exports are projected to grow despite tanker attacks, and defense-driven rare earth supply chains are expanding."
+      ],
+      "market_sentiment_score": 32,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        8,
+        11,
+        12,
+        16,
+        21,
+        23,
+        25,
+        26,
+        27,
+        28,
+        30,
+        32,
+        35,
+        37,
+        40,
+        41,
+        42,
+        46,
+        47,
+        48,
+        49,
+        50,
+        53
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "Broad selloff across Asian and AI equities driven by higher discount rates, Nvidia compliance probes, and infrastructure funding bottlenecks.",
+          "implications": "Near-term multiple compression for high-beta AI hardware and speculative data-center developers, though core foundry operations (TSMC) and enterprise AI/robotics adoption (Amazon, Huawei's $12B AI server spinoff, Anthropic) remain structurally intact.",
+          "headline_sources": [
+            1,
+            4,
+            7,
+            9,
+            10,
+            17,
+            18,
+            21,
+            24,
+            26,
+            28,
+            33,
+            37,
+            42,
+            45,
+            46,
+            51,
+            53
+          ]
+        },
+        {
+          "sector": "Fixed Income & Sovereign Debt",
+          "trend": "Flight-to-safety rally in APAC sovereign bonds contrasts with hawkish US rate repricing; issuers are locking in sub-3% funding via Chinese panda bonds.",
+          "implications": "Duration in easing or haven markets (China, Australia) offers attractive carry and defensive ballast, while US front-end yields remain elevated until core inflation approaches target.",
+          "headline_sources": [
+            8,
+            19,
+            20,
+            27,
+            35,
+            36,
+            40,
+            48,
+            53
+          ]
+        },
+        {
+          "sector": "Currencies & Emerging Markets",
+          "trend": "Broad EM equity and currency weakness under a stronger US dollar, with Japanese yen intervention viewed as less effective.",
+          "implications": "Capital outflows threaten external-deficit EM economies and raise USD debt-servicing burdens, favoring local-currency China funding channels and USD-hedged positioning.",
+          "headline_sources": [
+            12,
+            16,
+            19,
+            20,
+            48
+          ]
+        },
+        {
+          "sector": "Commodities & Precious Metals",
+          "trend": "Gold pulled back on US rate-hike bets and iron ore fell to a three-week low on weak Chinese steel demand, while Gulf oil supply stays resilient and rare earths benefit from defense demand.",
+          "implications": "Near-term headwinds persist for industrial metals linked to Chinese construction, but institutional and sovereign gold buying (Texas, India) plus strategic mineral supply deals provide medium-term price floors.",
+          "headline_sources": [
+            2,
+            11,
+            23,
+            25,
+            32,
+            47,
+            49,
+            54
+          ]
+        },
+        {
+          "sector": "Cybersecurity & Digital Infrastructure",
+          "trend": "Escalating AI-powered cyberattacks disrupted at least 17 US state unemployment systems, forcing 7 portals offline.",
+          "implications": "Accelerates non-discretionary public-sector and enterprise spending on AI-resilient threat detection, identity verification, and zero-trust security.",
+          "headline_sources": [
+            34
+          ]
+        },
+        {
+          "sector": "Financials, Private Credit & Real Estate",
+          "trend": "Tighter financial conditions are exposing funding stress, evidenced by collapsed M&A bids (Ingenia) and specialty lender layoffs (Radium Capital).",
+          "implications": "Higher-for-longer rates increase refinancing and deal-completion risks for leveraged real estate and non-bank lenders, favoring well-capitalized incumbent banks.",
+          "headline_sources": [
+            29,
+            38,
+            52
+          ]
+        }
+      ],
+      "key_themes": [
+        "Fed independence tested as unanimous rate hike defies White House pressure amid sticky 3.7% YoY inflation.",
+        "AI transition from hype to scrutiny: export-control enforcement, governance probes, and data-center cash crunches.",
+        "Widening US-China monetary policy divergence fueling panda bond issuance and Chinese bond rallies.",
+        "Rising geopolitical and security realignments: Israeli leadership change (Eisenkot unseating Netanyahu), US-EU chip friction, Seoul-Washington nuclear talks, and defense-led rare earth reshoring.",
+        "Persistent underlying demand for hard-asset hedges (sovereign/retail gold) and global trade resilience despite market volatility."
+      ],
+      "headline_sources": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        12,
+        13,
+        14,
+        16,
+        20,
+        21,
+        25,
+        26,
+        27,
+        29,
+        30,
+        32,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Prolonged US Monetary Tightening & Fed-Executive Conflict",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shorten US duration exposure, hold high-grade USD cash equivalents, and avoid highly leveraged growth equities sensitive to rising real yields.",
+        "headline_sources": [
+          8,
+          13,
+          14,
+          19,
+          27,
+          30,
+          41,
+          43,
+          50
+        ]
+      },
+      {
+        "risk_factor": "AI Capex Financing Stress & Semiconductor Export-Control Escalation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated exposure to speculative AI data-center operators and firms with China/Taiwan compliance overhang; favor diversified cash-rich tech leaders.",
+        "headline_sources": [
+          1,
+          9,
+          10,
+          21,
+          24,
+          26,
+          28,
+          33,
+          42,
+          46,
+          53
+        ]
+      },
+      {
+        "risk_factor": "USD Strength & Emerging Market / Yen FX Contagion",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Hedge JPY and EM currency exposure; favor USD assets or local-market fixed income backed by domestic easing policies.",
+        "headline_sources": [
+          12,
+          16,
+          19
+        ]
+      },
+      {
+        "risk_factor": "AI-Driven Cyberattacks on Critical Public Infrastructure",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Overweight enterprise cybersecurity leaders and audit portfolio holdings for operational cyber-resilience.",
+        "headline_sources": [
+          34
+        ]
+      },
+      {
+        "risk_factor": "Chinese Industrial Demand Drag & Tightening Credit Spillovers",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Underweight iron ore and cyclical steel-linked miners; avoid stressed non-bank lenders and M&A arbitrage plays dependent on cheap debt.",
+        "headline_sources": [
+          2,
+          29,
+          38
+        ]
+      },
+      {
+        "risk_factor": "Geopolitical Volatility & Maritime/Trade Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Maintain diversified energy and defense exposure while monitoring Middle East leadership transitions and transatlantic trade negotiations.",
+        "headline_sources": [
+          5,
+          9,
+          23,
+          52
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Allocate to APAC Haven & Easing-Cycle Sovereign Bonds",
+          "rationale": "Australian bonds are benefiting from equity-slump haven flows and lower issuance, while China's reaffirmed rate-cut and fiscal pledges support a continued CGB rally.",
+          "tickers": [
+            "CBON",
+            "IGOV",
+            "BWX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            20,
+            35,
+            36,
+            40,
+            48,
+            53
+          ]
+        },
+        {
+          "recommendation": "Accumulate Cybersecurity Leaders Benefiting from AI Threat Defense",
+          "rationale": "Widespread AI attacks knocking state portals offline create urgent, counter-cyclical demand for automated threat prevention and identity security.",
+          "tickers": [
+            "PANW",
+            "CRWD",
+            "ZS",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            34
+          ]
+        },
+        {
+          "recommendation": "Build Positions in Allied Rare Earths & Defense Supply Chains",
+          "rationale": "Surging US defense demand and allied supply deals (e.g., Korea's LS supplying US rare earths) underpin multi-year earnings visibility decoupled from China steel weakness.",
+          "tickers": [
+            "MP",
+            "REMX",
+            "ITA",
+            "LMT"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            25,
+            52
+          ]
+        },
+        {
+          "recommendation": "Scale Into Gold on Rate-Driven Pullbacks",
+          "rationale": "Near-term Fed-induced weakness offers an attractive entry ahead of structural sovereign and institutional accumulation (Texas $500M purchase, strong India mutual fund inflows).",
+          "tickers": [
+            "GLD",
+            "IAU",
+            "GDX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            32,
+            47,
+            49
+          ]
+        },
+        {
+          "recommendation": "Selectively Add High-Quality Robotics & Core Foundry Leaders on Dips",
+          "rationale": "Commercial robotics rollout (Amazon Austin) and TSMC's reaffirmed Taiwan core operations plus Trumpf's local expansion indicate durable long-term capex beneath short-term AI volatility.",
+          "tickers": [
+            "AMZN",
+            "TSM"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            4,
+            7,
+            17,
+            37
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim High-Beta Asian Semiconductor & Speculative AI Infrastructure Exposure",
+          "rationale": "Rising US rates, Nvidia regulatory/fine uncertainty, and data-center cash crunches (Nscale) elevate near-term drawdown risk in crowded AI hardware trades.",
+          "tickers": [
+            "EWT",
+            "EWY",
+            "EWJ",
+            "SOXX",
+            "NVDA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            9,
+            21,
+            26,
+            28,
+            33,
+            42,
+            46,
+            53
+          ]
+        },
+        {
+          "recommendation": "Hedge or Reduce Emerging Market Equities and Unhedged Yen Exposure",
+          "rationale": "Hawkish Fed guidance strengthens the USD, undermining yen intervention efficacy and pressuring EM capital flows.",
+          "tickers": [
+            "EEM",
+            "VWO",
+            "FXY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            12,
+            16,
+            19,
+            50
+          ]
+        },
+        {
+          "recommendation": "Underweight Iron Ore and China-Steel-Dependent Bulk Miners",
+          "rationale": "Iron ore hitting a three-week low reflects persistent Chinese steel demand softness that monetary easing has yet to reverse.",
+          "tickers": [
+            "RIO",
+            "BHP",
+            "VALE",
+            "PICK"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            48
+          ]
+        },
+        {
+          "recommendation": "Hold Short-Duration USD Treasury Bills & Dollar Liquidity Buffers",
+          "rationale": "Elevated short-term US yields provide attractive risk-free carry and dry powder amid heightened equity volatility and credit/M&A stress.",
+          "tickers": [
+            "SGOV",
+            "SHV",
+            "UUP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            12,
+            27,
+            29,
+            38,
+            50
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Volatile and defensive over the next 1-3 months as equities digest a hawkish Fed rate-hike trajectory, sticky 3.7% YoY inflation, and Nvidia/AI compliance and funding headwinds; USD strength and APAC sovereign bonds should outperform high-beta tech and EM risk assets.",
+      "long_term": "Constructive but bifurcated over 6-12 months: once US inflation cools sufficiently to pause tightening, resilient global trade sentiment, China's policy easing, allied defense/rare-earth reshoring, and maturing enterprise AI/robotics adoption should drive a healthier, broader recovery.",
+      "key_catalysts": [
+        "Subsequent US CPI/PCE inflation prints and Fed communications clarifying the terminal rate path.",
+        "Resolution and penalty sizing of Nvidia's Taiwan shipment review and broader US chip-smuggling probes.",
+        "US Congress and EU negotiations over semiconductor export controls.",
+        "Implementation timeline of China's pledged interest-rate cuts and fiscal deficit expansion.",
+        "Pricing and investor reception of Huawei's $12B AI server spinoff IPO and AI data-center financing deals.",
+        "Political transition in Israel under Eisenkot and Middle East tanker security impacts on Gulf oil exports."
+      ],
+      "watch_list": [
+        "US 2-year and 10-year Treasury yields and Fed funds futures pricing",
+        "USD/JPY exchange rate and Bank of Japan / Ministry of Finance intervention signals",
+        "Nvidia (NVDA), TSMC (TSM), and Taiwan/Korea semiconductor index (SOX, TAIEX, KOSPI) price action",
+        "China 10-year government bond yields, iron ore futures, and panda bond issuance volumes",
+        "Spot gold versus US real yields and sovereign/ETF inflow trends",
+        "High-yield credit spreads and M&A withdrawal / private-credit stress indicators"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        12,
+        16,
+        19,
+        20,
+        21,
+        23,
+        26,
+        27,
+        29,
+        32,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        45,
+        46,
+        47,
+        48,
+        50,
+        52,
+        53
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
+      "publishedAt": "2026-12-11T02:54:55+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+      "publishedAt": "2026-12-11T03:38:32+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Fake Vintage Jewelry Sales on the Rise: How to Avoid Scams",
+      "url": "https://www.today.com/video/fake-vintage-jewelry-sales-on-the-rise-nbc-investigation-finds-275019845888",
+      "publishedAt": "2026-12-10T13:31:31+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Amazon’s delivery robots start rolling around Austin",
+      "url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+      "publishedAt": "2026-12-09T18:21:02+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Israel’s Eisenkot Unseats Netanyahu After Narrow Vote",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
+      "publishedAt": "2026-12-11T03:29:57+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Check your tickets! Winning $128 million Powerball Jackpot ticket sold in Oregon",
+      "url": "https://katu.com/news/local/oregon-resident-wins-128-powerball-power-ball-jackpot-in-wednesday-lottery-drawing-winning-numbers-oregonian-ticket-prize",
+      "publishedAt": "2026-12-10T15:57:34Z"
+    },
+    {
+      "index": 7,
+      "headline": "TSMC to keep core operations in Taiwan",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869242",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 8,
+      "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+      "publishedAt": "2026-12-09T19:01:51+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "‘A gun to our head’: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
+      "url": "https://www.politico.com/news/2026/12/09/a-gun-to-our-head-dutch-minister-warns-congress-not-to-steamroll-europe-on-chip-controls-01203209",
+      "publishedAt": "2026-12-09T23:32:00Z"
+    },
+    {
+      "index": 10,
+      "headline": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+      "publishedAt": "2026-12-09T14:05:18+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Inflation cooled a little in November due to a decline in energy prices",
+      "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+      "publishedAt": "2026-12-10T13:39:48+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength",
+      "publishedAt": "2026-12-11T02:45:24+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "Trump Speaks out After Fed Raises Interest Rates to Slow Inflation",
+      "url": "https://www.today.com/video/trump-speaks-out-after-fed-raises-interest-rates-to-slow-inflation-275016261905",
+      "publishedAt": "2026-12-10T12:30:38+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
+      "publishedAt": "2026-12-10T00:14:00Z"
+    },
+    {
+      "index": 15,
+      "headline": "The Fintech News Network",
+      "url": "https://ffnews.com/news/paywatch-launches-cross-border-earned-wage-access-for-seafarers-paying-out-in-si-0988cdc4",
+      "publishedAt": "2026-12-11T03:48:35.000000Z"
+    },
+    {
+      "index": 16,
+      "headline": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+      "publishedAt": "2026-12-11T03:31:14+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Trumpf expanding Taiwan repair and training capacity",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869243",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 18,
+      "headline": "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+      "url": "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
+      "publishedAt": "2026-12-10T15:52:18Z"
+    },
+    {
+      "index": 19,
+      "headline": "hike forecasts on hawkish Fed stance",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869247",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 20,
+      "headline": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+      "publishedAt": "2026-12-11T03:20:28+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post",
+      "url": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/",
+      "publishedAt": "2026-12-09T23:45:21Z"
+    },
+    {
+      "index": 22,
+      "headline": "Summer train delays were worst on record in England and Wales",
+      "url": "https://www.theguardian.com/business/2026/dec/10/summer-train-delays-were-worst-on-record-england-wales-rail-punctuality",
+      "publishedAt": "2026-12-10T15:54:00Z"
+    },
+    {
+      "index": 23,
+      "headline": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
+      "publishedAt": "2026-12-11T00:58:57+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Gigabyte defends export record",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869241",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 25,
+      "headline": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
+      "publishedAt": "2026-12-11T00:17:31+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+      "publishedAt": "2026-12-09T22:13:23+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "The Fed gears up for a longer fight against inflation",
+      "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+      "publishedAt": "2026-12-09T23:00:40+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "publishedAt": "2026-12-10T03:04:00Z"
+    },
+    {
+      "index": 29,
+      "headline": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
+      "publishedAt": "2026-12-11T00:23:23+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
+      "url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+      "publishedAt": "2026-12-09T23:44:08Z"
+    },
+    {
+      "index": 31,
+      "headline": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 32,
+      "headline": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "publishedAt": "2026-12-10T23:35:47+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Nvidia slashes Huang’s salary to US$1 as chipmaker details mounting legal woes",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869246",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - AP News",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "publishedAt": "2026-12-10T03:20:00Z"
+    },
+    {
+      "index": 35,
+      "headline": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand",
+      "publishedAt": "2026-12-11T01:03:50+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Australia Lowers Bond Issuance Plan as Yields Remain Elevated",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated",
+      "publishedAt": "2026-12-11T01:54:44+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-10T00:34:00Z"
+    },
+    {
+      "index": 38,
+      "headline": "Perth-born R&D lender Radium Capital abruptly axes entire Australian team",
+      "url": "https://www.businessnews.com.au/article/Perth-born-RD-lender-Radium-Capital-abruptly-axes-entire-Australian-team",
+      "publishedAt": "2026-12-11T03:35:33.000000Z"
+    },
+    {
+      "index": 39,
+      "headline": "Businesses upbeat about global trade: HSBC survey shows",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869244",
+      "publishedAt": "2026-12-10T16:00:00Z"
+    },
+    {
+      "index": 40,
+      "headline": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+      "publishedAt": "2026-12-11T02:31:20+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "November inflation rose 3.7% year over year and fell 0.1% month over month",
+      "url": "https://www.nbcnews.com/now/video/november-inflation-rose-3-7-year-over-year-and-fell-0-1-month-over-month-275023941935",
+      "publishedAt": "2026-12-10T14:31:31+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
+      "publishedAt": "2026-12-11T00:16:44+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+      "publishedAt": "2026-12-09T00:00:40+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot - Fox Business",
+      "url": "https://www.foxbusiness.com/lifestyle/lucky-illinois-lottery-player-lands-massive-783-million-mega-millions-jackpot",
+      "publishedAt": "2026-12-10T01:55:00Z"
+    },
+    {
+      "index": 45,
+      "headline": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff",
+      "publishedAt": "2026-12-10T10:54:27+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+      "publishedAt": "2026-12-10T01:00:00Z"
+    },
+    {
+      "index": 47,
+      "headline": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
+      "publishedAt": "2026-12-11T02:11:32+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+      "publishedAt": "2026-12-10T10:19:38+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
+      "publishedAt": "2026-12-11T02:30:52+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "Stocks tank after Fed hikes rates and signals more are on the way",
+      "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+      "publishedAt": "2026-12-10T18:29:29+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "url": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646",
+      "publishedAt": "2026-12-10T17:40:07+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "Global Security and Financial Update: Seoul-Washington Nuclear Talks, Westpac NZ Recovery, and Geopolitical Tensions",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-security-and-financial-update-seoul-washington-nuclear-talks-westpac-nz-recovery-and-geopolitical-tensions/76082/",
+      "publishedAt": "2026-12-11T03:38:14.000000Z"
+    },
+    {
+      "index": 53,
+      "headline": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-10T22:22:23+00:00"
+    },
+    {
+      "index": 54,
+      "headline": "Latest Oil Market News and Analysis for Dec. 11",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "publishedAt": "2026-12-10T23:04:47+00:00"
+    }
+  ]
+}
