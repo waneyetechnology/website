@@ -1,0 +1,748 @@
+{
+  "analysis": {
+    "analysis_date": "December 12, 2026",
+    "analysis_time": "13:04",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed vs. Equity Rebound: The Fed unanimously hiked rates and signaled a prolonged inflation fight (3.7% YoY Nov CPI, -0.1% MoM) despite fierce White House criticism, triggering Thursday's rout before US equities bounced Friday (Nasdaq +1.09%).",
+        "Energy Slide & Disinflation Relief: Tumbling oil prices drove November's monthly CPI dip, sparking an airline rally, easing consumer holiday costs, and pressuring energy stocks.",
+        "AI Momentum Meets Regulatory & Power Constraints: Meta and Anthropic led Friday's tech rebound and US AI continues outpacing Europe, but Nvidia faces broader chip-diversion probes and Texas paused 18 AI grid projects.",
+        "Credit & Crypto Distress: An unprecedented 100% wipeout for CMBS bondholders highlights acute commercial real estate stress, while Bitcoin faces a 10th straight weekly loss near $46,492.",
+        "Cybersecurity & Global Macro Shifts: Coordinated cyber incidents disrupted 6 state unemployment portals, health exchanges, and retail; meanwhile, EMFX rebounded, Egypt unlocked $2.3B from the IMF, and China backed state property support ahead of Xi's US visit."
+      ],
+      "market_sentiment_score": 48,
+      "overall_sentiment": "neutral",
+      "headline_sources": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        25,
+        26,
+        29,
+        32,
+        39,
+        43,
+        46,
+        50,
+        51,
+        52,
+        54
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Bifurcated strength: US software/AI leaders (Meta, Anthropic) and automation (Amazon) rally, while semiconductor compliance and grid power bottlenecks create headwinds.",
+          "implications": "US AI leadership widens over Europe, supporting quality mega-cap tech, though Nvidia's export-control probes, AI safety scrutiny, and Texas's 18-project grid freeze raise execution and regulatory risks.",
+          "headline_sources": [
+            2,
+            8,
+            12,
+            17,
+            18,
+            19,
+            27,
+            29,
+            31,
+            42,
+            51,
+            52
+          ]
+        },
+        {
+          "sector": "Energy & Transportation",
+          "trend": "Sharp oil sell-off drags energy producers lower while boosting airlines and easing holiday fuel costs.",
+          "implications": "Lower crude prices compress upstream oil margins and clean-energy hydrogen economics, but expand airline margins and support broader disinflation.",
+          "headline_sources": [
+            3,
+            8,
+            10,
+            40,
+            46,
+            52
+          ]
+        },
+        {
+          "sector": "Commercial Real Estate & Credit",
+          "trend": "Severe credit deterioration underscored by an unprecedented 100% CMBS bondholder wipeout amid higher-for-longer interest rates.",
+          "implications": "Higher refinancing costs intensify default risk across legacy CRE debt and regional lenders, while China's SOE-backed property intervention offers localized stabilization.",
+          "headline_sources": [
+            15,
+            16,
+            43,
+            50,
+            54
+          ]
+        },
+        {
+          "sector": "Cybersecurity",
+          "trend": "Escalating public-sector and retail breaches affecting 6 state unemployment portals, state health marketplaces, and David Jones.",
+          "implications": "Heightened operational disruption accelerates enterprise and government security budgets, creating structural tailwinds for leading cybersecurity vendors.",
+          "headline_sources": [
+            11,
+            13,
+            49
+          ]
+        },
+        {
+          "sector": "Digital Assets & Fintech",
+          "trend": "Sustained crypto bear market (Bitcoin nearing a 10th consecutive weekly drop at $46,492) contrasts with steady stablecoin payment integration (Mesh/Pix).",
+          "implications": "Speculative crypto faces further downside toward the low $30,000s under tight Fed policy, while regulated stablecoin settlement infrastructure gains real-world traction.",
+          "headline_sources": [
+            20,
+            39,
+            55
+          ]
+        },
+        {
+          "sector": "Media & Consumer",
+          "trend": "Resilient holiday spending and live-sports streaming catalysts (Netflix $4B World Cup deal) offset localized regulatory shocks like the US hemp ban.",
+          "implications": "Scale streaming and value QSR operators outperform, while niche regulated consumer industries face existential policy risk.",
+          "headline_sources": [
+            4,
+            22,
+            23,
+            35,
+            41
+          ]
+        },
+        {
+          "sector": "Emerging Markets & FX",
+          "trend": "Broad EMFX rebound led by Latin American currencies and the South African rand, supported by Egypt's $2.3B IMF milestone and pre-summit US-China cooperation.",
+          "implications": "Selective EM local debt and equities benefit from improved reform credibility and tariff/diplomatic de-escalation hopes despite hawkish US rates.",
+          "headline_sources": [
+            1,
+            25,
+            26,
+            50
+          ]
+        }
+      ],
+      "key_themes": [
+        "Higher-for-longer Fed policy clashing with White House political pressure",
+        "Energy-driven monthly disinflation (-0.1% MoM) vs. sticky annual inflation (3.7% YoY)",
+        "AI infrastructure constraints (Texas grid delays) and export-control enforcement (Nvidia probes)",
+        "Commercial real estate credit stress highlighted by 100% CMBS wipeout",
+        "Escalating cyberattacks on public infrastructure and retail",
+        "US-China diplomatic thawing ahead of Xi's visit alongside Chinese SOE property support",
+        "Deepening Bitcoin bear market amid tighter liquidity"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        5,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        24,
+        25,
+        26,
+        29,
+        30,
+        32,
+        37,
+        39,
+        41,
+        43,
+        46,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Monetary Policy Tightening & Fed Independence Friction",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Maintain shorter fixed-income duration, favor high-free-cash-flow equities, and hedge equity volatility.",
+        "headline_sources": [
+          5,
+          16,
+          24,
+          28,
+          32,
+          37,
+          43,
+          54
+        ]
+      },
+      {
+        "risk_factor": "CMBS & Commercial Real Estate Contagion",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Avoid lower-tranche CMBS, office REITs, and regional banks with heavy CRE loan concentrations.",
+        "headline_sources": [
+          15,
+          16,
+          54
+        ]
+      },
+      {
+        "risk_factor": "Semiconductor Export Probes & AI Power Bottlenecks",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Diversify AI exposure beyond single hardware names into software/cloud platforms and power-grid infrastructure.",
+        "headline_sources": [
+          17,
+          18,
+          19,
+          27,
+          29,
+          42
+        ]
+      },
+      {
+        "risk_factor": "Systemic Cyberattacks on Critical & Retail Infrastructure",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Overweight enterprise cybersecurity leaders and assess operational resilience in healthcare and retail holdings.",
+        "headline_sources": [
+          11,
+          13,
+          49
+        ]
+      },
+      {
+        "risk_factor": "Crypto Capitulation & Regulatory Market-Structure Shifts",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Limit speculative digital asset sizing until Bitcoin stabilizes above $46,492; monitor SEC short-selling reporting impacts on hedge fund positioning.",
+        "headline_sources": [
+          30,
+          39,
+          55
+        ]
+      },
+      {
+        "risk_factor": "Geopolitical & Localized Supply Chain Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Hedge commodity and defense supply-chain risks; monitor Serbia sabotage probe and agricultural biosecurity developments.",
+        "headline_sources": [
+          1,
+          6,
+          7
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate Airlines & Oil-Sensitive Transport Beneficiaries",
+          "rationale": "Falling crude prices directly lower fuel costs while resilient holiday travel demand supports near-term margin expansion.",
+          "tickers": [
+            "DAL",
+            "UAL",
+            "JETS"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            3,
+            8,
+            10,
+            35,
+            52
+          ]
+        },
+        {
+          "recommendation": "Overweight Cybersecurity Leaders",
+          "rationale": "Simultaneous attacks on state unemployment systems, health exchanges, and major retailers reinforce non-discretionary security spending.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            11,
+            13,
+            49
+          ]
+        },
+        {
+          "recommendation": "Favor US AI Software, Streaming & Automation Over European Equities",
+          "rationale": "US platforms (Meta, Amazon, Netflix's $4B World Cup catalyst) lead earnings momentum while Europe trails the AI revival and Nvidia navigates chip probes.",
+          "tickers": [
+            "META",
+            "NFLX",
+            "AMZN",
+            "QQQ"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            2,
+            8,
+            12,
+            18,
+            31,
+            41,
+            51,
+            52
+          ]
+        },
+        {
+          "recommendation": "Selective Emerging Market Local Currency & Reform Exposure",
+          "rationale": "EMFX strength (LatAm, South Africa), Egypt's $2.3B IMF unlock, and US-China pre-summit engagement improve risk-reward for disciplined EM allocations.",
+          "tickers": [
+            "EEM",
+            "EWZ",
+            "EMB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            20,
+            25,
+            26,
+            50
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Underweight CMBS, Office CRE & Legacy Energy Producers",
+          "rationale": "A 100% CMBS wipeout confirms severe refinancing stress under rising Fed rates, while sliding oil prices weigh on energy cash flows.",
+          "tickers": [
+            "VNQ",
+            "XLE",
+            "KRE"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            3,
+            15,
+            16,
+            43,
+            52,
+            54
+          ]
+        },
+        {
+          "recommendation": "Trim Concentrated Nvidia Exposure & Monitor Grid-Dependent AI Capex",
+          "rationale": "Broader chip-diversion probes, CEO pay symbolism, and Texas postponing 18 AI grid projects introduce near-term valuation and headline risk.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            17,
+            18,
+            27,
+            29,
+            42
+          ]
+        },
+        {
+          "recommendation": "Park Cash in Short-Duration Treasuries & Reduce Speculative Crypto",
+          "rationale": "Hawkish Fed hikes keep front-end yields attractive while Bitcoin's 10-week slide risks a deeper breakdown toward the low $30,000s.",
+          "tickers": [
+            "SGOV",
+            "SHY",
+            "IBIT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            16,
+            39,
+            43,
+            54,
+            55
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Elevated two-way volatility over the next 1-3 months as markets digest the Fed's unanimous rate hike and hawkish guidance against energy-led disinflation and resilient holiday spending. Expect continued rotation toward quality US tech, airlines, and cybersecurity, while CRE credit, energy, and crypto remain under pressure.",
+      "long_term": "Over 6-12 months, sticky 3.7% inflation implies a prolonged higher-rate regime that will continue sorting strong-balance-sheet AI/platform winners from leveraged CRE and speculative assets. Grid-power bottlenecks and export controls will reshape AI capital allocation, while US-China summit diplomacy and EM reforms offer selective global upside.",
+      "key_catalysts": [
+        "Xi Jinping's upcoming US visit and US-China diplomatic/trade developments",
+        "Follow-up Federal Reserve commentary and next inflation/labor prints testing the 3.7% YoY CPI trajectory",
+        "Outcomes of Nvidia chip-diversion probes and Texas's grid audit of 18 postponed AI projects",
+        "SEC rollout of overhauled short-seller and securities-lending reporting rules",
+        "Bitcoin weekend test of $46,492 technical support",
+        "US hemp ban implementation taking effect Friday and broader CRE refinancing maturities"
+      ],
+      "watch_list": [
+        "US CPI core vs. headline energy divergence (currently 3.7% YoY, -0.1% MoM)",
+        "2-year and 10-year Treasury yields and Fed rate-path pricing",
+        "WTI/Brent crude oil trend and airline vs. energy sector spread",
+        "CMBS delinquency rates and regional bank CRE loss provisions",
+        "Bitcoin $46,492 support level and ETF outflow pace",
+        "Nvidia regulatory disclosures and state/federal cyber incident containment"
+      ],
+      "headline_sources": [
+        1,
+        3,
+        4,
+        8,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        25,
+        26,
+        29,
+        30,
+        32,
+        35,
+        39,
+        43,
+        46,
+        50,
+        51,
+        54,
+        55
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+      "publishedAt": "2026-12-12T07:40:31+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+      "publishedAt": "2026-12-12T09:00:00+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+      "publishedAt": "2026-12-11T13:14:19+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal - AP News",
+      "url": "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2",
+      "publishedAt": "2026-12-11T05:01:00Z"
+    },
+    {
+      "index": 5,
+      "headline": "Trump Speaks out After Fed Raises Interest Rates to Slow Inflation",
+      "url": "https://www.today.com/video/trump-speaks-out-after-fed-raises-interest-rates-to-slow-inflation-275016261905",
+      "publishedAt": "2026-12-10T12:30:38+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Serbia Probes Possible Sabotage in Deadly Defense Plant Blasts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+      "publishedAt": "2026-12-12T07:04:45+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+      "publishedAt": "2026-12-12T00:48:35+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+      "publishedAt": "2026-12-11T09:11:18+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "WUKA launches gingham period pants for mums and daughters",
+      "url": "https://retailtimes.co.uk/wuka-launches-gingham-period-pants-for-mums-and-daughters/",
+      "publishedAt": "2026-12-12T12:29:16.000000Z"
+    },
+    {
+      "index": 10,
+      "headline": "Falling oil prices signal relief for Christmas holiday roadie",
+      "url": "https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie",
+      "publishedAt": "2026-12-12T00:21:10Z"
+    },
+    {
+      "index": 11,
+      "headline": "'Going to hurt': Cyberattacks disrupt unemployment portals in 6 states - USA Today",
+      "url": "https://www.usatoday.com/story/money/2026/12/10/unemployment-portals-remain-offline/93179643007/",
+      "publishedAt": "2026-12-11T03:38:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "url": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646",
+      "publishedAt": "2026-12-10T17:40:07+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "publishedAt": "2026-12-12T03:33:12+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Police warn of 'opportunistic' parcel thieves ahead of Christmas",
+      "url": "https://www.1news.co.nz/2026/12/12/police-warn-of-opportunistic-parcel-thieves-ahead-of-christmas/",
+      "publishedAt": "2026-12-12T00:27:42Z"
+    },
+    {
+      "index": 15,
+      "headline": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+      "publishedAt": "2026-12-11T23:36:40+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Stocks tank after Fed hikes rates and signals more are on the way",
+      "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+      "publishedAt": "2026-12-10T18:29:29+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion - Axios",
+      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "publishedAt": "2026-12-11T05:41:45Z"
+    },
+    {
+      "index": 18,
+      "headline": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+      "publishedAt": "2026-12-09T22:13:23+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "publishedAt": "2026-12-11T04:22:43Z"
+    },
+    {
+      "index": 20,
+      "headline": "Mesh Acquires Aurex Capital to Connect Stablecoins With Brazil’s Pix",
+      "url": "https://financefeeds.com/mesh-acquires-aurex-capital-to-connect-stablecoins-with-brazils-pix/",
+      "publishedAt": "2026-12-12T12:33:39.000000Z"
+    },
+    {
+      "index": 21,
+      "headline": "dollar upgrade to Auckland tea production lines",
+      "url": "https://www.nzherald.co.nz/business/companies/manufacturing/bell-tea-gets-multi-million-dollar-upgrade-to-auckland-tea-production-lines/premium/W5WW2AJ6YVF53NGYCZNCQYFJZI/",
+      "publishedAt": "2026-12-12T00:42:46Z"
+    },
+    {
+      "index": 22,
+      "headline": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
+      "publishedAt": "2026-12-11T22:24:33+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues - Fox Business",
+      "url": "https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues",
+      "publishedAt": "2026-12-11T08:37:00Z"
+    },
+    {
+      "index": 24,
+      "headline": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+      "publishedAt": "2026-12-11T09:32:36Z"
+    },
+    {
+      "index": 25,
+      "headline": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+      "publishedAt": "2026-12-12T07:48:29+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Latin American Currencies, South African Rand Lead EMFX Rebound",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+      "publishedAt": "2026-12-11T03:31:14+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Sugges - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64064125/megaspeed-shuwei-shao-nvidia",
+      "publishedAt": "2026-12-11T02:07:10Z"
+    },
+    {
+      "index": 28,
+      "headline": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-11T05:00:45Z"
+    },
+    {
+      "index": 29,
+      "headline": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "publishedAt": "2026-12-11T02:17:00Z"
+    },
+    {
+      "index": 30,
+      "headline": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+      "publishedAt": "2026-12-11T21:58:25+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Amazon’s delivery robots start rolling around Austin",
+      "url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+      "publishedAt": "2026-12-09T18:21:02+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "November inflation rose 3.7% year over year and fell 0.1% month over month",
+      "url": "https://www.nbcnews.com/now/video/november-inflation-rose-3-7-year-over-year-and-fell-0-1-month-over-month-275023941935",
+      "publishedAt": "2026-12-10T14:31:31+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Fake Vintage Jewelry Sales on the Rise: How to Avoid Scams",
+      "url": "https://www.today.com/video/fake-vintage-jewelry-sales-on-the-rise-nbc-investigation-finds-275019845888",
+      "publishedAt": "2026-12-10T13:31:31+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "style Windows tablet starts at USD 742 more than an iPad Pro with keyboard and pen",
+      "url": "https://tech-ish.com/2026/12/12/hp-elitepad-g2i-windows-tablet-ipad-pro-price/",
+      "publishedAt": "2026-12-12T00:54:35Z"
+    },
+    {
+      "index": 35,
+      "headline": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+      "publishedAt": "2026-12-12T00:12:49+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/abu-dhabi-wants-wall-street-to-bring-more-than-just-money",
+      "publishedAt": "2026-12-12T11:30:00+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Trump fumes after failed pressure campaign on Fed interest rates",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
+      "publishedAt": "2026-12-10T00:14:27+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Inside Nike’s Basketball Strategy With Karie Conner",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
+      "publishedAt": "2026-12-11T22:12:24+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Bitcoin on the Verge of a 10th Straight Weekly Decline... $46,492 Is the Line to Watch This Weekend",
+      "url": "https://finance.biggo.com/news/b325bdb7-87c7-4055-8953-c3c6cd1cd0ae",
+      "publishedAt": "2026-12-12T00:55:00Z"
+    },
+    {
+      "index": 40,
+      "headline": "Sarawak urged to scrutinise hydrogen investments after H2ornbill collapse",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/sarawak-urged-to-scrutinise-hydrogen-investments-after-h2ornbill-collapse",
+      "publishedAt": "2026-12-12T01:00:00Z"
+    },
+    {
+      "index": 41,
+      "headline": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
+      "publishedAt": "2026-12-11T21:25:41+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+      "publishedAt": "2026-12-09T14:05:18+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+      "publishedAt": "2026-12-09T19:01:51+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Former Levain Artisan Bakery employee awarded $10,000 for being ‘unjustifiably disadvantaged’",
+      "url": "https://www.nzherald.co.nz/nz/former-levain-artisan-bakery-employee-awarded-10000-for-being-unjustifiably-disadvantaged/PDQ6XFTREJBM5IZLWNOYG255ZM/",
+      "publishedAt": "2026-12-12T01:00:59Z"
+    },
+    {
+      "index": 45,
+      "headline": "Must-Read Coffee Table Books",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video",
+      "publishedAt": "2026-12-11T21:21:12+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Inflation cooled a little in November due to a decline in energy prices",
+      "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+      "publishedAt": "2026-12-10T13:39:48+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "Chouhan announces ₹2,509-crore development initiatives for Northeast",
+      "url": "https://www.thehindubusinessline.com/news/chouhan-announces-2509-crore-development-initiatives-for-northeast/article71807621.ece",
+      "publishedAt": "2026-12-12T12:40:57.000000Z"
+    },
+    {
+      "index": 48,
+      "headline": "Inside Trump’s White House as Covid-19 Took Hold",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
+      "publishedAt": "2026-12-11T22:01:59+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "David Jones the latest victim of cyber breach, customer info exposed",
+      "url": "https://www.1news.co.nz/2026/12/12/david-jones-the-latest-victim-of-cyber-breach-customer-info-exposed/",
+      "publishedAt": "2026-12-12T00:30:54Z"
+    },
+    {
+      "index": 50,
+      "headline": "China Orders State Firms to Back Property, Push Reforms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+      "publishedAt": "2026-12-12T03:33:19+00:00"
+    },
+    {
+      "index": 51,
+      "headline": "Nasdaq Gains 1.09% as Meta and Anthropic Shares Rise Friday",
+      "url": "https://www.tokenpost.com/news/investing/73551",
+      "publishedAt": "2026-12-12T00:43:00Z"
+    },
+    {
+      "index": 52,
+      "headline": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-10T22:22:23+00:00"
+    },
+    {
+      "index": 53,
+      "headline": "Diameter, Redwood Among Quick Winners of Legoland Trade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+      "publishedAt": "2026-12-11T20:57:33+00:00"
+    },
+    {
+      "index": 54,
+      "headline": "The Fed gears up for a longer fight against inflation",
+      "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+      "publishedAt": "2026-12-09T23:00:40+00:00"
+    },
+    {
+      "index": 55,
+      "headline": "term bitcoin investor Scaramucci says rout may deepen into the low US$30,000s",
+      "url": "https://theedgemalaysia.com/node/829439",
+      "publishedAt": "2026-12-12T00:58:11Z"
+    }
+  ]
+}
