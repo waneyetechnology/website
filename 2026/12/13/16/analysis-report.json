@@ -1,0 +1,648 @@
+{
+  "analysis": {
+    "analysis_date": "December 13, 2026",
+    "analysis_time": "16:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed rate hike and signals of further tightening triggered a sharp equity sell-off, compounded by plunging US bank stocks flashing systemic stress.",
+        "AI trade is undergoing a violent valuation and leverage reset as the largest leveraged AI ETF crashed, while Nvidia faces expanding Senate scrutiny and US-China chip/auto trade tensions escalate.",
+        "Geopolitical and energy risks intensified following a tanker strike in the Strait of Hormuz, Russia placing Sarmat missiles on combat duty, and turbulent European winter power markets.",
+        "Bright spots persist in emerging markets—led by India's $814B rally and an India-EU FTA—alongside AI-driven nuclear/fuel-cell power buildouts, lower oil tailwinds for airlines, and uncorrelated gains in catastrophe bonds."
+      ],
+      "market_sentiment_score": 32,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        2,
+        4,
+        7,
+        11,
+        14,
+        16,
+        17,
+        18,
+        20,
+        25,
+        28,
+        30,
+        32,
+        38,
+        40,
+        43
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Financials & Banking",
+          "trend": "Broad sell-off in US bank stocks amid hawkish Fed rate hikes, though disciplined CRE lenders like Bank OZK show selective resilience.",
+          "implications": "Rising rates pressure unrealized bond losses, funding costs, and credit quality; favor well-capitalized, niche underwriters over rate-sensitive regional banks.",
+          "headline_sources": [
+            2,
+            6,
+            20
+          ]
+        },
+        {
+          "sector": "Technology & AI",
+          "trend": "Severe deleveraging and regulatory overhang as a flagship leveraged AI ETF collapses, Nvidia faces Congressional inquiry, and SoftBank exits a data-center asset over geopolitical ties.",
+          "implications": "Expect elevated tech volatility into 2027 and wider dispersion between cash-generative AI leaders, distressed software borrowers, and over-leveraged retail vehicles.",
+          "headline_sources": [
+            1,
+            14,
+            18,
+            19,
+            38,
+            39,
+            45
+          ]
+        },
+        {
+          "sector": "Energy, Power & Infrastructure",
+          "trend": "Divergence between lower crude oil prices aiding airlines and acute grid/power tightness driving nuclear (X-energy/Amazon) and fuel-cell (Bloom Energy/SpaceX) deals alongside European winter power spikes.",
+          "implications": "Strait of Hormuz shipping attacks create upside oil tail-risk, while structural AI/industrial power demand sustains long-term capital inflows into next-gen nuclear and distributed generation.",
+          "headline_sources": [
+            7,
+            11,
+            16,
+            30,
+            40
+          ]
+        },
+        {
+          "sector": "Cybersecurity & Healthcare",
+          "trend": "Wave of high-profile cyber disruptions across European budget airlines (Ryanair, Wizz Air) and US state health insurance exchanges; Medtronic completes record medtech spin-off.",
+          "implications": "Enterprise cybersecurity spending remains non-discretionary despite macro tightening, while large-cap medtech restructurings unlock standalone valuation multiples.",
+          "headline_sources": [
+            12,
+            33,
+            37,
+            47
+          ]
+        },
+        {
+          "sector": "Emerging Markets & Global Trade",
+          "trend": "Wall Street sees further upside for EM equities supported by India's $814B rally and the India-EU FTA, contrasting with protectionist G20 rhetoric and US-China auto/chip friction.",
+          "implications": "Supply-chain realignment favors India and non-China EM hubs, while US automakers and semiconductor exporters face acute retaliatory tariff and regulatory risk.",
+          "headline_sources": [
+            4,
+            13,
+            14,
+            24,
+            27,
+            28,
+            29,
+            32,
+            34,
+            43
+          ]
+        },
+        {
+          "sector": "Real Estate & Alternatives",
+          "trend": "Sharp regional bifurcation: San Francisco rents surged 22% on AI hiring while Australian home auctions slumped for a fifth week and NYC faces millionaire tax proposals; catastrophe bonds gained 10%.",
+          "implications": "Avoid rate-exposed residential markets and high-tax urban luxury property; rotate toward AI-hub multifamily assets and uncorrelated insurance-linked securities.",
+          "headline_sources": [
+            3,
+            5,
+            17,
+            46
+          ]
+        }
+      ],
+      "key_themes": [
+        "Hawkish Fed tightening colliding with banking-sector fragility",
+        "AI leverage unwind and rising regulatory/geopolitical scrutiny on semiconductors",
+        "Power-grid strain catalyzing nuclear and distributed energy deals for hyperscalers and space",
+        "De-globalization and protectionist G20 friction vs. India-EU and EM growth momentum",
+        "Escalating critical-infrastructure cyberattacks across aviation and healthcare"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        16,
+        18,
+        20,
+        24,
+        28,
+        29,
+        30,
+        32,
+        33,
+        38,
+        40,
+        43,
+        45,
+        47
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Monetary Tightening & Banking Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Underweight rate-sensitive US regional banks, shorten equity duration, and hold short-term Treasuries or cash equivalents.",
+        "headline_sources": [
+          2,
+          20
+        ]
+      },
+      {
+        "risk_factor": "US-China Trade & Semiconductor Retaliation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated exposure to China-dependent chipmakers and legacy US automakers; diversify into domestic or India-linked supply chains.",
+        "headline_sources": [
+          14,
+          18,
+          28,
+          29,
+          34
+        ]
+      },
+      {
+        "risk_factor": "AI Valuation Reset & Volatility Spikes",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Avoid leveraged single-stock/thematic ETFs; hedge mega-cap tech exposure via collar strategies or VIX call spreads.",
+        "headline_sources": [
+          16,
+          38,
+          39,
+          45
+        ]
+      },
+      {
+        "risk_factor": "Geopolitical & Energy Supply Shock",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain selective energy/shipping hedges against Strait of Hormuz escalation and European winter power spikes.",
+        "headline_sources": [
+          7,
+          25,
+          35,
+          40
+        ]
+      },
+      {
+        "risk_factor": "Systemic Cybersecurity Disruptions",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Overweight top-tier cybersecurity vendors and audit operational cyber-resilience across airline, retail, and healthcare holdings.",
+        "headline_sources": [
+          33,
+          37,
+          47
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate Emerging Markets & India Exposure",
+          "rationale": "Wall Street expects the EM rally to extend, with India's $814B comeback and India-EU FTA providing structural diversification outside US-China trade crossfire.",
+          "tickers": [
+            "EEM",
+            "INDA",
+            "EPI"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            4,
+            32,
+            43
+          ]
+        },
+        {
+          "recommendation": "Invest in Next-Gen Power & Nuclear Infrastructure on Pullbacks",
+          "rationale": "Multi-gigawatt deals like Amazon-backed X-energy nuclear and SpaceX's Bloom Energy plan validate secular power demand; avoid chasing parabolic spikes.",
+          "tickers": [
+            "AMZN",
+            "CEG",
+            "VST",
+            "BE"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            7,
+            16,
+            30
+          ]
+        },
+        {
+          "recommendation": "Overweight Enterprise Cybersecurity Leaders",
+          "rationale": "Active breaches at European airlines and US health insurance marketplaces reinforce resilient, recession-resistant enterprise security budgets.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "ZS"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            33,
+            37,
+            47
+          ]
+        },
+        {
+          "recommendation": "Selective Exposure to Global Payments & Medtech Spin-Offs",
+          "rationale": "Mastercard projects accelerating 2027 global growth, while Medtronic's historic spin-off creates sum-of-the-parts value realization.",
+          "tickers": [
+            "MA",
+            "MDT"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            12,
+            13
+          ]
+        },
+        {
+          "recommendation": "Tactical Allocation to Fuel-Beneficiary Airlines",
+          "rationale": "Lower oil prices materially expand airline operating margins, strengthening fundamentals for carriers like Air Canada if Hormuz disruptions remain contained.",
+          "tickers": [
+            "AC.TO",
+            "ACDVF",
+            "JETS"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            40
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Allocate to Uncorrelated Catastrophe Bonds & Short-Duration Treasuries",
+          "rationale": "Catastrophe bonds (e.g., Fermat +10%) provide equity-uncorrelated returns while short-term Treasuries capture higher Fed policy yields with minimal duration risk.",
+          "tickers": [
+            "SGOV",
+            "SHV",
+            "BIL"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            17,
+            20
+          ]
+        },
+        {
+          "recommendation": "Reduce US Bank, Leveraged Tech ETF, and China-Exposed Auto/Chip Risk",
+          "rationale": "Plunging bank stocks, leveraged AI ETF collapses, Nvidia political probes, and Beijing's warnings to GM create asymmetric near-term downside.",
+          "tickers": [
+            "KRE",
+            "XLF",
+            "GM",
+            "NVDA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            14,
+            18,
+            28,
+            38
+          ]
+        },
+        {
+          "recommendation": "Hedge Energy & Commodity Supply Shocks",
+          "rationale": "Strait of Hormuz tanker strikes, European winter power turbulence, and Peru's tightening of informal mining permits create asymmetric upside risk in energy and metals.",
+          "tickers": [
+            "XLE",
+            "COPX",
+            "GLD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            40,
+            41
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Bearish and volatile over the next 1-3 months as equities digest a hawkish Fed rate hike, US banking-sector sell-offs, leveraged AI positioning unwinds, and tense G20/geopolitical headlines.",
+      "long_term": "Cautiously constructive over 6-12 months as global growth is forecast to re-accelerate in 2027, led by emerging markets, AI power/nuclear buildouts, and corporate restructurings once Fed tightening peaks.",
+      "key_catalysts": [
+        "Follow-through Fed policy statements and inflation/labor prints clarifying the terminal rate",
+        "G20 Summit bilateral outcomes between US leadership and China's Xi Jinping on tariffs, chips, and autos",
+        "US Senate testimony and regulatory actions surrounding the Nvidia inquiry",
+        "Strait of Hormuz maritime security developments and European winter weather/power demand",
+        "Q4 bank earnings disclosures on net interest margins, deposit stability, and CRE credit quality"
+      ],
+      "watch_list": [
+        "KBW Bank Index (BKX) and regional bank credit default swaps",
+        "2-year/10-year US Treasury yields and Fed funds futures pricing",
+        "VIX volatility index and leveraged tech ETF fund flows",
+        "Brent crude oil and European TTF natural gas/power forward curves",
+        "USD/INR, MSCI Emerging Markets Index, and distressed software loan spreads"
+      ],
+      "headline_sources": [
+        2,
+        4,
+        7,
+        13,
+        14,
+        18,
+        20,
+        23,
+        24,
+        27,
+        28,
+        29,
+        32,
+        38,
+        39,
+        40,
+        45
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+      "publishedAt": "2026-12-12T04:40:15Z"
+    },
+    {
+      "index": 2,
+      "headline": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+      "publishedAt": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+      "publishedAt": "2026-12-13T15:54:55+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "publishedAt": "2026-12-13T02:00:00+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "San Francisco Rents Surge 22% Amid AI Boom",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+      "publishedAt": "2026-12-13T13:22:03+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Bank OZK: Commercial Real Estate Doesn't Have To Be A Negative",
+      "url": "https://seekingalpha.com/article/4977178-bank-ozk-commercial-real-estate-doesnt-have-to-be-negative",
+      "publishedAt": "2026-12-13T15:35:00.000000Z"
+    },
+    {
+      "index": 7,
+      "headline": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "publishedAt": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Dario Amodei says he 'consults his horse' before making major decisions, Palantir CEO Alex Karp responds: He's wickedly …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/dario-amodei-says-he-consults-his-horse-before-making-major-decisions-palantir-ceo-alex-karp-responds-hes-wickedly-/articleshow/136693155.cms",
+      "publishedAt": "2026-12-13T03:02:00Z"
+    },
+    {
+      "index": 9,
+      "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day - CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "publishedAt": "2026-12-12T13:00:01Z"
+    },
+    {
+      "index": 10,
+      "headline": "Preliminary hemodynamic study of intracranial aneurysm treatment using a novel intrasaccular flow disruptor",
+      "url": "https://www.nature.com/articles/s41598-026-82248-5?error=cookies_not_supported&code=3cd28259-4345-43dc-ac0f-e551aded172b",
+      "publishedAt": "2026-12-13T03:57:15Z"
+    },
+    {
+      "index": 11,
+      "headline": "Air Canada: Lower Oil Prices Strengthen The Strong Buy Case",
+      "url": "https://seekingalpha.com/article/4977413-air-canada-lower-oil-prices-strengthen-the-strong-buy-case",
+      "publishedAt": "2026-12-13T03:38:48Z"
+    },
+    {
+      "index": 12,
+      "headline": "Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next",
+      "url": "https://www.fool.com/investing/2026/12/12/medtronic-pulled-off-the-largest-spin-off-in-medtech-history-heres-what-comes-next/",
+      "publishedAt": "2026-12-13T03:45:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
+      "publishedAt": "2026-12-13T13:23:25+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+      "publishedAt": "2026-12-13T14:05:23+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Google Shows Wrong Stock Market Data? Why Investors Must Double-Check The Numbers",
+      "url": "https://www.ndtv.com/business-news/google-shows-wrong-stock-market-data-why-investors-must-double-check-the-numbers-12450507",
+      "publishedAt": "2026-12-13T03:51:05Z"
+    },
+    {
+      "index": 16,
+      "headline": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.",
+      "url": "https://www.fool.com/investing/2026/12/12/spacexs-43-gigawatt-bloom-energy-plan-could-be-worth-14-billion-more-than-3-times-blooms-2026-revenue-heres-why-im-still-not-chasing-the-stock/",
+      "publishedAt": "2026-12-13T03:15:00Z"
+    },
+    {
+      "index": 17,
+      "headline": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+      "publishedAt": "2026-12-13T12:15:00+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal ",
+      "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+      "publishedAt": "2026-12-13T14:30:09+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "url": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646",
+      "publishedAt": "2026-12-10T17:40:07+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Stocks tank after Fed hikes rates and signals more are on the way",
+      "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+      "publishedAt": "2026-12-10T18:29:29+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Stavanger E39 Tunnel Delays Start at 7 PM on Two Nights",
+      "url": "https://deeparrival.com/news/stavanger-e39-byfjord-tunnel-convoy-december-14-15-2026/",
+      "publishedAt": "2026-12-13T03:51:30Z"
+    },
+    {
+      "index": 22,
+      "headline": "head: AMEX KrisFlyer Credit Card vs AMEX KrisFlyer Ascend",
+      "url": "https://milelion.com/2026/12/13/head-to-head-amex-krisflyer-credit-card-vs-amex-krisflyer-ascend/",
+      "publishedAt": "2026-12-13T03:15:36Z"
+    },
+    {
+      "index": 23,
+      "headline": "The 2 biggest threats to the stock market in 2027: Strategist - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/the-2-biggest-threats-to-the-stock-market-in-2027-strategist-123021346.html",
+      "publishedAt": "2026-12-12T12:30:21Z"
+    },
+    {
+      "index": 24,
+      "headline": "G20 Summit Faces Low Expectations for Progress",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
+      "publishedAt": "2026-12-13T13:06:38+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+      "publishedAt": "2026-12-13T09:38:39+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "An Inside Look into the Dangers of Online Sports Gambling",
+      "url": "https://www.today.com/video/rise-in-online-sports-betting-faces-many-fans-with-a-crisis-275193413617",
+      "publishedAt": "2026-12-13T15:05:01+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "publishedAt": "2026-12-13T02:46:00+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "China Warns US Automakers Including GM Over Proposed Car Ban - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-warns-us-automakers-including-gm-over-proposed-car-ban",
+      "publishedAt": "2026-12-12T10:58:44Z"
+    },
+    {
+      "index": 29,
+      "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit ",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publishedAt": "2026-12-13T00:18:46+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Amazon-backed X-energy is eager to build its next-gen nuclear plant—next to a Texas chemical complex - Fortune",
+      "url": "https://fortune.com/2026/12/12/amazon-x-energy-eager-build-next-gen-nuclear-texas-petrochemical/",
+      "publishedAt": "2026-12-12T08:07:00Z"
+    },
+    {
+      "index": 31,
+      "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana - CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "publishedAt": "2026-12-12T12:00:01Z"
+    },
+    {
+      "index": 32,
+      "headline": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+      "publishedAt": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Data breaches hit European budget airlines including Ryanair and Wizz Air - CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+      "publishedAt": "2026-12-12T09:02:13Z"
+    },
+    {
+      "index": 34,
+      "headline": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+      "publishedAt": "2026-12-13T15:40:17+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Israel’s New Government Faces Netanyahu Protests",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
+      "publishedAt": "2026-12-13T13:34:01+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Statsguru: Human Development Index milestone masks widening spending gap",
+      "url": "https://www.business-standard.com/economy/news/statsguru-human-development-index-milestone-masks-widening-spending-gap-126121300822_1.html",
+      "publishedAt": "2026-12-13T15:47:36.000000Z"
+    },
+    {
+      "index": 37,
+      "headline": "Cyber attack took major UK retailer's services offline for weeks in 2025",
+      "url": "https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874",
+      "publishedAt": "2026-12-13T03:02:38Z"
+    },
+    {
+      "index": 38,
+      "headline": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "publishedAt": "2026-12-13T00:00:00+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+      "publishedAt": "2026-12-12T20:00:00+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "publishedAt": "2026-12-13T05:46:45+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+      "publishedAt": "2026-12-12T20:45:47+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "AI-fueled chaos marches into everyday life - Axios",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "publishedAt": "2026-12-12T11:31:23Z"
+    },
+    {
+      "index": 43,
+      "headline": "India-EU free trade agreement: From market access to shared prosperity",
+      "url": "https://www.business-standard.com/opinion/columns/india-eu-free-trade-agreement-from-market-access-to-shared-prosperity-126121300810_1.html",
+      "publishedAt": "2026-12-13T15:36:28.000000Z"
+    },
+    {
+      "index": 44,
+      "headline": "What it takes for people with autism to stay in a job",
+      "url": "https://www.straitstimes.com/singapore/community/i-didnt-have-to-stress-about-social-stuff-what-it-takes-for-people-with-autism-to-stay-in-a-job",
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "index": 45,
+      "headline": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+      "publishedAt": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+      "publishedAt": "2026-12-13T01:30:07+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states",
+      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "publishedAt": "2026-12-12T03:33:12+00:00"
+    }
+  ]
+}
