@@ -1,0 +1,664 @@
+{
+  "analysis": {
+    "analysis_date": "December 13, 2026",
+    "analysis_time": "19:02",
+    "executive_summary": {
+      "key_highlights": [
+        "US equities face capitulation pressure after the Dow Jones fell 3.5% on the week to 48,994 amid plunging US bank stocks and Wall Street warnings of a deeper washout.",
+        "AI and mega-cap tech sentiment is deteriorating due to a reported OpenAI revenue slowdown, expanding Congressional testimony on the Nvidia scandal, China chip-curb retaliation warnings, and the collapsed SpaceX-Tesla merger.",
+        "Macro and energy headwinds are intensifying as the Bank of England prepares a Christmas rate hike, European power markets suffer pre-winter turbulence, and a tanker attack in the Strait of Hormuz elevates oil risk.",
+        "Geopolitical friction dominates the Miami G20 summit, where populist 'economic patriotism' rhetoric and low expectations overshadow Xi Jinping's US visit.",
+        "Bright spots are emerging outside US mega-caps: Wall Street favors an extended emerging-market rally, catastrophe bonds are up 10% through turmoil, and Mastercard projects accelerating global growth in 2027."
+      ],
+      "market_sentiment_score": 34,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        15,
+        16,
+        20,
+        22,
+        23,
+        24,
+        31,
+        35,
+        39,
+        40,
+        44,
+        45
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Broad repricing and heightened volatility driven by OpenAI's reported revenue slowdown, Nvidia political probes, SpaceX-Tesla merger collapse, and US-China chip retaliation warnings, despite localized AI wealth pushing San Francisco rents up 22%.",
+          "implications": "Expect valuation compression across crowded AI hardware and model leaders and sharper volatility spikes entering 2027, alongside rising compliance costs from AI security risks.",
+          "headline_sources": [
+            5,
+            19,
+            24,
+            28,
+            39,
+            40,
+            45
+          ]
+        },
+        {
+          "sector": "Financials & Banking",
+          "trend": "Plunging US bank stocks signal deteriorating macro and credit sentiment, while UK households brace for a Bank of England Christmas rate hike and NYC faces millionaire tax proposals.",
+          "implications": "Tighter credit conditions and net interest margin pressures weigh on US and UK financials; disciplined underwriting (echoed in Indian microfinance) becomes critical for outperformance.",
+          "headline_sources": [
+            2,
+            4,
+            15,
+            43
+          ]
+        },
+        {
+          "sector": "Energy & Utilities",
+          "trend": "Turbulent European power markets ahead of winter coincide with a tanker strike in the Strait of Hormuz.",
+          "implications": "Elevated geopolitical risk premiums in crude oil and European power prices risk reigniting winter inflation and squeezing energy-intensive European industry.",
+          "headline_sources": [
+            22,
+            31
+          ]
+        },
+        {
+          "sector": "Emerging Markets",
+          "trend": "Wall Street banks expect the emerging-market rally to continue, highlighted by India's $814 billion comeback and conglomerate diversification into healthcare and education.",
+          "implications": "Favorable rotation target away from concentrated US tech, though Indian equities face a 2027 earnings breadth test beyond AI beneficiaries.",
+          "headline_sources": [
+            4,
+            20,
+            33,
+            36
+          ]
+        },
+        {
+          "sector": "Healthcare & Pharmaceuticals",
+          "trend": "The obesity drug market is expanding beyond its two-horse duopoly as emerging GLP-1 underdogs gain momentum.",
+          "implications": "Rising competition creates long-term pricing pressure on incumbents while offering asymmetric upside in next-generation metabolic challengers.",
+          "headline_sources": [
+            17
+          ]
+        },
+        {
+          "sector": "Travel, Airlines & Alternatives",
+          "trend": "Airlines face fallout from a data breach affecting over 500,000 customers and UK rail/Tube walkouts, while catastrophe bonds (Fermat +10%) defy broader market stress.",
+          "implications": "Cyber liability and labor disruptions pressure transport margins, reinforcing institutional demand for uncorrelated alternative yield assets.",
+          "headline_sources": [
+            16,
+            29,
+            41
+          ]
+        }
+      ],
+      "key_themes": [
+        "US equity washout risk led by banking-sector stress and a 3.5% weekly Dow decline",
+        "AI monetization reality check, governance scandals, and escalating US-China semiconductor retaliation risk",
+        "Trade protectionism ('economic patriotism') and low diplomatic expectations at the Miami G20 summit",
+        "Winter energy vulnerability and hard-security escalation across Europe, the Strait of Hormuz, and Russia",
+        "Global market divergence: UK rate tightening and US stress versus EM resilience and 2027 global growth optimism"
+      ],
+      "headline_sources": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        29,
+        31,
+        35,
+        36,
+        38,
+        39,
+        40,
+        44,
+        45
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "US Banking Selloff & Broad Equity Capitulation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce cyclical US bank exposure, hold short-duration Treasury liquidity, and wait for technical stabilization before deploying cash.",
+        "headline_sources": [
+          9,
+          15,
+          44
+        ]
+      },
+      {
+        "risk_factor": "AI Valuation Repricing & US-China Chip Retaliation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated semiconductor and mega-cap AI positions; hedge downside with index puts or volatility overlays.",
+        "headline_sources": [
+          5,
+          19,
+          24,
+          39,
+          40,
+          45
+        ]
+      },
+      {
+        "risk_factor": "Middle East Shipping Disruption & European Winter Power Shock",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain tactical allocations to upstream energy, LNG/utilities, and defense equities to hedge supply-driven inflation.",
+        "headline_sources": [
+          13,
+          22,
+          31,
+          32
+        ]
+      },
+      {
+        "risk_factor": "G20 Protectionist Trade Deadlock",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Favor domestically oriented quality businesses and tariff-insulated services over export-heavy global supply chains.",
+        "headline_sources": [
+          3,
+          6,
+          7,
+          35,
+          38
+        ]
+      },
+      {
+        "risk_factor": "UK Monetary Tightening & Domestic Disruption",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Underweight UK rate-sensitive housing, consumer discretionary, and domestic transit names ahead of the BoE decision and Tube strikes.",
+        "headline_sources": [
+          2,
+          11,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Escalating AI & Corporate Cybersecurity Breaches",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid operators with recent breach liabilities (e.g., airlines) and tilt tech exposure toward cybersecurity infrastructure.",
+        "headline_sources": [
+          5,
+          29
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Rotate selectively into Emerging Markets and India ex-AI growth",
+          "rationale": "Wall Street sees further upside in the EM rally, while India's $814B comeback and credit-disciplined financials provide geographic diversification from US tech stress.",
+          "tickers": [
+            "EEM",
+            "INDA",
+            "VWO"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            4,
+            20,
+            33,
+            36
+          ]
+        },
+        {
+          "recommendation": "Allocate to uncorrelated reinsurance and catastrophe-bond proxies",
+          "rationale": "Catastrophe bond strategies (e.g., Fermat +10%) are generating strong, non-correlated returns amid equity and tech turmoil.",
+          "tickers": [
+            "RNR",
+            "EG",
+            "CB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            16,
+            19,
+            44
+          ]
+        },
+        {
+          "recommendation": "Add tactical energy and defense hedges",
+          "rationale": "Strait of Hormuz tanker attacks, Russian Sarmat deployment, and European winter power turbulence support near-term energy and defense cash flows.",
+          "tickers": [
+            "XLE",
+            "ITA",
+            "EQNR"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            22,
+            31
+          ]
+        },
+        {
+          "recommendation": "Diversify obesity-drug exposure into emerging GLP-1 challengers",
+          "rationale": "Expanding competition beyond the two-leader duopoly creates selective upside in clinical-stage and diversified metabolic drug developers.",
+          "tickers": [
+            "XBI",
+            "VKTX",
+            "AMGN"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            17
+          ]
+        },
+        {
+          "recommendation": "Accumulate global payment networks on broad market pullbacks",
+          "rationale": "Mastercard projects accelerating global growth in 2027, offering secular volume upside without direct bank balance-sheet credit risk.",
+          "tickers": [
+            "MA",
+            "V"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            15,
+            23,
+            44
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim crowded mega-cap AI, semiconductor, and Tesla exposure",
+          "rationale": "OpenAI revenue slowdown reports, Nvidia Congressional probes, China retaliation warnings, and the SpaceX-Tesla merger collapse elevate near-term drawdown risk.",
+          "tickers": [
+            "NVDA",
+            "TSLA",
+            "SMH",
+            "QQQ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            19,
+            24,
+            39,
+            40,
+            45
+          ]
+        },
+        {
+          "recommendation": "Underweight US banks and UK rate-sensitive equities",
+          "rationale": "Plunging US bank stocks signal macro/credit fragility, while a BoE Christmas hike and four-day Tube strikes squeeze UK households and commerce.",
+          "tickers": [
+            "KRE",
+            "XLF",
+            "EWU"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            11,
+            15,
+            41
+          ]
+        },
+        {
+          "recommendation": "Raise short-duration Treasury cash and maintain volatility hedges",
+          "rationale": "With the Dow down 3.5% to 48,994 and Wall Street anticipating a deeper washout, dry powder preserves capital and funds opportunistic 2027 re-entry.",
+          "tickers": [
+            "SGOV",
+            "SHV",
+            "VIXY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            9,
+            19,
+            44
+          ]
+        },
+        {
+          "recommendation": "Avoid airlines facing cybersecurity and fuel headwinds",
+          "rationale": "A 500,000+ customer airline data breach combined with Hormuz fuel risk and UK travel strikes pressures near-term earnings.",
+          "tickers": [
+            "JETS"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            29,
+            31,
+            41
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Bearish and volatile (1-3 months). US equities face heightened risk of a deeper technical washout after a 3.5% weekly Dow drop and plunging bank stocks, compounded by AI monetization doubts, Nvidia probes, a hawkish BoE rate hike, and winter energy/Hormuz shocks.",
+      "long_term": "Cautiously constructive with wider dispersion (6-12 months). Despite ongoing 2027 tech volatility spikes and an earnings breadth test for India's $814B rally, Mastercard's forecast of accelerating 2027 global growth and resilient EM momentum support a post-washout broadening beyond US mega-cap tech.",
+      "key_catalysts": [
+        "Miami G20 summit outcomes, Xi Jinping's US visit, and potential Chinese retaliation over US chip curbs",
+        "Bank of England Christmas interest rate decision and mortgage market reaction",
+        "Expanding Congressional testimony and regulatory fallout from the Nvidia investigation",
+        "Strait of Hormuz maritime security developments and European winter power market spikes",
+        "US bank credit updates and market support around Dow 48,994 following the 3.5% weekly loss",
+        "Further disclosures on OpenAI revenue trends and enterprise AI ROI"
+      ],
+      "watch_list": [
+        "Dow Jones 48,994 technical support, US bank stocks (KRE/XLF), and equity volatility spikes",
+        "Bank of England policy rate and UK mortgage/gilt yields",
+        "Brent crude prices, Strait of Hormuz tanker transit risk, and European winter power forwards",
+        "US-China semiconductor export control headlines and Nvidia probe developments",
+        "Emerging-market capital inflows and India 2027 non-AI corporate earnings growth",
+        "San Francisco rent inflation (22% YoY) and NYC millionaire tax legislative progress"
+      ],
+      "headline_sources": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        15,
+        19,
+        20,
+        22,
+        23,
+        24,
+        28,
+        31,
+        35,
+        36,
+        38,
+        39,
+        43,
+        44,
+        45
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Why winter is the best time to take a Mediterranean cruise",
+      "url": "https://www.telegraph.co.uk/travel/cruises/why-winter-is-the-best-time-to-take-a-mediterranean-cruise/",
+      "publishedAt": "2026-12-13T06:54:00Z"
+    },
+    {
+      "index": 2,
+      "headline": "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
+      "url": "https://www.thisismoney.co.uk/money/markets/article-16364589/Homeowners-brace-Christmas-rate-hike-drive-mortgage-costs-Bank-England-plays-Grinch.html",
+      "publishedAt": "2026-12-13T07:00:49Z"
+    },
+    {
+      "index": 3,
+      "headline": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+      "publishedAt": "2026-12-13T15:40:17+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Our focus is on healthy asset quality; no point chasing AUM: Ananya Birla, founder and chairperson, Svatantra Microfin",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/our-focus-is-on-healthy-asset-quality-no-point-chasing-aum-ananya-birla-founder-and-chairperson-svatantra-microfin/articleshow/136708458.cms",
+      "publishedAt": "2026-12-13T18:39:06.000000Z"
+    },
+    {
+      "index": 5,
+      "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’ - WIRED",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "publishedAt": "2026-12-12T13:00:00Z"
+    },
+    {
+      "index": 6,
+      "headline": "G20 Summit Faces Low Expectations for Progress",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
+      "publishedAt": "2026-12-13T13:06:38+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "publishedAt": "2026-12-13T02:46:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day - CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "publishedAt": "2026-12-12T13:00:01Z"
+    },
+    {
+      "index": 9,
+      "headline": "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss",
+      "url": "https://financefeeds.com/dow-jones-48994-saturday-week-ahead-after-3-5-percent-weekly-loss-bull-50480-bear-48150/",
+      "publishedAt": "2026-12-13T06:49:43Z"
+    },
+    {
+      "index": 10,
+      "headline": "‘I don’t feel fully Irish and I don’t feel fully American. It’s a funny position to be in’",
+      "url": "https://www.irishtimes.com/business/work/2026/12/13/geese/",
+      "publishedAt": "2026-12-13T06:30:12Z"
+    },
+    {
+      "index": 11,
+      "headline": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
+      "url": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
+      "publishedAt": "2026-12-13T07:00:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space - Fox News",
+      "url": "https://www.foxnews.com/travel/cruise-passengers-erupt-entitled-vacationer-hoards-prime-poolside-deck-space",
+      "publishedAt": "2026-12-12T15:04:53Z"
+    },
+    {
+      "index": 13,
+      "headline": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+      "publishedAt": "2026-12-13T09:38:39+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Arthur Hayes Scoops Up Three Tokens in One Week, Totaling About $2.6 Million",
+      "url": "https://finance.biggo.com/news/8688afde-2816-4edb-acdf-93179d3f1d4d",
+      "publishedAt": "2026-12-13T06:35:00Z"
+    },
+    {
+      "index": 15,
+      "headline": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+      "publishedAt": "2026-12-12T14:30:00Z"
+    },
+    {
+      "index": 16,
+      "headline": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+      "publishedAt": "2026-12-13T12:15:00+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "The Obesity Drug Race Isn't a 2-Horse Race Anymore. Meet 3 Underdogs Worth Watching.",
+      "url": "https://www.fool.com/investing/2026/12/13/the-obesity-drug-race-isnt-a-2-horse-race-anymore-meet-3-underdogs-worth-watching/",
+      "publishedAt": "2026-12-13T07:00:02Z"
+    },
+    {
+      "index": 18,
+      "headline": "Somali Airlines Aircraft Arrive in Mogadishu Ahead of Relaunch",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch",
+      "publishedAt": "2026-12-13T16:56:30+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+      "publishedAt": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+      "publishedAt": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Whitsundays getaway: Whitehaven Beach helicopter tour a surprising highlight",
+      "url": "https://www.news.com.au/travel/travel-ideas/best-of-travel/surprising-highlight-of-ultraluxe-whitsundays-getaway/news-story/a57f3bfb51b8ff5122fc40007f0024f1",
+      "publishedAt": "2026-12-13T07:00:18Z"
+    },
+    {
+      "index": 22,
+      "headline": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "publishedAt": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
+      "publishedAt": "2026-12-13T13:23:25+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "2026-12-12T17:27:55Z"
+    },
+    {
+      "index": 25,
+      "headline": "An Inside Look into the Dangers of Online Sports Gambling",
+      "url": "https://www.today.com/video/rise-in-online-sports-betting-faces-many-fans-with-a-crisis-275193413617",
+      "publishedAt": "2026-12-13T15:05:01+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Bookmarked: News Stories On Our Reading List",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
+      "publishedAt": "2026-12-13T16:00:11+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+      "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+      "publishedAt": "2026-12-12T12:49:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "San Francisco Rents Surge 22% Amid AI Boom",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+      "publishedAt": "2026-12-13T13:22:03+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Airlines say data from over half a million customers has been compromised - CNN",
+      "url": "https://www.cnn.com/2026/12/12/business/european-airlines-data-compromised",
+      "publishedAt": "2026-12-12T13:38:40Z"
+    },
+    {
+      "index": 30,
+      "headline": "Chicago. PhD Core Exam. Theory of Income, Employment, Price-Level. Winter Quarter, 1967",
+      "url": "https://www.irwincollier.com/chicago-phd-core-exam-theory-of-income-employment-price-level-winter-quarter-1967/",
+      "publishedAt": "2026-12-13T18:44:10.000000Z"
+    },
+    {
+      "index": 31,
+      "headline": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "publishedAt": "2026-12-13T05:46:45+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Israel’s New Government Faces Netanyahu Protests",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
+      "publishedAt": "2026-12-13T13:34:01+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Bandhan Group's Chandra Sekhar Ghosh looks beyond fin services to expand in health, education",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/bandhan-groups-chandra-sekhar-ghosh-looks-beyond-fin-services-to-expand-in-health-education/articleshow/136708680.cms",
+      "publishedAt": "2026-12-13T18:48:34.000000Z"
+    },
+    {
+      "index": 34,
+      "headline": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week",
+      "publishedAt": "2026-12-13T18:30:01+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit ",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publishedAt": "2026-12-13T00:18:46+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "publishedAt": "2026-12-13T02:00:00+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "NYC 'demon tenant' dragged out after 10 years of unpaid rent, terrorizing neighbors: landlord - New York Post",
+      "url": "https://nypost.com/2026/12/12/us-news/nyc-demon-tenant-dragged-out-after-10-years-of-unpaid-rent-terrorizing-neighbors-landlord/",
+      "publishedAt": "2026-12-12T13:19:00Z"
+    },
+    {
+      "index": 38,
+      "headline": "G20 in Miami, Lutnick in the Hot Seat",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video",
+      "publishedAt": "2026-12-13T16:39:06+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+      "publishedAt": "2026-12-13T14:05:23+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Why the SpaceX-Tesla merger fell apart - The Verge",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "publishedAt": "2026-12-12T15:00:00Z"
+    },
+    {
+      "index": 41,
+      "headline": "Full list of upcoming Tube strikes as major four-day walkout to start in days",
+      "url": "https://metro.co.uk/2026/12/13/full-list-upcoming-tube-strikes-major-four-day-walkout-start-days-29838880/",
+      "publishedAt": "2026-12-13T07:00:00Z"
+    },
+    {
+      "index": 42,
+      "headline": "Why most Irish savers are missing out on free money",
+      "url": "https://www.thejournal.ie/how-to-get-the-most-from-savings-best-deposit-account-interest-rates-7255833-Dec2026/",
+      "publishedAt": "2026-12-13T07:01:00Z"
+    },
+    {
+      "index": 43,
+      "headline": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+      "publishedAt": "2026-12-13T15:54:55+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+      "publishedAt": "2026-12-13T16:00:00+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
+      "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+      "publishedAt": "2026-12-13T14:30:09+00:00"
+    }
+  ]
+}
