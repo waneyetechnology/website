@@ -1,0 +1,666 @@
+{
+  "analysis": {
+    "analysis_date": "December 15, 2026",
+    "analysis_time": "09:05",
+    "executive_summary": {
+      "key_highlights": [
+        "Global monetary divergence is driving cross-asset volatility: Fed and global rate-hike fears dragged copper to a one-year low and triggered a selloff in Korean equities and the won, while softening UK wage growth boosted Gilts as traders trimmed BOE hike bets.",
+        "Equity leadership is rotating defensively and geographically: UK stocks are outperforming Wall Street as a hedge against AI turmoil and Japanese corporate sentiment hit a three-decade high, even as Oracle's earnings beat lifts US futures after a losing week.",
+        "Strategic M&A remains resilient despite tighter financial conditions, led by AstraZeneca's up to $11.2B acquisition of Rhythm Pharmaceuticals and BP's up to $3.6B UK North Sea divestment to Serica Energy.",
+        "Tech and speculative risk assets face mounting headwinds, including AI capex skepticism, Nvidia regulatory scrutiny, Microsoft's second major outage in four weeks, a major US government server breach, a Bitcoin slump, and pressure on retail-favorite stocks.",
+        "Credit and cyclical strains are emerging across leveraged and industrial pockets, highlighted by Stellantis slashing early-2027 North American auto production, Vista Land's debt test in the Philippines, and UK water utility debt pressures.",
+        "Energy supply constraints are easing as Qatar resumes nearly all operable LNG production units and downstream fuel prices soften."
+      ],
+      "market_sentiment_score": 48,
+      "overall_sentiment": "neutral",
+      "headline_sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        10,
+        13,
+        16,
+        19,
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        33,
+        34,
+        36,
+        38,
+        40
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Cybersecurity",
+          "trend": "Bifurcated performance with selective enterprise cloud resilience offset by AI capex doubts, operational reliability failures, and heightened regulatory and cyber risks.",
+          "implications": "Oracle's earnings beat supports software/cloud names with visible ROI, but Microsoft's repeat outages, the NemesIIS/ARTEX breach of 80+ US government servers, Nvidia Senate scrutiny, and Meta's AI content licensing costs favor cybersecurity spend and quality enterprise software over crowded AI hardware trades.",
+          "headline_sources": [
+            4,
+            9,
+            16,
+            24,
+            25,
+            36,
+            41
+          ]
+        },
+        {
+          "sector": "Healthcare & Biotech",
+          "trend": "Revival of large-cap strategic biopharma M&A alongside continued AI adoption in clinical diagnostics.",
+          "implications": "AstraZeneca's up to $11.2B bid for Rhythm Pharmaceuticals signals strong big-pharma appetite for specialized late-stage pipelines, providing a valuation floor for mid-cap biotech peers.",
+          "headline_sources": [
+            33,
+            37
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Easing energy supply pressures and upstream portfolio rationalization contrasted with cyclical weakness in industrial metals.",
+          "implications": "Qatar's near-full LNG restart and softer diesel prices cap near-term energy inflation, while BP's $3.6B North Sea sale to Serica underscores supermajors' capital discipline. Copper's slide to a one-year low reflects dual pressures from hawkish Fed pricing and AI infrastructure demand doubts.",
+          "headline_sources": [
+            2,
+            6,
+            7,
+            11,
+            25,
+            27,
+            29,
+            34
+          ]
+        },
+        {
+          "sector": "Financials & Capital Markets",
+          "trend": "Improving European bank credit quality and a rebuilding IPO pipeline alongside emerging credit stress in leveraged real estate and utilities.",
+          "implications": "S&P's upgrade of UniCredit and Europe's growing IPO backlog point to healthier European financial fundamentals for 2027, whereas Vista Land's debt test and UK water utilities' £3.1B liquidity injection highlight refinancing risk in high-leverage issuers.",
+          "headline_sources": [
+            1,
+            3,
+            12,
+            40,
+            42
+          ]
+        },
+        {
+          "sector": "Industrials, Autos & Defense",
+          "trend": "North American auto production retrenchment offset by resilient sovereign defense procurement.",
+          "implications": "Stellantis cutting early-2027 North American plant output signals softening auto demand and margin pressure across OEM suppliers. Conversely, Turkey nearing an F-35 agreement reinforces durable global defense order books.",
+          "headline_sources": [
+            10,
+            22,
+            39
+          ]
+        },
+        {
+          "sector": "Digital Assets",
+          "trend": "Short-term risk-off selloff in major tokens despite ongoing protocol-level scalability and security breakthroughs.",
+          "implications": "Bitcoin's slump tracks tighter global rate expectations and retail de-risking, while Solana's 18,000 TPS quantum-resistant prototype underscores long-term infrastructure maturation rather than immediate price support.",
+          "headline_sources": [
+            24,
+            38,
+            44
+          ]
+        }
+      ],
+      "key_themes": [
+        "Central bank policy divergence: hawkish Fed/global rate-hike fears vs. softening BOE tightening expectations",
+        "Geographic equity rotation toward UK value/defensives and bullish Japanese corporates away from volatile US AI and APAC EM plays",
+        "AI monetization reality check: enterprise software beats contrasted with copper weakness, data licensing costs, cloud outages, and political/regulatory scrutiny",
+        "Strategic corporate M&A and portfolio reshaping in biopharma ($11.2B) and North Sea energy ($3.6B)",
+        "Refinancing and leverage stress in emerging-market property and regulated UK utilities",
+        "G20 trade realignments prioritizing US-China strategic rivalry alongside bilateral deals with India and Vietnam"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        12,
+        13,
+        16,
+        19,
+        21,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31,
+        33,
+        36,
+        38,
+        40,
+        41
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Global Rate-Hike Resurgence & FX Volatility",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shorten fixed-income duration in hawkish jurisdictions, hedge APAC/GBP currency exposures, and favor cash-generative quality equities over rate-sensitive growth.",
+        "headline_sources": [
+          5,
+          19,
+          25,
+          31
+        ]
+      },
+      {
+        "risk_factor": "AI Capex Pullback & Crowded Retail Positioning",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Trim high-multiple speculative retail favorites and copper/AI-beta proxies; rotate toward defensive FTSE 100 value and proven enterprise software cash flows.",
+        "headline_sources": [
+          13,
+          16,
+          24,
+          25,
+          38,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Cybersecurity & Cloud Infrastructure Reliability Failures",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Overweight endpoint and network cybersecurity leaders while accounting for operational and SLA risk in concentrated hyperscaler holdings.",
+        "headline_sources": [
+          4,
+          36
+        ]
+      },
+      {
+        "risk_factor": "Refinancing Stress in Leveraged Issuers",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid heavily indebted EM property developers and distressed regulated utilities; prioritize investment-grade balance sheets and upgraded European banks.",
+        "headline_sources": [
+          1,
+          12,
+          40
+        ]
+      },
+      {
+        "risk_factor": "US-China Trade Escalation & Economic Populism",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Diversify supply-chain exposure toward US trade-deal beneficiaries such as India, Vietnam, and Japan while hedging China-sensitive semiconductor names.",
+        "headline_sources": [
+          16,
+          20,
+          21,
+          26,
+          30
+        ]
+      },
+      {
+        "risk_factor": "Cyclical Industrial & Auto Demand Contraction",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Underweight legacy North American automakers and upstream industrial metals until inventory and rate headwinds stabilize.",
+        "headline_sources": [
+          10,
+          25
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight Japanese and UK equities as non-US diversification plays",
+          "rationale": "Japan Inc sentiment is at a 30-year high supporting earnings upgrades, while the FTSE 100 is outperforming Wall Street as a low-multiple hedge against AI volatility amid easing BOE rate pressure.",
+          "tickers": [
+            "EWJ",
+            "EWU",
+            "ISF.L"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            5,
+            13,
+            26
+          ]
+        },
+        {
+          "recommendation": "Accumulate quality cybersecurity and selective enterprise cloud leaders",
+          "rationale": "The breach of 80+ US government servers via NemesIIS/ARTEX accelerates federal and enterprise security budgets, while Oracle's beat highlights resilient demand for mission-critical enterprise cloud.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "ORCL"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            4,
+            24,
+            36
+          ]
+        },
+        {
+          "recommendation": "Position in specialty biopharma M&A beneficiaries and disciplined energy consolidators",
+          "rationale": "AstraZeneca's $11.2B Rhythm acquisition validates takeout premiums in specialty biotech, while BP's $3.6B North Sea sale improves capital efficiency for both seller and focused regional buyer Serica.",
+          "tickers": [
+            "AZN",
+            "RYTM",
+            "BP",
+            "SQZ.L"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            2,
+            27,
+            33
+          ]
+        },
+        {
+          "recommendation": "Gain selective exposure to upgraded European financials and US defense contractors",
+          "rationale": "S&P's UniCredit upgrade and a building European IPO backlog support fee and credit momentum, while Turkey nearing an F-35 deal bolsters multi-year aerospace defense backlogs.",
+          "tickers": [
+            "UCG.MI",
+            "LMT"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            3,
+            12,
+            39
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Add UK Gilts while maintaining GBP currency hedges",
+          "rationale": "Slowing UK wage growth reduces BOE rate-hike risk, creating a tailwind for sovereign Gilts even as pound sterling faces near-term FX headwinds.",
+          "tickers": [
+            "IGLT.L",
+            "FXB"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            5,
+            19
+          ]
+        },
+        {
+          "recommendation": "Reduce exposure to crowded retail favorites, speculative crypto, and copper-linked cyclicals",
+          "rationale": "Hawkish Fed rate expectations and AI capex doubts are pressuring high-beta retail stocks, Bitcoin, and copper at one-year lows.",
+          "tickers": [
+            "COPX",
+            "FCX",
+            "IBIT",
+            "BTC-USD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            24,
+            25,
+            38
+          ]
+        },
+        {
+          "recommendation": "Underweight North American legacy autos and high-leverage EM real estate",
+          "rationale": "Stellantis's early-2027 production cuts signal cyclical auto headwinds, while Vista Land's debt test highlights refinancing vulnerability in emerging-market property.",
+          "tickers": [
+            "STLA",
+            "EWY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            10,
+            31
+          ]
+        },
+        {
+          "recommendation": "Hedge semiconductor regulatory risk and execute year-end tax-loss harvesting",
+          "rationale": "Potential Senate testimony involving Trump officials on Nvidia increases headline volatility, making protective collars and year-end tax optimization prudent.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            16,
+            30
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Choppy and range-bound over the next 1-3 months as US equity bounce attempts from Oracle's earnings clash with hawkish Fed rate fears, APAC currency pressure, copper's breakdown, and year-end tax repositioning. Defensive value (UK equities, Gilts, healthcare) and Japan should outperform high-beta AI and retail favorites.",
+      "long_term": "Constructively selective over 6-12 months: easing LNG/fuel supply pressures, a rebounding European IPO pipeline, active corporate M&A, and strong Japanese corporate confidence provide fundamental support once global central bank rate paths stabilize and US-China trade policy clarifies post-G20.",
+      "key_catalysts": [
+        "Federal Reserve and Bank of England policy guidance amid diverging inflation and wage trajectories",
+        "G20 summit outcomes regarding US-China trade policy and follow-through on India and Vietnam trade accords",
+        "US Senate inquiries into Nvidia export controls and regulatory oversight",
+        "2027 European IPO pipeline launches and completion of AstraZeneca-Rhythm and BP-Serica transactions",
+        "Stellantis early-2027 North American production schedules and broader industrial capex guidance",
+        "Vista Land debt restructuring outcome and UK utility funding stability"
+      ],
+      "watch_list": [
+        "US Treasury yields, Fed funds rate pricing, and South Korean won (USD/KRW) stability",
+        "UK wage growth, GBP/USD levels, and 10-year UK Gilt yields",
+        "Copper spot prices and hyperscaler AI capital expenditure commentary",
+        "Bitcoin ($BTC) support levels and retail-crowded equity flows",
+        "Global LNG benchmark prices following Qatar's unit restarts and crude oil inventories",
+        "Cloud outage remediation updates from Microsoft and US federal cybersecurity disclosures"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        13,
+        16,
+        19,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        33,
+        36,
+        38,
+        40
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
+      "publishedAt": "2026-12-15T02:01:32+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion - WSJ",
+      "url": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933",
+      "publishedAt": "2026-12-14T05:10:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "IPO Backlog Builds in Europe After Bleak Year for New Listings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
+      "publishedAt": "2026-12-15T08:17:59+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Microsoft Suffers Second Major Outage in Four Weeks - WSJ",
+      "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+      "publishedAt": "2026-12-14T07:56:00Z"
+    },
+    {
+      "index": 5,
+      "headline": "FTSE 100 Live Updates: Gilts Rise as Traders Trim BOE Hike Bets",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-15/ftse-100-live-updates-oracle-uk-jobs-data-ai-stocks-oil-prices-g20-pound-bonds-what-s-moving-uk-markets-right-now-markets-today-mxocbk22",
+      "publishedAt": "2026-12-15T06:48:29+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
+      "publishedAt": "2026-12-15T07:38:57+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Latest Oil Market News and Analysis for Dec. 15",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
+      "publishedAt": "2026-12-14T23:02:31+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Money Moves to Make Now That’ll Pay off at Tax Time",
+      "url": "https://www.today.com/video/end-of-the-year-tax-moves-you-should-be-doing-right-now-275227205573",
+      "publishedAt": "2026-12-14T14:38:40+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Court Docs Detail Meta's Plans To Buy Millions Of Dollars Worth Of Books For AI Training",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+      "publishedAt": "2026-12-14T20:55:53Z"
+    },
+    {
+      "index": 10,
+      "headline": "Stellantis to slash production at North American plants, including in Windsor, in early 2027",
+      "url": "https://www.cbc.ca/news/canada/windsor/stellantis-production-cuts-2027-windsor-plant-inventory-9.7460659",
+      "publishedAt": "2026-12-14T20:46:30Z"
+    },
+    {
+      "index": 11,
+      "headline": "SVB Energy's Vakhshouri on Oil Supply and Price Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/svb-energy-s-vakhshouri-on-oil-supply-and-price-outlook-video",
+      "publishedAt": "2026-12-15T08:38:13+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
+      "publishedAt": "2026-12-15T08:04:45+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/the-uk-ticks-all-the-boxes-to-hedge-ai-exposure-taking-stock",
+      "publishedAt": "2026-12-15T07:25:25+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "publishedAt": "2026-12-14T23:20:58+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/nigeria-is-deadliest-country-after-ukraine-report-finds-video",
+      "publishedAt": "2026-12-14T17:17:02+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+      "publishedAt": "2026-12-13T14:30:09+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "New Wairākei toll to begin in February",
+      "url": "https://www.sunlive.co.nz/news/388075-new-wair--kei-toll-to-begin-in-february.html",
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "index": 18,
+      "headline": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack - Fox Business",
+      "url": "https://www.foxbusiness.com/retail/luxury-tea-brand-leave-nyc-over-deadly-jacky-liang-subway-attack",
+      "publishedAt": "2026-12-14T03:19:00Z"
+    },
+    {
+      "index": 19,
+      "headline": "UK Pound Faces Test as Slowing Wage Growth Complicates BOE Rate Outlook",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/uk-pound-faces-test-as-slowing-wage-growth-complicates-boe-rate-outlook",
+      "publishedAt": "2026-12-15T07:44:37+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
+      "url": "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12",
+      "publishedAt": "2026-12-14T04:31:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit ",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publishedAt": "2026-12-13T00:18:46+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
+      "url": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
+      "publishedAt": "2026-12-14T20:59:58Z"
+    },
+    {
+      "index": 23,
+      "headline": "India’s Top Court Seeks Air India Crash Report in Sealed Cover",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover",
+      "publishedAt": "2026-12-15T08:27:30+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-14T22:19:53+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
+      "publishedAt": "2026-12-15T02:28:03+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
+      "url": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6\\\\u003d1",
+      "publishedAt": "2026-12-14T02:50:56Z"
+    },
+    {
+      "index": 27,
+      "headline": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
+      "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "Stock futures rise following a losing week for traders: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-14T04:05:07Z"
+    },
+    {
+      "index": 29,
+      "headline": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/indian-mine-gold-auctioned-blocks-pahle-foundation-wgc",
+      "publishedAt": "2026-12-15T06:35:08+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Trump Focuses G20 on China After Trade Deals With India, Vietnam",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/insight-with-haslinda-amin-12-15-2026-video",
+      "publishedAt": "2026-12-15T08:08:43+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
+      "publishedAt": "2026-12-15T06:44:43+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Walker’s Shortbread unveils exclusive range extension in World Duty Free stores across the UK",
+      "url": "https://retailtimes.co.uk/walkers-shortbread-unveils-exclusive-range-extension-in-world-duty-free-stores-across-the-uk/",
+      "publishedAt": "2026-12-15T08:46:41.000000Z"
+    },
+    {
+      "index": 33,
+      "headline": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+      "publishedAt": "2026-12-15T07:08:05+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "OIL PRICE WATCH: Diesel down by P4/L on December 15",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/14/oil-price-watch-p4-l-diesel-rollback-seen-on-december-15-1018",
+      "publishedAt": "2026-12-14T20:50:58Z"
+    },
+    {
+      "index": 35,
+      "headline": "Doctors urge NT government to expedite air quality testing for carcinogens",
+      "url": "https://www.abc.net.au/news/2026-12-15/ama-nt-urges-government-to-fast-track-air-quality-testing-inpex/107493114",
+      "publishedAt": "2026-12-14T20:53:57Z"
+    },
+    {
+      "index": 36,
+      "headline": "Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours - CyberSecurityNews",
+      "url": "https://cybersecuritynews.com/nemesiis-exploit/",
+      "publishedAt": "2026-12-14T05:05:28Z"
+    },
+    {
+      "index": 37,
+      "headline": "Artificial intelligence (S-Detect)-assisted Chinese thyroid imaging reporting and data system (C-TIRADS): Improved diagnostic efficacy and optimized management recommendations",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364292",
+      "publishedAt": "2026-12-14T20:55:18Z"
+    },
+    {
+      "index": 38,
+      "headline": "Retail Favorites Have Further to Fall: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/retail-favorites-have-further-to-fall-3-minutes-mliv-video",
+      "publishedAt": "2026-12-15T08:27:22+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Turkey Nears F-35 Deal, Eisenkot Moves to Reverse Netanyahu Agenda in Israel",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/horizons-middle-east-africa-12-15-2026-video",
+      "publishedAt": "2026-12-15T07:34:44+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "UK Water Firms Get £3.1 Billion Boost as Debt Worries Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms",
+      "publishedAt": "2026-12-15T07:23:01+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers - Axios",
+      "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+      "publishedAt": "2026-12-14T04:08:22Z"
+    },
+    {
+      "index": 42,
+      "headline": "MAS eases advisory requirements for basic insurance policies",
+      "url": "https://insuranceasia.com/news/mas-eases-advisory-requirements-basic-insurance-policies",
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "index": 43,
+      "headline": "An Inside Look into the Dangers of Online Sports Gambling",
+      "url": "https://www.today.com/video/rise-in-online-sports-betting-faces-many-fans-with-a-crisis-275193413617",
+      "publishedAt": "2026-12-13T15:05:01+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Solana Developers Successfully Test Quantum-Resistant Prototype Capable of Processing 18,000 Transactions Per Second",
+      "url": "https://financefeeds.com/solana-developers-successfully-test-quantum-resistant-prototype-capable-of-processing-18000-transactions-per-second/",
+      "publishedAt": "2026-12-15T08:45:02.000000Z"
+    },
+    {
+      "index": 45,
+      "headline": "Official Website of Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
+      "publishedAt": "2026-12-15T09:00:00.000000Z"
+    },
+    {
+      "index": 46,
+      "headline": "Corendon Düsseldorf to Curaçao Nonstops Start, Plan Ends April 4",
+      "url": "https://deeparrival.com/news/corendon-dusseldorf-curacao-nonstop-flights-december-14-2026/",
+      "publishedAt": "2026-12-14T20:57:52Z"
+    }
+  ]
+}
