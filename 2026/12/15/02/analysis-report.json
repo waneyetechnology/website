@@ -1,0 +1,697 @@
+{
+  "analysis": {
+    "analysis_date": "December 15, 2026",
+    "analysis_time": "02:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed Shock: St. Louis Fed President Musalem signaled 'a few more' rate hikes are needed to tame inflation, compounded by renewed Middle East attacks lifting oil-driven inflation concerns.",
+        "AI & Big Tech Reckoning: US equities ended lower and Asian stocks slumped after Oracle failed to ease AI capex and funding worries; Microsoft sits 21% below its record high amid a fresh Azure storage outage.",
+        "Precious Metals & FX Repricing: Gold and silver slid under a buoyant US dollar, hawkish rate bets, and a shock RBA sale of nearly half its gold reserves (its first since 1997), while EM currencies dropped.",
+        "China Drag & Cyber Contagion: China's housing slump persists alongside an anti-corruption freeze on official investment, while Woolworths cyberattacks hit Australian food supply chains and plunged Inghams shares.",
+        "Crypto Stress & Selective Bright Spots: Bitcoin faces a pivotal $48,000 support test with $40,000 downside risk, though equity futures edged up after a losing week and 8% Indonesian bond yields are drawing carry inflows."
+      ],
+      "market_sentiment_score": 32,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        4,
+        9,
+        12,
+        13,
+        17,
+        19,
+        20,
+        22,
+        23,
+        30,
+        34,
+        37,
+        40,
+        41,
+        46,
+        48
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Valuation compression on AI funding skepticism and cloud reliability incidents, tempered by selective bullish hardware and space-tech growth outlooks.",
+          "implications": "Oracle's report failed to calm Big Tech AI spending fears, dragging global tech lower as MSFT trades 21% off highs. Azure and Meta outages spotlight operational fragility, while DeepSeek co-training on Huawei Ascend 950DT and US Senate probes test Nvidia despite doubling calls and SpaceX's projected 2027 revenue surge.",
+          "headline_sources": [
+            4,
+            8,
+            12,
+            15,
+            18,
+            20,
+            24,
+            31,
+            41,
+            48
+          ]
+        },
+        {
+          "sector": "Macro, Fixed Income & FX",
+          "trend": "Hawkish Fed tightening expectations fueling US dollar strength, pressuring EM currencies, and destabilizing central bank forward guidance.",
+          "implications": "Musalem's rate-hike warning lifts US yields and weighs on EM FX, though 8% Indonesian bond yields still attract global carry investors. Fed governance uncertainty (Warsh/Cook case) and waning credibility in BOJ guidance amplify rates and currency volatility.",
+          "headline_sources": [
+            7,
+            13,
+            21,
+            23,
+            30,
+            37,
+            45,
+            47
+          ]
+        },
+        {
+          "sector": "Commodities (Metals & Energy)",
+          "trend": "Sharp liquidation pressure in gold and silver; crude oil whipsawed between near-term geopolitical spikes and bearish 2027 fundamentals.",
+          "implications": "The RBA dumping nearly half its gold reserves removes a key central-bank bid just as real-rate bets rise. Meanwhile, Middle East attacks spark immediate oil inflation fears despite broader forecasts of falling oil prices into 2027.",
+          "headline_sources": [
+            13,
+            27,
+            39,
+            40,
+            43,
+            46
+          ]
+        },
+        {
+          "sector": "Asia-Pacific & Emerging Markets",
+          "trend": "Regional equities and currencies under pressure from China's structural slump and US-led tech selloffs.",
+          "implications": "China's persistent home price decline and Xi's anti-corruption clampdown deter local investment despite stimulus pledges, leaving Hong Kong conglomerates vulnerable after a strong rally. Political realignments in Malaysia and Colombia's $900M budget cut plus diplomatic expulsions add regional event risk.",
+          "headline_sources": [
+            1,
+            3,
+            10,
+            17,
+            26,
+            30,
+            41,
+            45
+          ]
+        },
+        {
+          "sector": "Consumer, Retail & Cybersecurity",
+          "trend": "Acute supply-chain cyber disruption in Australia alongside diverging retail capex and rising consumer-policy scrutiny.",
+          "implications": "Woolworths cyberattacks disrupting Australian commerce and sinking Inghams shares underscore urgent enterprise cybersecurity demand. Retailers face mixed discretionary trends—L.L.Bean bets $50M on experiential stores while StubHub and online sports betting draw consumer and regulatory pushback.",
+          "headline_sources": [
+            2,
+            5,
+            6,
+            9,
+            11,
+            34
+          ]
+        },
+        {
+          "sector": "Digital Assets",
+          "trend": "Technical inflection point as tighter monetary expectations weigh on speculative liquidity.",
+          "implications": "Wintermute identifies $48,000 as a make-or-break Bitcoin zone; holding signals accumulation, whereas a breakdown opens a rapid move toward $40,000 amid hawkish Fed repricing.",
+          "headline_sources": [
+            22,
+            37
+          ]
+        }
+      ],
+      "key_themes": [
+        "Hawkish Fed Resurgence: Additional rate hikes signaled amid oil-fueled inflation risks and a strong US dollar",
+        "AI Capex & ROI Reckoning: Oracle disappointment and Big Tech funding pressure compressing tech multiples",
+        "Central Bank Regime Shifts: Historic RBA gold liquidation, BOJ guidance fatigue, and Fed legal scrutiny",
+        "China Policy Paralysis: Deepening real estate slump exacerbated by anti-corruption deterrence of public investment",
+        "Operational & Cyber Fragility: Major cloud outages (Azure, Meta) and supply-chain cyberattacks in Australia",
+        "Economic Populism & Geopolitics: G20 'economic patriotism' agenda, Middle East escalation, and US-China AI chip rivalry"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20,
+        22,
+        23,
+        27,
+        30,
+        34,
+        37,
+        40,
+        41,
+        44,
+        46,
+        47,
+        48
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Renewed Fed Rate Hikes & Oil-Driven Inflation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shorten bond duration, hold USD short-term Treasury buffers, and tilt equities toward pricing-power dividend growers.",
+        "headline_sources": [
+          13,
+          30,
+          37,
+          46
+        ]
+      },
+      {
+        "risk_factor": "AI Capex Overbuild & Mega-Cap Tech Re-Rating",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim leveraged or funding-dependent AI names, hedge mega-cap beta, and focus on free-cash-flow resilience.",
+        "headline_sources": [
+          4,
+          12,
+          15,
+          18,
+          41,
+          48
+        ]
+      },
+      {
+        "risk_factor": "Central Bank Gold Selling & Guidance Credibility Loss",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Delay adding to gold/silver until RBA supply is absorbed and US yields stabilize; hedge yen/JGB volatility.",
+        "headline_sources": [
+          13,
+          40,
+          46,
+          47
+        ]
+      },
+      {
+        "risk_factor": "China Property Deflation & Public Investment Freeze",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Underweight Chinese real estate and overextended Hong Kong conglomerates; favor higher-yielding ex-China EM carry.",
+        "headline_sources": [
+          1,
+          10,
+          17
+        ]
+      },
+      {
+        "risk_factor": "Systemic Cyberattacks & Cloud Infrastructure Outages",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Audit supply-chain and multi-cloud redundancy; maintain portfolio allocation to enterprise cybersecurity leaders.",
+        "headline_sources": [
+          8,
+          9,
+          20,
+          34
+        ]
+      },
+      {
+        "risk_factor": "G20 Protectionism & Geopolitical Escalation",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Use tactical energy hedges for Middle East escalation and monitor tariff/export-control rhetoric from the Florida G20 summit.",
+        "headline_sources": [
+          3,
+          14,
+          15,
+          44,
+          46
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Stage Contrarian Entries in Quality Mega-Cap Tech Leaders",
+          "rationale": "Microsoft's 21% drawdown offers historical dip-buying precedent, while Nvidia still attracts strong Street upside targets despite probe headlines; dollar-cost average rather than buying all at once.",
+          "tickers": [
+            "MSFT",
+            "NVDA"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            12,
+            31
+          ]
+        },
+        {
+          "recommendation": "Selective Allocation to High-Yield Indonesian Sovereign Debt",
+          "rationale": "Indonesian bond yields at 8% provide compelling real carry and growing global investor demand despite broader EM FX headwinds; prefer FX-hedged or staggered entry.",
+          "tickers": [
+            "EIDO",
+            "EMB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            23,
+            30
+          ]
+        },
+        {
+          "recommendation": "Overweight Enterprise Cybersecurity & Cloud Resilience",
+          "rationale": "Supply-chain-disrupting Australian hacks (Woolworths/Inghams) and recurring Azure/Meta outages reinforce non-discretionary corporate spend on cybersecurity and resilience.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            8,
+            9,
+            20,
+            34
+          ]
+        },
+        {
+          "recommendation": "Execute Year-End Tax-Loss Harvesting",
+          "rationale": "Mid-December drawdowns across tech, precious metals, and crypto create immediate opportunities to harvest tax losses and rebalance into higher-conviction positions before year-end.",
+          "tickers": [
+            "QQQ",
+            "GLD",
+            "IBIT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            12,
+            13,
+            22,
+            35,
+            48
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Rotate Toward Rising-Dividend Equities and Short-Term USD Cash",
+          "rationale": "Hawkish Fed rate-hike signaling and dollar strength favor short-duration Treasuries and quality rising-dividend funds over long-duration growth assets.",
+          "tickers": [
+            "SCHD",
+            "SGOV",
+            "UUP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            30,
+            33,
+            37
+          ]
+        },
+        {
+          "recommendation": "Trim Precious Metals and High-Beta Crypto Until Floors Hold",
+          "rationale": "RBA's liquidation of nearly half its gold reserves, stronger USD, and Bitcoin's fragile $48,000 support warrant reducing exposure until technical stabilization emerges.",
+          "tickers": [
+            "GLD",
+            "SLV",
+            "IBIT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            22,
+            40,
+            46
+          ]
+        },
+        {
+          "recommendation": "Underweight China/HK Cyclicals and AI Capex-Strained Laggards",
+          "rationale": "Ongoing Chinese home price drops, official investment paralysis, and Oracle-led AI funding pressure create downside risk for HK conglomerates and capital-intensive tech laggards.",
+          "tickers": [
+            "FXI",
+            "EWH",
+            "ORCL"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            4,
+            10,
+            17,
+            41,
+            48
+          ]
+        },
+        {
+          "recommendation": "Use Tactical Energy Hedges Rather Than Structural Oil Overweights",
+          "rationale": "Renewed Middle East attacks pose short-term inflation shocks, but weak 2027 oil demand outlooks favor short-dated hedges over long-term crude exposure.",
+          "tickers": [
+            "USO",
+            "XLE"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            27,
+            39,
+            43,
+            46
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious and volatile over the next 1-3 months. Equity futures signal a modest bounce after a losing week, but hawkish Fed rate-hike signaling, Oracle-driven AI capex doubts, and year-end tax selling cap rallies. Expect a firm US dollar, pressured EM FX, continued gold digestion post-RBA sale, and a decisive test of Bitcoin's $48,000 floor.",
+      "long_term": "Bifurcated over 6-12 months. Higher-for-longer US rates, G20 populist trade policies, and China's structural property/investment slump will weigh on broad multiples. However, selective leaders with durable cash flows, AI hardware diversification, SpaceX's projected 2027 revenue surge, and moderating structural oil prices into 2027 provide attractive multi-year entry points once Fed tightening peaks.",
+      "key_catalysts": [
+        "Upcoming Fed speeches and FOMC rate-path repricing following Musalem's hawkish comments and Warsh/Cook legal scrutiny",
+        "G20 Summit policy outcomes in Florida on trade, tariffs, and 'economic patriotism'",
+        "Potential US Senate testimony by Trump officials regarding Nvidia regulatory probes",
+        "Bank of Japan policy decisions amid eroding market trust in BOJ forward guidance",
+        "Middle East conflict escalation and spillover into oil-driven inflation expectations",
+        "Bitcoin breakout or breakdown around the $48,000 support / $40,000 downside zone"
+      ],
+      "watch_list": [
+        "US Dollar Index (DXY), 2Y/10Y Treasury yields, and Fed Funds hike probabilities",
+        "ORCL, MSFT, and NVDA price action alongside hyperscaler AI capex-to-ROI guidance",
+        "Spot Gold (XAU/USD) and Silver absorption of RBA reserve sales",
+        "Brent/WTI crude spreads balancing Middle East risk against 2027 demand projections",
+        "USD/JPY and JGB yields for signs of BOJ policy dislocation",
+        "Bitcoin ($48,000 pivot) and China monthly home price indices"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        7,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        22,
+        24,
+        27,
+        30,
+        35,
+        37,
+        40,
+        41,
+        43,
+        44,
+        46,
+        47,
+        48
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Xi’s Corruption Clampdown Makes Officials Too Scared to Invest",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-s-corruption-clampdown-makes-officials-too-scared-to-invest",
+      "publishedAt": "2026-12-14T23:00:00+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Inside LLBean’s $50M Maine flagship makeover and ‘experiential’ retail bet - Fox Business",
+      "url": "https://www.foxbusiness.com/lifestyle/inside-l-l-beans-50m-maine-flagship-makeover-experiential-retail-bet",
+      "publishedAt": "2026-12-13T21:47:15Z"
+    },
+    {
+      "index": 3,
+      "headline": "Colombia to Expel All Cuban, Nicaraguan Diplomats and Sever Ties",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-to-expel-all-cuban-nicaraguan-diplomats-and-sever-ties",
+      "publishedAt": "2026-12-15T01:27:07+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+      "url": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
+      "publishedAt": "2026-12-14T23:15:23+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Celebrity chef’s business falls into the red on underperformance at Irish hotel",
+      "url": "https://www.irishtimes.com/business/2026/12/14/celebrity-chefs-business-falls-into-the-red-on-underperformance-at-irish-hotel/",
+      "publishedAt": "2026-12-14T14:01:08Z"
+    },
+    {
+      "index": 6,
+      "headline": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "publishedAt": "2026-12-14T23:20:58+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Fed's Warsh may not be able to avoid the Cook case much longer - CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "publishedAt": "2026-12-13T22:47:31Z"
+    },
+    {
+      "index": 8,
+      "headline": "Instagram and Facebook went down. Meta says it was no cyberattack",
+      "url": "https://www.usatoday.com/story/tech/news/2026/12/14/instagram-facebook-down-meta-outage-no-cyberattack/93227874007/",
+      "publishedAt": "2026-12-14T13:57:00Z"
+    },
+    {
+      "index": 9,
+      "headline": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
+      "publishedAt": "2026-12-14T22:53:11+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/hong-kong-conglomerate-stocks-may-lose-steam-after-stellar-rally",
+      "publishedAt": "2026-12-15T00:00:18+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "An Inside Look into the Dangers of Online Sports Gambling",
+      "url": "https://www.today.com/video/rise-in-online-sports-betting-faces-many-fans-with-a-crisis-275193413617",
+      "publishedAt": "2026-12-13T15:05:01+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - 24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/",
+      "publishedAt": "2026-12-13T22:23:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
+      "publishedAt": "2026-12-15T00:01:40+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit ",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publishedAt": "2026-12-13T00:18:46+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+      "publishedAt": "2026-12-13T14:30:09+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Luxe tea brand leaves NYC in ‘solidarity with Jacky Liang’ as it blasts ‘state of public safety’ - New York Post",
+      "url": "https://nypost.com/2026/12/13/us-news/lux-tea-brand-leaves-nyc-in-solidarity-with-jacky-liang-as-it-blasts-state-of-public-safety/",
+      "publishedAt": "2026-12-13T22:36:00Z"
+    },
+    {
+      "index": 17,
+      "headline": "China’s Home Price Slump Persists Despite Support Pledge",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-home-price-slump-persists-despite-beijing-s-support-pledge",
+      "publishedAt": "2026-12-15T01:35:55+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "DeepSeek V4.1-Flash-1214 co-trained on Nvidia and Ascend 950DT",
+      "url": "https://aiweekly.co/alerts/deepseek-v41-flash-1214-co-trained-on-nvidia-and-ascend-950dt",
+      "publishedAt": "2026-12-14T13:57:41Z"
+    },
+    {
+      "index": 19,
+      "headline": "Stock futures rise following a losing week for traders: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-14T01:35:04Z"
+    },
+    {
+      "index": 20,
+      "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services - The Register",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "publishedAt": "2026-12-13T22:22:10Z"
+    },
+    {
+      "index": 21,
+      "headline": "How Well Do Fed Districts Reflect National Conditions?",
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/12/how-well-do-fed-districts-reflect-national-conditions/",
+      "publishedAt": "2026-12-15T02:00:00.000000Z"
+    },
+    {
+      "index": 22,
+      "headline": "$48,000 as an Accumulation Zone or a Path to $40,000? Wintermute Outlined the Key Scenarios for Bitcoin",
+      "url": "https://incrypted.com/en/48000-as-an-accumulation-zone-or-a-path-to-40000-wintermute-outlined-the-key-scenarios-for-bitcoin/",
+      "publishedAt": "2026-12-14T13:53:53Z"
+    },
+    {
+      "index": 23,
+      "headline": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors",
+      "publishedAt": "2026-12-15T00:13:03+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto",
+      "url": "https://beincrypto.com/spacex-anthropic-nvidia-2027-sales-growth/",
+      "publishedAt": "2026-12-14T01:13:04Z"
+    },
+    {
+      "index": 25,
+      "headline": "Kizik to Outfit MrBeast and all 196 ‘Beast Games: World Champions’ Contestants in Upcoming Season",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kizik-outfit-mrbeast-196-beast-140000084.html",
+      "publishedAt": "2026-12-14T14:00:00Z"
+    },
+    {
+      "index": 26,
+      "headline": "Malaysia’s Political Fate May Rest With Borneo Kingmaker Parties",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/malaysia-s-political-fate-may-rest-with-borneo-kingmaker-parties",
+      "publishedAt": "2026-12-14T23:00:00+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Why Oil Prices Are Falling And What To Expect in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/why-oil-prices-are-falling-and-what-to-expect-in-2027-video",
+      "publishedAt": "2026-12-14T22:05:54+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "3 injured in crash at Costco on Wake Forest Road in Raleigh, NC - ABC11 News",
+      "url": "https://abc11.com/post/3-injured-crash-costco-wake-forest-road-raleigh-nc/20158324/",
+      "publishedAt": "2026-12-13T20:51:54Z"
+    },
+    {
+      "index": 29,
+      "headline": "Short Seller Left Makes Late Bid for New Trial Before Sentencing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/short-seller-left-makes-late-bid-for-new-trial-before-sentencing",
+      "publishedAt": "2026-12-14T23:45:33+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+      "publishedAt": "2026-12-14T05:52:56+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Jensen Huang’s Nvidia gets a doubling call despite open probes - TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes",
+      "publishedAt": "2026-12-13T23:47:00Z"
+    },
+    {
+      "index": 32,
+      "headline": "Winning With A Plan To Win",
+      "url": "https://brandingstrategyinsider.com/2026/12/winning-with-a-plan-to-win/",
+      "publishedAt": "2026-12-15T01:52:09.000000Z"
+    },
+    {
+      "index": 33,
+      "headline": "First Eagle Rising Dividend Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4977820-first-eagle-rising-dividend-fund-q3-2026-commentary",
+      "publishedAt": "2026-12-15T01:45:00.000000Z"
+    },
+    {
+      "index": 34,
+      "headline": "Cyber-attacks are disrupting Australian businesses. Should you be stockpiling food and withdrawing cash?",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cyber-attacks-australian-businesses-stockpiling-food-withdrawing-cash",
+      "publishedAt": "2026-12-14T14:02:00Z"
+    },
+    {
+      "index": 35,
+      "headline": "Money Moves to Make Now That’ll Pay off at Tax Time",
+      "url": "https://www.today.com/video/end-of-the-year-tax-moves-you-should-be-doing-right-now-275227205573",
+      "publishedAt": "2026-12-14T14:38:40+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "China Needs to Give Up Its K-Pop Ban",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video",
+      "publishedAt": "2026-12-15T00:00:59+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "publishedAt": "2026-12-14T14:00:44Z"
+    },
+    {
+      "index": 38,
+      "headline": "Serial sex attacker Daniel Craig jailed for 10 years after 10 charges",
+      "url": "https://www.the-gazette.co.uk/news/26816436.serial-sex-attacker-daniel-craig-jailed-10-years-10-charges/",
+      "publishedAt": "2026-12-14T14:00:47Z"
+    },
+    {
+      "index": 39,
+      "headline": "Latest Oil Market News and Analysis for Dec. 15",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
+      "publishedAt": "2026-12-14T23:02:31+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "RBA Sold Nearly Half of Gold Holdings in First Sale Since 1997",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+      "publishedAt": "2026-12-14T22:54:08+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Asian Stocks Slump as Oracle Fails to Ease AI Woes: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-14T22:19:53+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Infiniti Q50S Is Luxury Version of New Nissan Skyline, Comes With RWD and 6",
+      "url": "https://www.roadandtrack.com/news/a74666532/infiniti-q50s-nissan-skyline-rwd-6-speed-manual/",
+      "publishedAt": "2026-12-14T14:00:00Z"
+    },
+    {
+      "index": 43,
+      "headline": "CIBC’s Babin on Oil Demand Outlook for 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/cibc-s-babin-on-oil-demand-outlook-for-2027-video",
+      "publishedAt": "2026-12-14T22:34:49+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "G20 Summit Brings World Leaders to Trump's Florida Resort",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video",
+      "publishedAt": "2026-12-14T18:23:56+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Colombian Government Pledges to Cut Budget by $900 Million",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million",
+      "publishedAt": "2026-12-15T01:53:19+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns - Kitco AM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
+      "publishedAt": "2026-12-14T13:55:45Z"
+    },
+    {
+      "index": 47,
+      "headline": "The days of BOJ's 'magic' guidance for markets may be numbered - Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/days-bojs-magic-guidance-markets-220446830.html",
+      "publishedAt": "2026-12-13T22:04:46Z"
+    },
+    {
+      "index": 48,
+      "headline": "Stocks End Day Lower With Oracle Report in Focus: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-13T22:06:20+00:00"
+    }
+  ]
+}
