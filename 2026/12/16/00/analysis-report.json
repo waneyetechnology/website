@@ -1,0 +1,722 @@
+{
+  "analysis": {
+    "analysis_date": "December 16, 2026",
+    "analysis_time": "00:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Global equities are under pressure: U.S. stocks fell for a second consecutive day and Asian equities face declines as renewed Fed rate-hike fears and AI scrutiny outweigh Oracle's earnings beat.",
+        "Safe-haven demand is accelerating: gold rallied as oil retreated, foreign holdings of U.S. Treasuries hit their highest level since June, and bond traders are betting heavily on a December rally to push 10-year yields lower.",
+        "Big Tech shows sharp dispersion: Oracle gained on earnings and Apple began shipping U.S.-made Mac minis from Houston, while Nvidia faces potential Senate scrutiny over Trump officials and CEO Jensen Huang pulled out of Trump's G20 gathering.",
+        "Legacy industrial stress is deepening, with Boeing laying off over 800 workers in Washington and Stellantis shutting down its North Toledo Jeep plant for January.",
+        "G20 geopolitics is reshaping global trade and supply chains: the U.S. inked a trade deal with Vietnam while China and Brazil pursued deeper ties in critical minerals and AI, coinciding with Malawi starting its first rare earth mine.",
+        "Crypto sentiment weakened as Bitcoin dipped and Eric Trump's crypto venture suffered a reported $1 billion loss (80% of his fortune), while selective M&A and emerging-market IPOs (OYO 1.7x subscribed) show pockets of risk appetite."
+      ],
+      "market_sentiment_score": 38,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        6,
+        11,
+        13,
+        15,
+        17,
+        23,
+        25,
+        27,
+        29,
+        33,
+        34,
+        39,
+        40,
+        42,
+        44,
+        48
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Divergent performance as earnings winners and domestic reshoring offset heightened AI regulatory, safety, and political scrutiny.",
+          "implications": "Capital is rotating toward earnings-backed enterprise AI (Oracle), broad-distribution platforms (Google Gemini), and domestically reshoring hardware leaders (Apple), while high-multiple AI chipmakers (Nvidia) and frontier labs (Anthropic) face headline and regulatory overhang.",
+          "headline_sources": [
+            1,
+            5,
+            15,
+            16,
+            17,
+            19,
+            23,
+            29,
+            33
+          ]
+        },
+        {
+          "sector": "Fixed Income & Rates",
+          "trend": "Strong institutional and speculative demand for U.S. Treasuries despite equity-market rate-hike jitters.",
+          "implications": "Rising foreign Treasury holdings (highest since June) and bullish December bond positioning could cap 10-year yields, while analysts increasingly discount the inverted yield curve as an imminent recession trigger this cycle.",
+          "headline_sources": [
+            1,
+            11,
+            27,
+            47
+          ]
+        },
+        {
+          "sector": "Energy, Commodities & Materials",
+          "trend": "Gold is rallying on macro caution while oil retreats amid expectations of persistent structural energy volatility and expanding critical mineral supply.",
+          "implications": "Physical trading desks (Millennium) and gold hedges stand to benefit from ongoing energy instability flagged by BP's CEO, while G20 China-Brazil mineral talks and Malawi's rare earth launch reinforce secular supply-chain diversification.",
+          "headline_sources": [
+            2,
+            20,
+            34,
+            37,
+            42,
+            45,
+            48,
+            49
+          ]
+        },
+        {
+          "sector": "Industrials & Automotive",
+          "trend": "Operational retrenchment and production cuts across legacy U.S. manufacturing.",
+          "implications": "Boeing's 800+ Washington layoffs and Stellantis's month-long Jeep plant shutdown signal persistent margin compression, inventory overhang, and near-term earnings headwinds for traditional OEMs.",
+          "headline_sources": [
+            6,
+            13
+          ]
+        },
+        {
+          "sector": "Consumer, Retail & Hospitality",
+          "trend": "Bifurcated demand featuring value-conscious spending and social-media brand sensitivity alongside resilient travel and wellness M&A.",
+          "implications": "Mass consumers are trimming subscriptions and hunting discounts while quick-service brands face rapid reputational risks (Chipotle's grill reversal, StubHub policy friction, Pepsi leadership optics); meanwhile, hospitality/travel (OYO IPO, LATAM expansion, European luxury hotels) and wellness brands (Lemme billion-dollar deal) attract strong capital.",
+          "headline_sources": [
+            9,
+            14,
+            21,
+            22,
+            24,
+            28,
+            30,
+            31,
+            32,
+            36,
+            44
+          ]
+        },
+        {
+          "sector": "Financials, Private Equity & Crypto",
+          "trend": "Selective private-market dealmaking contrasted with institutional governance litigation and sharp crypto drawdowns.",
+          "implications": "Goldman Sachs faces shareholder-governance legal pressure and crypto faces acute sentiment damage (Bitcoin dip, $1B loss at Eric Trump's venture), while PE firms (Bridgepoint, One Rock) continue targeting mid-cap and healthcare assets.",
+          "headline_sources": [
+            10,
+            25,
+            35,
+            38,
+            40
+          ]
+        }
+      ],
+      "key_themes": [
+        "Hawkish Fed rate-hike fears driving equity selloffs while bond traders bet on lower 10-year yields",
+        "Escalating political, safety, and regulatory scrutiny over AI leaders and mega-cap tech",
+        "Economic patriotism and G20 trade realignment (U.S.-Vietnam deal, U.S. Mac mini production, China-Brazil critical minerals)",
+        "Legacy industrial contraction via aerospace layoffs and auto plant shutdowns",
+        "Structural energy volatility and safe-haven rotation into gold and U.S. Treasuries",
+        "Emerging-market divergence: stagflation in the Philippines vs. strong retail IPO demand in India",
+        "Rising corporate governance and viral consumer-backlash risks"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        15,
+        17,
+        19,
+        23,
+        25,
+        27,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        42,
+        44,
+        45,
+        47,
+        48,
+        49
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Monetary Policy & Rate-Hike Shock",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Reduce high-beta rate-sensitive equities, rotate selectively into intermediate/long-duration U.S. Treasuries, and maintain a gold hedge.",
+        "headline_sources": [
+          1,
+          11,
+          15,
+          33,
+          34,
+          40
+        ]
+      },
+      {
+        "risk_factor": "AI Political, Regulatory & Valuation Overhang",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Avoid single-stock AI hardware concentration; diversify into cash-flow-backed enterprise software and ecosystem-embedded AI platforms.",
+        "headline_sources": [
+          5,
+          15,
+          16,
+          23,
+          29,
+          33
+        ]
+      },
+      {
+        "risk_factor": "Legacy Industrial & Manufacturing Slowdown",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Underweight legacy aerospace and auto OEMs facing restructuring and plant idling until order books and dealer inventories stabilize.",
+        "headline_sources": [
+          6,
+          13
+        ]
+      },
+      {
+        "risk_factor": "Structural Energy Volatility & Supply Squeezes",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Hedge input-cost volatility with diversified commodities and energy-infrastructure exposure while avoiding unhedged fuel-intensive operators.",
+        "headline_sources": [
+          2,
+          20,
+          34,
+          37,
+          45,
+          49
+        ]
+      },
+      {
+        "risk_factor": "Emerging-Market Stagflation & Crypto Contagion",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid speculative crypto ventures and stagflation-pressured EM markets; concentrate EM allocations in growth economies with strong domestic liquidity.",
+        "headline_sources": [
+          8,
+          25,
+          40,
+          44
+        ]
+      },
+      {
+        "risk_factor": "Corporate Governance & Viral Reputational Backlash",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Screen holdings for governance disputes, executive oversight optics, and consumer-trust friction before committing capital.",
+        "headline_sources": [
+          28,
+          30,
+          31,
+          36,
+          38
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Accumulate earnings-backed AI software and U.S.-reshoring tech leaders",
+          "rationale": "Oracle's earnings strength, Google's broad Gemini distribution advantage, and Apple's Houston Mac mini production provide resilient earnings and tariff insulation under 'economic patriotism' policies.",
+          "tickers": [
+            "ORCL",
+            "GOOGL",
+            "AAPL"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            7,
+            17,
+            19
+          ]
+        },
+        {
+          "recommendation": "Add duration in U.S. Treasuries ahead of potential December yield compression",
+          "rationale": "Foreign Treasury holdings climbed to a six-month high and bond traders are positioning heavily for lower 10-year yields, creating favorable risk-reward if equity jitters drive safe-haven flows.",
+          "tickers": [
+            "IEF",
+            "TLT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            27,
+            47
+          ]
+        },
+        {
+          "recommendation": "Build long-term exposure to critical minerals and rare earth supply chains",
+          "rationale": "China-Brazil G20 mineral diplomacy and Malawi's first rare earth mine highlight sustained global capital flows into strategic non-traditional mineral supply chains.",
+          "tickers": [
+            "REMX",
+            "MP"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            42,
+            48
+          ]
+        },
+        {
+          "recommendation": "Tilt emerging-market allocations toward Vietnam and India",
+          "rationale": "The U.S.-Vietnam G20 trade deal strengthens Vietnam's export outlook, while OYO's 1.7x IPO subscription (2.6x retail) underscores robust Indian domestic investor demand.",
+          "tickers": [
+            "VNM",
+            "INDA"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            39,
+            44
+          ]
+        },
+        {
+          "recommendation": "Track PE-backed healthcare/industrial M&A and clinical biotech catalysts",
+          "rationale": "One Rock's potential bid for Gerresheimer, Bridgepoint's acquisition of Bionic, and Absci's ongoing clinical updates point to active strategic value realization outside mega-cap equities.",
+          "tickers": [
+            "GXI.DE",
+            "ABSI"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            10,
+            18,
+            35
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Increase gold exposure as a macro rate and volatility hedge",
+          "rationale": "Gold is strengthening as oil slips and traders price rate-hike risk, offering portfolio ballast amid persistent energy and equity volatility.",
+          "tickers": [
+            "GLD",
+            "IAU"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            34,
+            45
+          ]
+        },
+        {
+          "recommendation": "Trim politically exposed AI hardware and stressed legacy industrials",
+          "rationale": "Potential Senate testimony involving Nvidia and Huang's G20 exit raise near-term multiple risk, while Boeing layoffs and Stellantis's January plant shutdown signal ongoing operational drag.",
+          "tickers": [
+            "NVDA",
+            "BA",
+            "STLA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            6,
+            13,
+            23,
+            29
+          ]
+        },
+        {
+          "recommendation": "Reduce speculative crypto and stagflation-exposed EM holdings",
+          "rationale": "Bitcoin's pullback and the $1 billion loss at Eric Trump's crypto venture highlight acute downside tail risk, while stagflation in the Philippines threatens near-term corporate earnings.",
+          "tickers": [
+            "IBIT",
+            "EPHE"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            25,
+            40
+          ]
+        },
+        {
+          "recommendation": "Execute year-end tax optimization and avoid governance/reputation laggards",
+          "rationale": "Year-end tax moves improve after-tax returns, while active legal or brand headwinds at Goldman Sachs, Chipotle, and Pepsi warrant caution until resolved.",
+          "tickers": [
+            "GS",
+            "CMG",
+            "PEP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            28,
+            31,
+            36,
+            38
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious to negative over the next 1-3 months. Two straight days of U.S. equity declines, Asian market weakness, and Fed rate-hike anxieties point to elevated near-term volatility, favoring Treasuries, gold, and earnings-resilient software over speculative crypto, crowded AI hardware, and legacy industrials.",
+      "long_term": "Constructively selective over 6-12 months. Although energy volatility and geopolitical friction remain structural, bond markets view the inverted yield curve as less recessionary this cycle, creating multi-quarter opportunities in domestic reshoring, trade-deal beneficiaries, critical minerals, and monetized AI ecosystems.",
+      "key_catalysts": [
+        "Federal Reserve rate-path guidance and upcoming inflation readings resolving rate-hike fears",
+        "Potential U.S. Senate testimony by Trump administration officials concerning Nvidia",
+        "G20 follow-through on the U.S.-Vietnam trade deal and China-Brazil critical minerals/AI agreements",
+        "Year-end Treasury auction demand and 10-year yield movement",
+        "Private equity bid developments for Gerresheimer and post-IPO performance of OYO",
+        "January Stellantis North Toledo plant shutdown and Boeing restructuring impacts"
+      ],
+      "watch_list": [
+        "U.S. 10-year Treasury yields, yield-curve slope, and foreign Treasury holding flows",
+        "Gold vs. crude oil price divergence and physical energy market volatility",
+        "S&P 500, Dow, Asian equity indices, and Bitcoin key support levels",
+        "NVDA, ORCL, AAPL, and GOOGL relative performance alongside AI regulatory actions",
+        "Industrial production and labor updates from BA and STLA",
+        "Philippine inflation/consumer metrics and corporate governance developments at GS, PEP, and CMG"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        11,
+        13,
+        15,
+        17,
+        19,
+        23,
+        25,
+        27,
+        29,
+        33,
+        34,
+        35,
+        38,
+        39,
+        40,
+        42,
+        44,
+        45,
+        47,
+        48
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
+      "publishedAt": "2026-12-15T12:43:59+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Millennium to Establish New Team in Physical Energy Trading Push",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/millennium-to-establish-new-team-in-physical-energy-trading-push",
+      "publishedAt": "2026-12-15T21:11:46+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "The Big Switcheroo in Markets This Year",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+      "publishedAt": "2026-12-15T21:22:03+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Money Moves to Make Now That’ll Pay off at Tax Time",
+      "url": "https://www.today.com/video/end-of-the-year-tax-moves-you-should-be-doing-right-now-275227205573",
+      "publishedAt": "2026-12-14T14:38:40+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Dario Amodei says Anthropic AI models safe to release despite risks - Fox News",
+      "url": "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26",
+      "publishedAt": "2026-12-14T19:05:29Z"
+    },
+    {
+      "index": 6,
+      "headline": "Boeing layoffs affect more than 800 employees across multiple WA locations - MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96RVU5WFFIbG9HcEtlV1FEQUF6cU1ienk2YlFKb3VSYnE3a2Z0Vk9FUXRKUFNlWDFnVU8yZWtmSUhjOVpHZXRFeXE1OGdCME1jV25kU0s5cDdoeVVMUGZSRDhKTjg?oc=5",
+      "publishedAt": "2026-12-15T00:02:57Z"
+    },
+    {
+      "index": 7,
+      "headline": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit ",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publishedAt": "2026-12-13T00:18:46+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Holiday Spirit Proving No Match for Stagflation in Philippines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
+      "publishedAt": "2026-12-15T23:00:00+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Amazon continues to invest in sustainable packaging",
+      "url": "https://www.nbcnews.com/now/video/amazon-continues-to-invest-in-sustainable-packaging-275336261897",
+      "publishedAt": "2026-12-15T23:35:38+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "White & Case advises Bridgepoint on acquisition of Bionic",
+      "url": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-bionic",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "index": 11,
+      "headline": "Bond Traders Bet Big on December Rally Slashing 10-Year Yields",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields",
+      "publishedAt": "2026-12-15T21:30:18+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Lexus TZ has a noticeably quiet cabin, but the handling is the biggest surprise",
+      "url": "https://www.theglobeandmail.com/drive/reviews/article-lexus-tz-has-a-noticeably-quiet-cabin-but-the-handling-is-the-biggest/",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Stellantis to shut down North Toledo Jeep plant during January - Toledo Blade",
+      "url": "https://www.toledoblade.com/business/automotive/2026/12/14/stellantis-to-shut-down-north-toledo-jeep-plant-during-january/stories/20261214082",
+      "publishedAt": "2026-12-14T19:42:17Z"
+    },
+    {
+      "index": 14,
+      "headline": "Tips to Clean up Costly Subscriptions and Save Money",
+      "url": "https://www.today.com/video/how-to-audit-and-clean-up-your-costly-subscriptions-275302469675",
+      "publishedAt": "2026-12-15T14:31:08+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-14T22:19:53+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Tech giants 'not doing enough' to detect child sexual abuse material, eSafety watchdog warns",
+      "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+      "publishedAt": "2026-12-15T11:49:22Z"
+    },
+    {
+      "index": 17,
+      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "publishedAt": "2026-12-15T12:00:01Z"
+    },
+    {
+      "index": 18,
+      "headline": "Absci CEO on Latest Hair-Loss Drug Trial and Road Ahead",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/absci-ceo-on-latest-hair-loss-drug-trial-and-road-ahead-video",
+      "publishedAt": "2026-12-15T22:27:28+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Google's Gemini agent could win because it's already everywhere",
+      "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    },
+    {
+      "index": 20,
+      "headline": "Latest Oil Market News and Analysis for Dec. 15",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
+      "publishedAt": "2026-12-14T23:02:31+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "How to Use Tech to Save on Everything From Gifts to Groceries",
+      "url": "https://www.today.com/video/money-saving-tech-tools-to-make-holiday-shopping-easier-275303493919",
+      "publishedAt": "2026-12-15T14:45:19+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "LATAM Adds Buenos Aires Nonstops to Maceió and Natal This Week",
+      "url": "https://deeparrival.com/news/latam-buenos-aires-maceio-natal-nonstops-december-2026/",
+      "publishedAt": "2026-12-15T11:51:23Z"
+    },
+    {
+      "index": 23,
+      "headline": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+      "publishedAt": "2026-12-13T14:30:09+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Europe dominates ranking of the world’s 20 best new luxury hotels of 2026",
+      "url": "https://www.euronews.com/2026/12/15/europe-dominates-ranking-of-the-worlds-20-best-new-luxury-hotels-of-2026",
+      "publishedAt": "2026-12-15T11:55:53Z"
+    },
+    {
+      "index": 25,
+      "headline": "Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRXWkVKNEstNlRvU09taXVSVFhqWEVKTTNlRU1Gd3RZbzZUZmJaUkt0Y1E1RU9zRnhZUVN3XzdGQktKMVI1TlF6YXpBZEw0Y25LTEtlNEs4dU1LQkE1ZlpjSGlVeTNWQ0dEcWl4bVFMN19Ca3AteHVUSWFGLXBnd0xCbnBOLUVyRXVaQVhEdGNwN1VYM3c?oc=5",
+      "publishedAt": "2026-12-14T21:37:16Z"
+    },
+    {
+      "index": 26,
+      "headline": "What the world watched, celebrated and mourned in 2026",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+      "publishedAt": "2026-12-15T11:00:40+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Foreign Holdings of US Treasuries Climb to Highest Since June",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
+      "publishedAt": "2026-12-15T21:32:22+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It - WIRED",
+      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "publishedAt": "2026-12-14T23:36:00Z"
+    },
+    {
+      "index": 29,
+      "headline": "Jensen Huang pulls out of Trump’s G20 gathering - Politico",
+      "url": "https://www.politico.com/news/2026/12/14/jensen-huang-pulled-out-of-trumps-g20-gathering-at-the-last-minute-01210064",
+      "publishedAt": "2026-12-14T21:09:00Z"
+    },
+    {
+      "index": 30,
+      "headline": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "publishedAt": "2026-12-14T23:20:58+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Pepsi CEO’s Wife Is Sitting In on Meetings, Making Staffers Uncomfortable - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/pepsi-ceo-s-wife-is-sitting-in-on-meetings-making-staffers-uncomfortable",
+      "publishedAt": "2026-12-14T19:45:13Z"
+    },
+    {
+      "index": 32,
+      "headline": "Kourtney Kardashian's Lemme Being Acquired in Billion-Dollar Deal",
+      "url": "https://www.tmz.com/2026/12/15/kourtney-kardashians-lemme-being-acquired-in-billion-dollar-deal/",
+      "publishedAt": "2026-12-15T12:00:44Z"
+    },
+    {
+      "index": 33,
+      "headline": "Stock Market Today: Dow, S&P 500 Slip; Anthropic in Focus — Live Updates - WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026",
+      "publishedAt": "2026-12-14T23:01:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "Gold Rises as Oil Retreats and Traders Weigh Rate-Hike Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
+      "publishedAt": "2026-12-15T00:01:40+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "One Rock Weighs Potential Bid for Gerresheimer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/one-rock-weighs-potential-bid-for-gerresheimer",
+      "publishedAt": "2026-12-15T12:12:43+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
+      "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+      "publishedAt": "2026-12-15T23:24:44+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Latest Oil Market News and Analysis for Dec. 16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+      "publishedAt": "2026-12-15T23:01:19+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-sued-by-pension-fund-over-vip-shareholder-voting-plan",
+      "publishedAt": "2026-12-15T20:20:46+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "US Pens Trade Deal With Vietnam at G20",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+      "publishedAt": "2026-12-15T20:33:58+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Asian Stocks to Fall on Rate Worries, Bitcoin Dips: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-15T22:06:31+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Trump Predicts ‘Very Positive’ Change for Cuba in Next Two Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years",
+      "publishedAt": "2026-12-15T23:25:31+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Xi and Lula Eye Deeper Ties on Critical Minerals, AI at G20",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20",
+      "publishedAt": "2026-12-15T21:48:45+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Europe's birds are featured on redesigned euro banknotes instead of Beethoven and Cervantes - AP News",
+      "url": "https://apnews.com/article/euro-banknotes-redesign-ecb-lagarde-4239e5fa686910e1f6e0313aeb081837",
+      "publishedAt": "2026-12-14T22:23:00Z"
+    },
+    {
+      "index": 44,
+      "headline": "OYO IPO subscribed 1.7x on Day 3; retail investors lead demand with 2.6x bids",
+      "url": "https://www.moneycontrol.com/news/business/ipo/oyo-ipo-fully-subscribed-check-latest-subscription-status-today-december-15-should-you-apply-14104098.html",
+      "publishedAt": "2026-12-15T11:49:11Z"
+    },
+    {
+      "index": 45,
+      "headline": "BP CEO: Hard To Envision a World With Less Volatility",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/bp-ceo-hard-to-envision-a-world-with-less-volatility-video",
+      "publishedAt": "2026-12-15T20:11:03+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Three passengers injured after planes collide on JFK airport tarmac",
+      "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+      "publishedAt": "2026-12-15T09:05:43+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+      "publishedAt": "2026-12-15T23:30:11+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Malawi's First Rare Earth Mine Begins Production",
+      "url": "https://www.barrons.com/news/malawi-s-first-rare-earth-mine-begins-production-16fb0337",
+      "publishedAt": "2026-12-15T12:02:00Z"
+    },
+    {
+      "index": 49,
+      "headline": "How An Energy Squeeze Led The US To Overhaul Building ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/how-an-energy-squeeze-led-the-us-to-overhaul-building-video",
+      "publishedAt": "2026-12-15T21:04:43+00:00"
+    }
+  ]
+}
