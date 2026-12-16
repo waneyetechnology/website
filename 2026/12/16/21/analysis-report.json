@@ -1,0 +1,668 @@
+{
+  "analysis": {
+    "analysis_date": "December 16, 2026",
+    "analysis_time": "21:04",
+    "executive_summary": {
+      "key_highlights": [
+        "Core wholesale inflation (PPI ex-food/energy) jumped 0.4% in November despite a 0.1% headline dip, reigniting U.S. rate-hike bets, lifting the dollar, and triggering a sharp crypto selloff.",
+        "Equity markets face severe December pressure—marking the S&P 500's fourth-worst start to December since 1950—though today saw a tactical tech-led rebound fueled by Anthropic's share rally and Oracle's earnings beat.",
+        "Mega-cap leadership is fracturing: Nvidia plunged 50% from its peak amid fresh CEO Jensen Huang scrutiny, while Alphabet and Meta dragged Communication Services to its worst annual performance since 2022.",
+        "Fixed income is reaching a multi-year inflection point as 5% yields draw institutional buyers back after six years of bond losses, even as Eurozone excess liquidity drops below €2 trillion for the first time since 2020.",
+        "Central bank reserve and corporate headwinds surfaced across commodities and healthcare, with Australia's central bank selling nearly half its gold reserves, Pfizer warning of a $5B 2027 patent cliff hit, and potential 10% tariffs looming on U.S. auto components."
+      ],
+      "market_sentiment_score": 42,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        2,
+        3,
+        12,
+        13,
+        15,
+        17,
+        18,
+        22,
+        23,
+        27,
+        47,
+        51,
+        52
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Bifurcated rotation from legacy hardware leaders to AI model and enterprise cloud winners.",
+          "implications": "Nvidia's 50% drawdown on governance scrutiny creates severe single-stock and semiconductor overhang, while Oracle's beat and Anthropic's rally signal resilient AI software/cloud demand supporting broader U.S. and Asian tech rebounds.",
+          "headline_sources": [
+            1,
+            13,
+            15,
+            51,
+            52
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "trend": "Severe underperformance, tracking its worst year since 2022.",
+          "implications": "Heavy index weighting in Alphabet and Meta continues to weigh on sector returns, signaling valuation compression and heightened scrutiny over ad/AI capital returns.",
+          "headline_sources": [
+            2
+          ]
+        },
+        {
+          "sector": "Fixed Income & Credit",
+          "trend": "Yield-driven institutional rotation into bonds alongside tightening private/leveraged credit terms.",
+          "implications": "5% bond yields are ending a six-year buyer strike and attracting duration inflows, while leveraged-loan lenders are regaining covenant and pricing power as Eurozone excess liquidity contracts below €2T.",
+          "headline_sources": [
+            10,
+            18,
+            46,
+            47
+          ]
+        },
+        {
+          "sector": "Healthcare & Pharmaceuticals",
+          "trend": "Earnings pressure from looming patent expirations.",
+          "implications": "Pfizer's soft 2027 forecast and projected $5B patent-cliff hit highlight structural revenue erosion risks for legacy pharma without strong pipeline replenishment.",
+          "headline_sources": [
+            23
+          ]
+        },
+        {
+          "sector": "Commodities & Energy",
+          "trend": "Divergent moves driven by USD strength, supply risks, and central bank reserve shifts.",
+          "implications": "A strong dollar and the RBA's sale of nearly half its gold reserves weigh on bullion; copper bounced off a one-year low on Chinese import risks, while crude faces push-pull between unexpected U.S. stockpile draws and soft monthly pricing.",
+          "headline_sources": [
+            6,
+            19,
+            20,
+            27,
+            35,
+            38,
+            48
+          ]
+        },
+        {
+          "sector": "Automotive & Consumer Discretionary",
+          "trend": "Tariff escalation, executive transitions, and persistent consumer spending fatigue.",
+          "implications": "Proposed additional 10% U.S. tariffs on auto components threaten OEM margins amid GM succession preparations, while Frasers Group's warning confirms ongoing European cost-of-living pressures on discretionary retail.",
+          "headline_sources": [
+            17,
+            33,
+            41,
+            44,
+            50
+          ]
+        },
+        {
+          "sector": "Digital Assets & Crypto",
+          "trend": "Broad selloff on hawkish monetary repricing.",
+          "implications": "High-beta crypto assets are absorbing the brunt of renewed U.S. rate-rise expectations following sticky core PPI data and tighter global liquidity.",
+          "headline_sources": [
+            12,
+            18,
+            22
+          ]
+        }
+      ],
+      "key_themes": [
+        "Sticky core inflation reviving U.S. rate-hike risk and strengthening the dollar",
+        "Global liquidity contraction as ECB excess liquidity dips below €2 trillion and leveraged loan lenders tighten terms",
+        "Leadership handoff inside AI from hardware/hyperscalers (Nvidia, Alphabet, Meta) to enterprise cloud and AI platforms (Oracle, Anthropic)",
+        "Fixed-income regime shift as 5% yields attract institutional capital back to bonds and distressed European assets",
+        "Trade policy, tariff friction, and sovereign/reserve realignments (U.S. auto-parts tariffs, RBA gold sales, Egypt post-IMF transition)"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        22,
+        23,
+        27,
+        46,
+        47,
+        51,
+        52
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Core Inflation Persistence & Rate-Hike Repricing",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim high-beta, rate-sensitive speculative assets (crypto, unprofitable growth) and lock in 5% yields in high-grade fixed income.",
+        "headline_sources": [
+          12,
+          22,
+          47
+        ]
+      },
+      {
+        "risk_factor": "Mega-Cap Governance & Concentration Risk",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce single-stock concentration in mega-cap tech/comms leaders and diversify across equal-weight or AI software/enterprise cloud beneficiaries.",
+        "headline_sources": [
+          1,
+          2,
+          51
+        ]
+      },
+      {
+        "risk_factor": "Tightening Global Liquidity & Credit Conditions",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid highly leveraged borrowers facing stricter refinancing covenants; favor strong balance sheets and senior secured floating-rate credit.",
+        "headline_sources": [
+          10,
+          18
+        ]
+      },
+      {
+        "risk_factor": "Tariff Escalation & Supply Chain Margin Squeeze",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Underweight import-dependent auto parts suppliers and tariff-exposed OEMs until U.S. trade policy clarifies.",
+        "headline_sources": [
+          17,
+          50
+        ]
+      },
+      {
+        "risk_factor": "Gold Reserve Liquidation & Strong USD Pressure",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Hedge unhedged foreign currency exposure and avoid chasing gold until central bank selling flows stabilize.",
+        "headline_sources": [
+          13,
+          27
+        ]
+      },
+      {
+        "risk_factor": "Consumer Spending Fatigue & Pharma Patent Cliffs",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid legacy pharma with concentrated 2027 patent expirations and discretionary retailers exposed to European cost-of-living squeezes.",
+        "headline_sources": [
+          23,
+          33
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Allocate into intermediate-to-long-duration investment-grade bonds and Treasuries to capture 5% yields.",
+          "rationale": "After six years of bond losses, 5% yields offer compelling real income, equity-drawdown protection, and upside convexity if growth slows.",
+          "tickers": [
+            "AGG",
+            "IEF",
+            "TLT"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            3,
+            47
+          ]
+        },
+        {
+          "recommendation": "Rotate tech exposure toward enterprise cloud and AI software leaders benefiting from resilient corporate spend.",
+          "rationale": "Oracle's earnings beat and Anthropic's rally show AI monetization is broadening beyond distressed mega-cap hardware and ad-driven platforms.",
+          "tickers": [
+            "ORCL",
+            "IGV",
+            "SMH"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            2,
+            13,
+            15,
+            52
+          ]
+        },
+        {
+          "recommendation": "Selectively add senior leveraged loans to capture lender-favorable pricing and tighter covenants.",
+          "rationale": "Borrowers are ceding ground in the leveraged loan market, improving credit protections and floating-rate income if U.S. rates stay higher for longer.",
+          "tickers": [
+            "BKLN",
+            "SRLN"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            10,
+            12
+          ]
+        },
+        {
+          "recommendation": "Initiate tactical contrarian positions in beaten-down French equities/bonds and copper miners.",
+          "rationale": "Bargain hunters are stepping into discounted French assets, while copper's rebound from a one-year low on Chinese import risks offers asymmetric upside.",
+          "tickers": [
+            "EWQ",
+            "COPX",
+            "FCX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            46,
+            48
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim or hedge exposure to Nvidia, Communication Services megacaps, and speculative crypto assets.",
+          "rationale": "Governance scrutiny driving NVDA's 50% drop, Communication Services' worst year since 2022, and rate-hike pressure on crypto create asymmetric near-term downside.",
+          "tickers": [
+            "NVDA",
+            "XLC",
+            "GOOGL",
+            "META",
+            "IBIT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            2,
+            22,
+            51
+          ]
+        },
+        {
+          "recommendation": "Reduce exposure to gold and tariff-vulnerable auto/legacy pharma names while holding USD cash buffers.",
+          "rationale": "RBA gold liquidation amid USD strength, potential 10% auto-component tariffs, and Pfizer's $5B patent cliff weigh on near-term earnings visibility.",
+          "tickers": [
+            "GLD",
+            "PFE",
+            "GM",
+            "UUP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            17,
+            23,
+            27,
+            50
+          ]
+        },
+        {
+          "recommendation": "Maintain selective equity exposure with downside hedges rather than full capitulation.",
+          "rationale": "Despite the fourth-worst December start since 1950, historical seasonality still supports a late-December Santa Claus relief rally.",
+          "tickers": [
+            "SPY",
+            "SPLV"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            3,
+            13
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Volatile and range-bound over the next 1-3 months. Sticky core PPI (+0.4%) and hawkish rate expectations cap broad equity multiples and pressure crypto, gold, and high-beta names, though seasonal late-December flows and selective AI/cloud earnings could spark sharp relief rallies.",
+      "long_term": "Cautiously constructive with a structural leadership rotation over 6-12 months. Normalized 5% bond yields restore traditional 60/40 portfolio balance, tighter credit standards improve debt quality, and capital shifts from over-owned mega-cap hardware/ad platforms toward enterprise AI monetization and discounted international value.",
+      "key_catalysts": [
+        "Upcoming Federal Reserve rate signaling following the hot 0.4% core PPI print",
+        "Ongoing regulatory, board, and governance developments at Nvidia following Jensen Huang revelations",
+        "Year-end Santa Claus rally seasonal window and institutional rebalancing into 5% bonds",
+        "Potential implementation of an additional 10% U.S. tariff on imported auto components",
+        "Egypt's post-IMF policy transition and Eurozone money-market stress as excess liquidity dips below €2T"
+      ],
+      "watch_list": [
+        "U.S. Treasury 10-year yield around the 5% threshold and U.S. Dollar Index (DXY) momentum",
+        "Follow-through inflation data (PCE/CPI) and Fed rate-hike probabilities",
+        "Nvidia (NVDA) price stabilization, Alphabet/Meta (XLC) technical support, and AI software peers (ORCL)",
+        "Eurozone excess liquidity levels below €2 trillion and leveraged loan default/spread trends",
+        "Central bank gold reserve flows post-RBA sale, U.S. crude inventory trends, and Chinese copper import disruptions"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        23,
+        27,
+        38,
+        46,
+        47,
+        48,
+        51,
+        52
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video",
+      "publishedAt": "2026-12-16T11:44:36+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Alphabet, Meta Drag Communication Services to Worst Year Since 2022",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/alphabet-meta-drag-communication-services-to-worst-year-since-2022",
+      "publishedAt": "2026-12-16T13:19:54+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html",
+      "publishedAt": "2026-12-15T12:50:14Z"
+    },
+    {
+      "index": 4,
+      "headline": "Music retailer Swee Lee hit by data breach at service provider",
+      "url": "https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066",
+      "publishedAt": "2026-12-16T02:31:00Z"
+    },
+    {
+      "index": 5,
+      "headline": "Philanthropist MacKenzie Scott Gifts $1 Billion to Feeding America",
+      "url": "https://www.today.com/video/philanthropist-mackenzie-scott-gifts-1-billion-to-feeding-america-275360325938",
+      "publishedAt": "2026-12-16T13:22:55+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/landmark-legal-fight-over-oil-tanker-rates-ends-with-few-winners",
+      "publishedAt": "2026-12-16T13:16:21+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "2026 Holiday Tipping Guide: Who to Tip and How Much",
+      "url": "https://www.today.com/video/who-should-we-be-tipping-for-the-holidays-and-how-much-275364421811",
+      "publishedAt": "2026-12-16T14:27:10+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Law professor sues Rogers for ‘runaround’ from customer service over broken phone screen",
+      "url": "https://www.theglobeandmail.com/business/article-law-professor-noel-semple-sues-rogers-customer-service/",
+      "publishedAt": "2026-12-16T02:56:44Z"
+    },
+    {
+      "index": 9,
+      "headline": "No 'fish-head wife': JPMorgan 'sex slave' claims he's unmarried in U-turn",
+      "url": "https://www.indiatoday.in/world/story/chirayu-rana-jpmorgan-lawsuit-ex-banker-admits-never-married-3062168-2026-12-16",
+      "publishedAt": "2026-12-16T02:55:13Z"
+    },
+    {
+      "index": 10,
+      "headline": "Lenders Get Upper Hand in Leveraged Loan Market as Borrowers Cede Ground",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/lenders-get-upper-hand-in-leveraged-loan-market-as-borrowers-cede-ground",
+      "publishedAt": "2026-12-16T12:42:02+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Bloomberg Brief 12/16/2026",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
+      "publishedAt": "2026-12-16T13:48:11+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4% - CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "publishedAt": "2026-12-15T13:33:42Z"
+    },
+    {
+      "index": 13,
+      "headline": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-15T22:06:31+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Client Challenge",
+      "url": "https://www.risk.net/benchmarking/alm/7965279/only-half-of-banks-charge-businesses-for-liquidity-buffer-use",
+      "publishedAt": "2026-12-16T14:36:08.000000Z"
+    },
+    {
+      "index": 15,
+      "headline": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-15T10:14:48Z"
+    },
+    {
+      "index": 16,
+      "headline": "Egypt’s Next Steps Closely Watched by Investors as IMF Deal Ends",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/egypt-s-next-steps-closely-watched-by-investors-as-imf-deal-ends",
+      "publishedAt": "2026-12-16T12:42:18+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Auto components may face another 10% US tariff",
+      "url": "https://www.thehindubusinessline.com/economy/auto-components-may-face-another-10-us-tariff/article71823131.ece",
+      "publishedAt": "2026-12-16T14:44:46.000000Z"
+    },
+    {
+      "index": 18,
+      "headline": "Excess Liquidity Falls Below €2 Trillion, First Time Since 2020",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020",
+      "publishedAt": "2026-12-16T10:43:45+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Brazil Commodity Traders Get New Tool to Fend Off Farm Defaults",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults",
+      "publishedAt": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Month Low as US Crude Stockpiles Unexpectedly Shrink — BigGo Finance",
+      "url": "https://finance.biggo.com/news/42241708-4235-4cac-87e8-83deffb91a41",
+      "publishedAt": "2026-12-16T02:55:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Karnataka High Court stays ED proceedings against Sachin Bansal, Myntra",
+      "url": "https://www.barandbench.com/news/karnataka-high-court-stays-ed-proceedings-against-sachin-bansal-myntra",
+      "publishedAt": "2026-12-16T02:28:32Z"
+    },
+    {
+      "index": 22,
+      "headline": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ",
+      "url": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818",
+      "publishedAt": "2026-12-15T09:29:00Z"
+    },
+    {
+      "index": 23,
+      "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations - CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "publishedAt": "2026-12-15T12:13:43Z"
+    },
+    {
+      "index": 24,
+      "headline": "What happened Wednesday",
+      "url": "https://www.interest.co.nz/economy/141551/review-things-you-need-know-you-sign-wednesday-rate-rises-savers-weak-retail-fewer",
+      "publishedAt": "2026-12-16T02:59:00Z"
+    },
+    {
+      "index": 25,
+      "headline": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company - NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "publishedAt": "2026-12-15T10:00:00Z"
+    },
+    {
+      "index": 26,
+      "headline": "Three passengers injured after planes collide on JFK airport tarmac",
+      "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+      "publishedAt": "2026-12-15T09:05:43+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "publishedAt": "2026-12-15T12:45:08Z"
+    },
+    {
+      "index": 28,
+      "headline": "Acer and GCash team up to spread holiday cheer with the 'G, Holidays!' promo",
+      "url": "https://mb.com.ph/2026/12/16/acer-and-gcash-team-up-to-spread-holiday-cheer-with-the-g-holidays-promo",
+      "publishedAt": "2026-12-16T03:01:28Z"
+    },
+    {
+      "index": 29,
+      "headline": "Campbell’s quietly discontinues fan favorite: ‘Super disappointing’ - AL.com",
+      "url": "https://www.al.com/news/2026/12/campbells-quietly-discontinues-fan-favorite-super-disappointing.html",
+      "publishedAt": "2026-12-15T10:00:00Z"
+    },
+    {
+      "index": 30,
+      "headline": "How Edible Arrangements is Enjoying the Fruits of Its Labor",
+      "url": "https://www.today.com/video/edible-arrangements-ceo-on-new-restaurant-cbd-treats-more-275365445577",
+      "publishedAt": "2026-12-16T14:43:38+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "How long will you wait for supermarket online shopping?",
+      "url": "https://www.rnz.co.nz/news/personal-finance/3232824/how-long-will-you-wait-for-supermarket-online-shopping",
+      "publishedAt": "2026-12-16T02:40:28Z"
+    },
+    {
+      "index": 32,
+      "headline": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "url": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
+      "publishedAt": "2026-12-16T03:29:59+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Frasers Group: Customers Feeling the 'Cost-of-Living Squeeze'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/frasers-group-customers-feeling-cost-of-living-squeeze-video",
+      "publishedAt": "2026-12-16T12:29:56+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+      "publishedAt": "2026-12-16T07:37:29+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Tradings ganham nova ferramenta contra inadimplência rural",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tradings-ganham-nova-ferramenta-contra-inadimplencia-rural",
+      "publishedAt": "2026-12-16T13:01:20+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "What the world watched, celebrated and mourned in 2026",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+      "publishedAt": "2026-12-15T11:00:40+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Somalia Amends Laws to Allow for Closed-List Electoral System",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system",
+      "publishedAt": "2026-12-16T13:46:50+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Latest Oil Market News and Analysis for Dec. 16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+      "publishedAt": "2026-12-15T23:01:19+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
+      "publishedAt": "2026-12-16T14:26:13+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Grant infrastructure status to dredgers: NITI Aayog",
+      "url": "https://www.thehindubusinessline.com/economy/grant-infrastructure-status-to-dredgers-niti-aayog/article71823190.ece",
+      "publishedAt": "2026-12-16T14:43:57.000000Z"
+    },
+    {
+      "index": 41,
+      "headline": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
+      "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+      "publishedAt": "2026-12-15T23:24:44+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/rolex-and-gold-gifts-for-trump-prompt-rebuke-by-swiss-lawmakers",
+      "publishedAt": "2026-12-16T12:30:00+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "publishedAt": "2026-12-14T23:20:58+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Amazon continues to invest in sustainable packaging",
+      "url": "https://www.nbcnews.com/now/video/amazon-continues-to-invest-in-sustainable-packaging-275336261897",
+      "publishedAt": "2026-12-15T23:35:38+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "GCash says Cash-in-via-banks service now restored",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/16/gcash-says-cash-in-via-banks-service-now-restored-1035",
+      "publishedAt": "2026-12-16T02:35:55Z"
+    },
+    {
+      "index": 46,
+      "headline": "French Stocks, Bonds Lure Bargain Hunters Looking for Bounce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
+      "publishedAt": "2026-12-16T07:00:00+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
+      "publishedAt": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "publishedAt": "2026-12-16T03:22:41+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Former Virgin boss wins court battle to bulldoze $16.9m Noosa mansion",
+      "url": "https://www.domain.com.au/news/former-virgin-boss-wins-court-battle-to-bulldoze-16-9m-noosa-mansion-1592896/",
+      "publishedAt": "2026-12-16T02:50:01Z"
+    },
+    {
+      "index": 50,
+      "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation - CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "publishedAt": "2026-12-15T13:30:01Z"
+    },
+    {
+      "index": 51,
+      "headline": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
+      "publishedAt": "2026-12-16T13:59:55+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "Tech Stocks Lead US Market Rebound as Anthropic Shares Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+      "publishedAt": "2026-12-16T12:57:58+00:00"
+    }
+  ]
+}
