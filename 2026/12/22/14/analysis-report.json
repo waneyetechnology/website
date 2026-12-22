@@ -1,0 +1,763 @@
+{
+  "analysis": {
+    "analysis_date": "December 22, 2026",
+    "analysis_time": "14:06",
+    "executive_summary": {
+      "key_highlights": [
+        "Risk-off shift halts year-end equity rally as Congress clears stricter AI chip export legislation, triggering a semiconductor selloff compounded by Nvidia leadership fallout and Singapore's Megaspeed probe.",
+        "Credit and liquidity pressures are building: $2.1T in refinancing stress looms for weaker borrowers, AI infrastructure debt is projected to grow by another $1T, EM bond issuance faces its first decline in four years, and year-end repo funding costs are rising.",
+        "Macro inflation concerns resurface ahead of a key U.S. inflation print as oil gains pressure gold, the U.S. dollar holds firm, and holiday retail costs weigh on consumers.",
+        "Commodity markets show sharp divergence: LME faces a 50-day aluminum squeeze while copper falls below $12,000/ton on tech-led risk aversion.",
+        "APAC property markets weaken across Australia and Singapore, while selective capital-flow bright spots emerge in India (easier FPI disclosure rules) and Canada (strongest M&A deal volume since 2007)."
+      ],
+      "market_sentiment_score": 38,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        19,
+        21,
+        23,
+        36,
+        37,
+        40,
+        44,
+        48,
+        51,
+        52
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & Semiconductors",
+          "trend": "Sharp regulatory and governance-driven pullback despite ongoing frontier AI monetization.",
+          "implications": "Congress passing the AI chip export bill, Jensen Huang's internal apology, and Singapore's Megaspeed investigation create immediate downside for Nvidia and chipmakers. Meanwhile, $1T in additional AI debt heightens capex-ROI scrutiny even as OpenAI and Anthropic pursue multi-million-dollar deals for unreleased models.",
+          "headline_sources": [
+            15,
+            17,
+            20,
+            21,
+            30,
+            36,
+            37,
+            44,
+            48
+          ]
+        },
+        {
+          "sector": "Credit, Fixed Income & Funding",
+          "trend": "Tightening liquidity and bifurcated credit access heading into year-end.",
+          "implications": "Rising year-end repo costs, a $2.1T maturity/cost squeeze on weak borrowers, and slowing EM bond sales favor higher-grade credit over distressed debt. Local-currency corporate markets like Chile remain resilient pockets.",
+          "headline_sources": [
+            6,
+            11,
+            15,
+            23,
+            38,
+            52
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Crude oil strength and base-metal dislocations amid risk-off macro flows.",
+          "implications": "Oil gains fueled by Middle East risk and lower Russian exports revive inflation concerns and weigh on gold. Industrial metals diverge sharply as aluminum faces a 50-day LME squeeze while copper slips below $12,000 on tech selling; softs face supply shocks in cocoa and Indonesian forestry seizures.",
+          "headline_sources": [
+            4,
+            13,
+            16,
+            24,
+            27,
+            29,
+            35,
+            40,
+            44,
+            51
+          ]
+        },
+        {
+          "sector": "Industrials, M&A & Real Estate",
+          "trend": "Divergence between surging North American M&A and weakening APAC property/AI-capex industrials.",
+          "implications": "Caterpillar heads for its worst year since 2018 on AI bust fears, while Australian home loss sales and subdued Singapore condo sentiment signal APAC housing stress. Conversely, private capital inflows lift Canadian M&A to 2007 highs and Capital One's Cars.com acquisition highlights strategic U.S. dealmaking.",
+          "headline_sources": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            19
+          ]
+        },
+        {
+          "sector": "Consumer, Retail & Travel",
+          "trend": "Margin compression, labor friction, and severe holiday weather disruptions.",
+          "implications": "Holiday inflation, rising consumer debt, Publix's rare earnings drop, and Teamsters-Kroger labor conflict pressure grocery margins. Severe U.S. winter storms and power outages threaten peak holiday airline and retail foot traffic, though box office releases show pockets of discretionary resilience.",
+          "headline_sources": [
+            8,
+            22,
+            28,
+            34,
+            41,
+            46,
+            47,
+            50
+          ]
+        },
+        {
+          "sector": "Cybersecurity & Infrastructure",
+          "trend": "Escalating criminal cyberattacks targeting ANZ supply chains.",
+          "implications": "Government mobilization across Australia and New Zealand to safeguard supply chains and prevent panic buying reinforces structural enterprise and sovereign spending on cybersecurity.",
+          "headline_sources": [
+            12,
+            18,
+            33,
+            45
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI Export Controls, Governance Scrutiny & Debt-Fueled Capex Sustainability",
+        "Refinancing Wall ($2.1T Weak Borrowers) & Year-End Funding Market Tightness",
+        "Resurgent Inflation Risk from Oil Gains Ahead of U.S. CPI/PCE Data",
+        "Commodity Micro-Squeezes (Aluminum) vs. Risk-Off Industrial Metal Selling (Copper)",
+        "Regional Capital Rotation Toward India (Deregulation) and Canada (Private Capital M&A)",
+        "Supply Chain Fragility from Criminal Cyberattacks and Extreme Winter Weather"
+      ],
+      "headline_sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        27,
+        28,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        44,
+        45,
+        46,
+        48,
+        50,
+        51,
+        52
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Semiconductor Export Controls & Nvidia Scandal Contagion",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Reduce concentrated AI hardware beta, diversify into software/non-restricted geographies, and use protective collars on semiconductor ETFs.",
+        "headline_sources": [
+          21,
+          36,
+          37,
+          44,
+          48
+        ]
+      },
+      {
+        "risk_factor": "Credit Crunch & AI Leverage Overhang",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shift fixed income allocation toward investment-grade credit and short-term Treasuries; avoid CCC-rated debt and highly leveraged AI infrastructure issuers.",
+        "headline_sources": [
+          11,
+          15,
+          23,
+          52
+        ]
+      },
+      {
+        "risk_factor": "Oil-Driven Inflation Rebound & Higher-for-Longer Rates",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain inflation hedges via short-duration TIPS and energy producers while limiting long-duration rate sensitivity.",
+        "headline_sources": [
+          6,
+          8,
+          13,
+          27,
+          44
+        ]
+      },
+      {
+        "risk_factor": "APAC Property Market Deterioration",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Underweight Australian and Singaporean residential developers and mortgage-heavy regional banks.",
+        "headline_sources": [
+          3,
+          10,
+          19
+        ]
+      },
+      {
+        "risk_factor": "Commodity Exchange & Supply Chain Dislocations",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid naked short exposure in tight physical metals like aluminum and monitor input-cost hedging for food and industrial manufacturers.",
+        "headline_sources": [
+          4,
+          35,
+          40,
+          51
+        ]
+      },
+      {
+        "risk_factor": "Cyberattack Supply Chain Disruption & Extreme Weather Shock",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Tilt toward cybersecurity vendors and avoid near-term exposure to weather-sensitive U.S. airlines and regional retailers.",
+        "headline_sources": [
+          12,
+          18,
+          33,
+          34,
+          45,
+          46
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Increase allocation to Indian equities",
+          "rationale": "Eased FPI disclosure rules lower regulatory friction and serve as a direct catalyst for foreign institutional inflows.",
+          "tickers": [
+            "INDA",
+            "HDB",
+            "INFY"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1
+          ]
+        },
+        {
+          "recommendation": "Gain exposure to Canadian private capital and M&A beneficiaries",
+          "rationale": "Strongest M&A volume since 2007 supports asset managers, deal advisors, and undervalued Canadian equities attracting private capital.",
+          "tickers": [
+            "EWC",
+            "BN",
+            "BAM"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            9
+          ]
+        },
+        {
+          "recommendation": "Accumulate leading enterprise cybersecurity names",
+          "rationale": "Widespread criminal cyberattacks across Australia and New Zealand highlight urgent public- and private-sector demand for supply-chain cyber defense.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "CIBR"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            12,
+            18,
+            33,
+            45
+          ]
+        },
+        {
+          "recommendation": "Tactically position in energy and aluminum producers",
+          "rationale": "Crude oil resilience amid Middle East risks and reduced Russian exports, paired with LME's 50-day aluminum squeeze, favors select upstream and metals producers.",
+          "tickers": [
+            "XLE",
+            "AA",
+            "CENX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            16,
+            27,
+            44,
+            51
+          ]
+        },
+        {
+          "recommendation": "Evaluate merger-arbitrage and auto-finance synergy in Capital One–Cars.com",
+          "rationale": "Capital One's acquisition deepens vertical integration in auto lending and digital origination ahead of seasonal year-end vehicle sales.",
+          "tickers": [
+            "COF",
+            "CARS"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            5,
+            41
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim high-beta AI chipmakers and AI-capex industrials",
+          "rationale": "Pending U.S. export restrictions, Nvidia governance/probe headlines, and AI-bust fears weighing on Caterpillar create asymmetric near-term downside.",
+          "tickers": [
+            "NVDA",
+            "SMH",
+            "CAT"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            21,
+            36,
+            37,
+            44,
+            48
+          ]
+        },
+        {
+          "recommendation": "Underweight high-yield corporate credit and EM sovereign debt",
+          "rationale": "A $2.1T refinancing squeeze for weak borrowers, $1T in new AI debt issuance, and contracting EM bond sales increase spread-widening and default risks.",
+          "tickers": [
+            "HYG",
+            "JNK",
+            "EMB"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            15,
+            23,
+            52
+          ]
+        },
+        {
+          "recommendation": "Hold short-duration Treasuries and TIPS as liquidity and inflation buffers",
+          "rationale": "Year-end repo funding pressures and oil-driven inflation risk ahead of U.S. inflation data favor cash-like yield and inflation protection.",
+          "tickers": [
+            "SGOV",
+            "SHV",
+            "STIP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            6,
+            11,
+            13
+          ]
+        },
+        {
+          "recommendation": "Reduce exposure to U.S. grocers and APAC property-linked equities",
+          "rationale": "Publix's earnings decline and Kroger labor tensions signal grocery margin strain, while Australian and Singaporean property softness weighs on regional real estate.",
+          "tickers": [
+            "KR",
+            "EWA",
+            "EWS"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            3,
+            10,
+            19,
+            28,
+            50
+          ]
+        },
+        {
+          "recommendation": "Avoid near-term U.S. airline exposure during holiday weather disruptions",
+          "rationale": "Severe snowstorms, hail, tornadoes, and power outages threaten peak holiday travel operations and Q4 unit costs.",
+          "tickers": [
+            "JETS",
+            "DAL",
+            "UAL"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            34,
+            46
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious to bearish over the next 1–3 months. Thin year-end liquidity, rising repo rates, impending U.S. AI chip export enactment, and sticky oil-linked inflation risk keep equity volatility elevated and cap tech multiples.",
+      "long_term": "Selective and bifurcated over 6–12 months. Markets must digest the $2.1T low-tier credit squeeze and $1T AI debt wave, separating durable frontier-AI revenue generators from overleveraged infrastructure plays, while deregulation in India and private-capital M&A in North America support regional alpha.",
+      "key_catalysts": [
+        "Presidential signature and implementation details of the congressional AI chip export bill",
+        "Upcoming U.S. inflation release and subsequent Federal Reserve rate-path repricing",
+        "Developments in Singapore's Megaspeed probe and Nvidia governance response",
+        "Year-end U.S. repo and funding market turn across December 31",
+        "Resolution of the 50-day LME aluminum squeeze and Middle East crude supply trajectory",
+        "Kroger–Teamsters labor negotiations and Q4 retail/grocery earnings results"
+      ],
+      "watch_list": [
+        "U.S. CPI/PCE inflation print and U.S. Dollar Index (DXY)",
+        "SOFR and overnight GC repo spreads into year-end",
+        "High-yield credit spreads (CDX HY) and distressed refinancing volumes",
+        "SOX Semiconductor Index, NVDA price action, and copper ($12,000/ton threshold)",
+        "Brent/WTI crude oil prices and LME aluminum inventory/backwardation spreads",
+        "FPI inflow data into India and Australian/Singaporean housing price indices"
+      ],
+      "headline_sources": [
+        1,
+        3,
+        6,
+        9,
+        10,
+        11,
+        13,
+        15,
+        19,
+        20,
+        21,
+        23,
+        27,
+        36,
+        37,
+        40,
+        44,
+        48,
+        50,
+        51,
+        52
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "India Eases Disclosure Rules for Foreign Portfolio Investors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
+      "publishedAt": "2026-12-22T12:57:40+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "SpaceX Scrubs Starship’s Latest Launch - Barron's",
+      "url": "https://www.barrons.com/articles/follow-starship-launch-spacex-musk-b326743a",
+      "publishedAt": "2026-12-21T13:46:00Z"
+    },
+    {
+      "index": 3,
+      "headline": "More Australians Selling Homes at Loss as Property Prices Tumble",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-australians-selling-homes-at-loss-as-property-prices-tumble",
+      "publishedAt": "2026-12-22T13:01:00+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Cocoa Markets Misread El Niño Hit on Ecuador, Export Group Warns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/cocoa-markets-misread-el-nino-hit-on-ecuador-export-group-warns",
+      "publishedAt": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ",
+      "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6",
+      "publishedAt": "2026-12-21T13:30:00Z"
+    },
+    {
+      "index": 6,
+      "headline": "Dollar holds ground ahead of key U.S. inflation reading",
+      "url": "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html",
+      "publishedAt": "2026-12-22T01:50:00Z"
+    },
+    {
+      "index": 7,
+      "headline": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
+      "publishedAt": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "A Not-So-Merry Price Tag: Inflation Drives Up Cost of Christmas",
+      "url": "https://www.today.com/video/a-not-so-merry-price-tag-inflation-drives-up-cost-of-christmas-275709509604",
+      "publishedAt": "2026-12-22T12:34:30+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Biggest Year of Deals Since 2007 Lures Private Capital to Canada",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-year-of-deals-since-2007-lures-private-capital-to-canada",
+      "publishedAt": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Why Are Prime Condo Prices Still Below Their 2025 Peak?",
+      "url": "https://www.propwise.sg/the-core-central-region-price-index-2026-12-22/",
+      "publishedAt": "2026-12-22T14:00:00.000000Z"
+    },
+    {
+      "index": 11,
+      "headline": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+      "publishedAt": "2026-12-22T13:10:38+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+      "url": "https://www.yahoo.com/news/world/articles/australias-albanese-vows-protect-supply-015518296.html",
+      "publishedAt": "2026-12-22T01:55:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "publishedAt": "2026-12-21T23:45:50+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "7 of the best small grocery chains in America - The Washington Post",
+      "url": "https://www.washingtonpost.com/food/2026/12/21/7-best-small-grocery-chains-america/",
+      "publishedAt": "2026-12-21T14:29:59Z"
+    },
+    {
+      "index": 15,
+      "headline": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
+      "publishedAt": "2026-12-22T11:02:36+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Russia's Oil Exports Slip to the Lowest in Six Weeks as Refinery Strikes Ease",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/russia-s-oil-exports-slip-to-the-lowest-in-six-weeks-as-refinery-strikes-ease",
+      "publishedAt": "2026-12-22T11:50:56+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "Toshiba Starts Mass Production of TXZ+™ Family Entry-Class M4V Group, Standard Microcontrollers with Arm® Cortex®‑M4 Core for System Control Applications",
+      "url": "https://www.afp.com/en/infos/toshiba-starts-mass-production-txztm-family-entry-class-m4v-group-standard-microcontrollers",
+      "publishedAt": "2026-12-22T02:00:00Z"
+    },
+    {
+      "index": 18,
+      "headline": "Anthony Albanese delivers panic buying ‘message to Australia’ amid cyberattacks",
+      "url": "https://7news.com.au/news/cyber-security/anthony-albanese-delivers-panic-buying-message-to-australia-amid-cyberattacks--c-23330161",
+      "publishedAt": "2026-12-22T01:57:00Z"
+    },
+    {
+      "index": 19,
+      "headline": "Q3 Singapore property sentiment weakens on jobs, interest rates and costs",
+      "url": "https://www.businesstimes.com.sg/property/singapore-property-players-flag-worries-over-job-losses-interest-rates-construction-costs-q3",
+      "publishedAt": "2026-12-22T02:00:00Z"
+    },
+    {
+      "index": 20,
+      "headline": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+      "publishedAt": "2026-12-21T13:45:31Z"
+    },
+    {
+      "index": 21,
+      "headline": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+      "publishedAt": "2026-12-22T09:39:35+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "How to Keep Holiday Debt From Snowballing",
+      "url": "https://www.today.com/video/how-to-manage-debt-from-the-holiday-shopping-season-275647045850",
+      "publishedAt": "2026-12-21T14:22:26+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Emerging-Market Bond Sales Set for First Drop in Four Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/emerging-market-bond-sales-set-for-first-drop-in-four-years",
+      "publishedAt": "2026-12-22T11:48:35+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "publishedAt": "2026-12-21T23:02:32+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "What happens when cannabis meets Ozempic - The Washington Post",
+      "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
+      "publishedAt": "2026-12-21T11:31:52Z"
+    },
+    {
+      "index": 26,
+      "headline": "Trump boosts child investment accounts as parental sign-ups lag",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+      "publishedAt": "2026-12-21T21:08:19+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Oil holds steady as Middle East risks offset rising supply",
+      "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+      "publishedAt": "2026-12-22T01:42:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "No. 19: Publix suffers rare earnings decline",
+      "url": "https://www.supermarketnews.com/finance/publix-suffers-rare-earnings-decline",
+      "publishedAt": "2026-12-22T14:00:00.000000Z"
+    },
+    {
+      "index": 29,
+      "headline": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+      "publishedAt": "2026-12-22T04:40:03+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Stock markets rise on AI recovery",
+      "url": "https://www.afp.com/en/stock-markets-rise-ai-recovery",
+      "publishedAt": "2026-12-22T01:41:15Z"
+    },
+    {
+      "index": 31,
+      "headline": "Gen X fears retirement. The numbers explain why - USA Today",
+      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/gen-x-is-freaking-out-about-retirement/93298444007/",
+      "publishedAt": "2026-12-21T12:54:00Z"
+    },
+    {
+      "index": 32,
+      "headline": "Trump, 80, Makes Manic Sales Pitch in Midnight Outburst - The Daily Beast",
+      "url": "https://www.thedailybeast.com/trump-80-makes-manic-sales-pitch-in-midnight-outburst",
+      "publishedAt": "2026-12-21T12:06:45Z"
+    },
+    {
+      "index": 33,
+      "headline": "Cyber staff's leave cancelled as Luxon says attack risk 'well managed'",
+      "url": "https://www.1news.co.nz/2026/12/22/cyber-staffs-leave-cancelled-as-luxon-says-attack-risk-well-managed/",
+      "publishedAt": "2026-12-22T01:54:42Z"
+    },
+    {
+      "index": 34,
+      "headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+      "publishedAt": "2026-12-22T11:11:38+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Indonesia Has Now Seized 7 Million Hectares in Forestry Grab",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab",
+      "publishedAt": "2026-12-22T10:39:42+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+      "publishedAt": "2026-12-21T19:45:02+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Congress clears AI chip export bill, sending it to Trump’s desk",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "publishedAt": "2026-12-21T21:34:35+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Chile Local Corporate Bond Issuance Climbs to Highest Since 2019",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/chile-local-corporate-bond-issuance-climbs-to-highest-since-2019",
+      "publishedAt": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Sheraton Hong Kong Hotel & Towers Sets a New Benchmark for Business Events with Refreshed Meeting Facilities and Exclusive \"Meet the Moment\" Offers",
+      "url": "https://finance.yahoo.com/media-advertising/articles/sheraton-hong-kong-hotel-towers-015600596.html",
+      "publishedAt": "2026-12-22T01:56:00Z"
+    },
+    {
+      "index": 40,
+      "headline": "Copper Slips Below $12,000 as Tech Stocks Slide in Risk-Off Move",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+      "publishedAt": "2026-12-22T03:43:20+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Dec. 31 is one of the best days to buy a car. These 10 have discounts - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFNjVmZmTkN5NW9GVGhOaGdUT0wxVFZfT1JiRk9PekJxSE1xOGhCMVpzVW5tTVp3Tm5YZjY4eklma3JFZThvTURfVW1pRGZpQUFtZW1ZOG9UbGVwMWEtMlRNYVl3VlZSRldlNG9HdGY4cW90WjJUSGpmMC12d3ZhR2p6bWdHR182bU5xZnluQWUtVzRyY3FLck9MRktEdjJxQnRn?oc=5",
+      "publishedAt": "2026-12-21T11:01:00Z"
+    },
+    {
+      "index": 42,
+      "headline": "When we look at AI all we see is ourselves - The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "publishedAt": "2026-12-21T12:00:00Z"
+    },
+    {
+      "index": 43,
+      "headline": "Radiant World Founder on Fraud Allegations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+      "publishedAt": "2026-12-22T07:14:46+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Chip Selloff, Oil Gains Halt Year-End Stock Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T22:06:56+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Cyberattackers are criminals, not hostile foreign nations, say authorities",
+      "url": "https://www.theage.com.au/politics/federal/attacks-are-criminals-not-hostile-foreign-nation-20261222-p61o86.html",
+      "publishedAt": "2026-12-22T01:46:35Z"
+    },
+    {
+      "index": 46,
+      "headline": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "publishedAt": "2026-12-21T11:40:06+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
+      "publishedAt": "2026-12-20T22:31:56+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+      "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+      "publishedAt": "2026-12-21T04:10:12+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers - New York Post",
+      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "index": 50,
+      "headline": "No. 20: Teamsters: ‘Kroger has declared open war’ on workers",
+      "url": "https://www.supermarketnews.com/retail-labor/teamsters-kroger-has-declared-open-war-on-union-workers",
+      "publishedAt": "2026-12-22T14:00:00.000000Z"
+    },
+    {
+      "index": 51,
+      "headline": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
+      "publishedAt": "2026-12-22T12:22:31+00:00"
+    },
+    {
+      "index": 52,
+      "headline": "There’s a $2.1 Trillion Squeeze Coming for the Weakest Borrowers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/there-s-a-2-1-trillion-squeeze-coming-for-the-weakest-borrowers",
+      "publishedAt": "2026-12-22T12:18:28+00:00"
+    }
+  ]
+}
