@@ -1,0 +1,688 @@
+{
+  "analysis": {
+    "analysis_date": "December 22, 2026",
+    "analysis_time": "12:05",
+    "executive_summary": {
+      "key_highlights": [
+        "Year-end equity momentum stalls after a strong 3-day US rally as Congress clears stricter AI chip export curbs, triggering a semiconductor selloff across US and Asian markets.",
+        "AI sector faces mounting headwinds beyond regulation: Nvidia faces internal leadership strain and a Singapore probe into Megaspeed, Nscale's $45B data center suffered a partial collapse, and AI debt issuance is projected to rise by $1 trillion.",
+        "Crude oil rally revives inflation concerns and weighs on gold as Russian oil exports hit a 6-week low and the US Strategic Petroleum Reserve drops below 260M barrels—its lowest level since 1982.",
+        "Risk appetite diverges sharply: Bitcoin slides toward $45,000 amid ETF outflows, while options traders unwind bearish Emerging Market equity bets despite India's worst banking cash crunch since 2010 and slowing EM bond issuance.",
+        "Macro outlook signals a bumpy 2027 transition: UK fiscal deficit beats forecasts and Nuveen flags potential disinflation, but China's consumer slowdown hits multinationals like Reckitt and US winter storms disrupt holiday travel."
+      ],
+      "market_sentiment_score": 46,
+      "overall_sentiment": "neutral",
+      "headline_sources": [
+        3,
+        6,
+        12,
+        13,
+        15,
+        17,
+        19,
+        23,
+        24,
+        27,
+        29,
+        32,
+        33,
+        35,
+        37,
+        38,
+        40,
+        41,
+        42
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Semiconductors & AI Infrastructure",
+          "trend": "Bearish near-term reversal driven by regulatory tightening, governance probes, and capex/debt strain.",
+          "implications": "Congress passing the AI chip export bill and Singapore's Megaspeed probe pressure Nvidia and Asian chip supply chains, halting the year-end rally. Simultaneously, $1T in expected AI debt and Nscale's $45B data center collapse highlight financing and execution risks, though memory names like Micron retain fundamental support.",
+          "headline_sources": [
+            6,
+            10,
+            15,
+            17,
+            19,
+            27,
+            31,
+            35,
+            37,
+            40
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Bullish crude oil tightening; mixed metals and soft commodities.",
+          "implications": "Tighter Russian exports and a 44-year low in the US SPR (<260M barrels) are lifting crude prices, reviving inflation worries and pressuring gold. Congo lifting copper export curbs eases industrial metal supply, while weak US exports weigh on corn and Ecuador El Niño damage creates upside risk in cocoa. Indonesia's 7M-hectare forestry seizure adds supply uncertainty in agri-commodities.",
+          "headline_sources": [
+            7,
+            9,
+            20,
+            22,
+            24,
+            33,
+            39,
+            44
+          ]
+        },
+        {
+          "sector": "Financials & Fixed Income",
+          "trend": "Regional liquidity and governance pressure amid shifting sovereign fiscal and credit dynamics.",
+          "implications": "Indian banks face their worst liquidity crunch since 2010 from tax outflows, while Commerzbank's CEO offer to step down introduces European M&A/governance uncertainty. EM bond issuance is poised for its first drop in four years, whereas a smaller-than-expected UK deficit supports Gilts and AI debt issuance stretches corporate credit markets.",
+          "headline_sources": [
+            12,
+            16,
+            28,
+            36,
+            38,
+            40
+          ]
+        },
+        {
+          "sector": "Digital Assets",
+          "trend": "Technical breakdown and persistent institutional outflows.",
+          "implications": "Bitcoin's slide toward $45,000 alongside spot ETF outflows eliminates hopes for a crypto 'Santa Rally' and signals tightening speculative liquidity heading into year-end.",
+          "headline_sources": [
+            13
+          ]
+        },
+        {
+          "sector": "Consumer, Media & Transportation",
+          "trend": "Bifurcated demand with China weakness and US weather disruptions contrasting with strong theatrical entertainment.",
+          "implications": "Reckitt's outlook cut underscores persistent China consumer softness, while Diageo's East African divestment to Asahi slips to H1 2027. Severe US Christmas storms and Canadian airport privatization protests threaten Q4 airline/travel margins, whereas dual blockbuster box-office success ('Dunesday') buoys theater and studio revenues.",
+          "headline_sources": [
+            5,
+            25,
+            32,
+            41,
+            45
+          ]
+        },
+        {
+          "sector": "Aerospace & Frontier Tech",
+          "trend": "Operational setbacks alongside policy-linked equity engagement.",
+          "implications": "SpaceX's Starship launch halt due to a fuel leak delays near-term spaceflight milestones, while Elon Musk and SpaceX depositing shares into Trump Accounts highlights growing corporate alignment with US retail/child investment initiatives.",
+          "headline_sources": [
+            8,
+            14,
+            28
+          ]
+        }
+      ],
+      "key_themes": [
+        "US AI Chip Export Controls & Semiconductor Repricing",
+        "AI Capex Leverage ($1T Debt Wave) & Data Center Execution Risk",
+        "Oil Supply Tightness vs. Disinflation Debate & Gold Pressure",
+        "Crypto Deleveraging & Spot ETF Outflows",
+        "Emerging Markets Divergence: Equity Optimism vs. India Cash Crunch & China Drag",
+        "Challenging 2027 Equity Setup & Potential US Dollar Reversal"
+      ],
+      "headline_sources": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Export Restrictions & Regulatory/Governance Fallout",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated exposure to export-sensitive GPU/AI chip leaders, diversify into domestic/memory-focused semiconductor names, and use protective puts on semiconductor ETFs.",
+        "headline_sources": [
+          6,
+          10,
+          15,
+          17,
+          27,
+          35,
+          37
+        ]
+      },
+      {
+        "risk_factor": "AI Infrastructure Debt Overhang & Physical Execution Failures",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Avoid highly leveraged data center developers and lower-tier AI infrastructure credit; favor cash-flow-positive hyperscalers and investment-grade balance sheets.",
+        "headline_sources": [
+          19,
+          40
+        ]
+      },
+      {
+        "risk_factor": "Oil-Driven Inflation Resurgence & Depleted US Reserves",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain inflation hedges via energy equities and TIPS; trim unhedged long-duration gold exposure until real-rate and crude inflation pressures stabilize.",
+        "headline_sources": [
+          7,
+          24,
+          33,
+          44
+        ]
+      },
+      {
+        "risk_factor": "Emerging Market Liquidity Stress & China Demand Slowdown",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Reduce exposure to China-dependent consumer staples and Indian financials near-term; focus EM allocations on high-quality exporters and liquid sovereigns.",
+        "headline_sources": [
+          12,
+          32,
+          36
+        ]
+      },
+      {
+        "risk_factor": "Crypto ETF Outflows & Speculative Deleveraging",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Maintain strict position limits on digital assets and avoid leveraged crypto proxies until ETF flow trends reverse and technical support near $45,000 holds.",
+        "headline_sources": [
+          13
+        ]
+      },
+      {
+        "risk_factor": "Macro Volatility Heading into 2027 (FX Reversal & European Bank Governance)",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Monitor US Dollar Index reversal signals to manage international FX hedges and avoid single-name European bank governance risk during CEO transitions.",
+        "headline_sources": [
+          16,
+          29,
+          43
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight integrated energy producers and oil-linked exposure",
+          "rationale": "US SPR reserves at their lowest since 1982 (with replenishment starting next year) and six-week low Russian oil exports create a strong supply floor for crude prices.",
+          "tickers": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            24,
+            33,
+            44
+          ]
+        },
+        {
+          "recommendation": "Rotate selectively within semiconductors toward memory producers with valuation floors",
+          "rationale": "While GPU leaders face export curbs and regulatory probes, strong cash-generating memory manufacturers like Micron offer better risk-reward on sector pullbacks.",
+          "tickers": [
+            "MU"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            6,
+            27,
+            31
+          ]
+        },
+        {
+          "recommendation": "Build selective Emerging Market equity positions (ex-China consumer)",
+          "rationale": "Unwinding of bearish EM options bets signals improving sentiment, supported by copper export relief in Congo and potential US Dollar reversal tailwinds.",
+          "tickers": [
+            "EEM",
+            "EMXC",
+            "FCX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            23,
+            39,
+            43
+          ]
+        },
+        {
+          "recommendation": "Add tactical exposure to UK Gilts and theatrical entertainment leaders",
+          "rationale": "UK's narrower-than-forecast fiscal deficit and potential disinflationary trends support UK sovereign bonds, while strong dual-blockbuster box office performance boosts cinema operators.",
+          "tickers": [
+            "IGLT.L",
+            "EWU",
+            "CNK",
+            "IMAX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            25,
+            38,
+            42
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Reduce overweight exposure to export-exposed AI chipmakers and leveraged AI credit",
+          "rationale": "Presidential signature pending on the AI chip export bill, the Singapore Megaspeed probe, Nscale's $45B site collapse, and $1T in upcoming AI debt heighten near-term valuation and credit spread risk.",
+          "tickers": [
+            "NVDA",
+            "SMH",
+            "HYG"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            6,
+            15,
+            17,
+            19,
+            27,
+            35,
+            40
+          ]
+        },
+        {
+          "recommendation": "Cut exposure to spot Bitcoin ETFs and China-reliant consumer multinationals",
+          "rationale": "Accelerating Bitcoin ETF outflows threaten a breakdown below $45,000, while Reckitt's guidance cut confirms persistent China demand headwinds.",
+          "tickers": [
+            "IBIT",
+            "FBTC",
+            "RKT.L",
+            "DEO"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            13,
+            32,
+            45
+          ]
+        },
+        {
+          "recommendation": "Hedge against crude-driven inflation and avoid near-term North American travel/bank volatility",
+          "rationale": "Rising oil prices are pressuring gold and reviving inflation fears, US winter storms and Canadian airport protests disrupt holiday travel, and Commerzbank faces leadership turnover.",
+          "tickers": [
+            "TIP",
+            "GLD",
+            "JETS",
+            "CBK.DE"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            5,
+            16,
+            24,
+            41
+          ]
+        },
+        {
+          "recommendation": "Stay cautious on Indian banks and EM sovereign credit issuance",
+          "rationale": "India's worst banking cash crunch since 2010 pressures near-term net interest margins and credit growth, coinciding with the first annual drop in EM bond sales in four years.",
+          "tickers": [
+            "INDA",
+            "INDY",
+            "EMB"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            12,
+            36
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Volatile and range-bound over the next 1-3 months. Year-end Santa Rally hopes are tempered by AI chip export curbs, semiconductor repricing, Bitcoin ETF outflows, and seasonal travel disruptions, though recent US equity strength and unwinding bearish EM bets limit deep downside.",
+      "long_term": "Cautiously constructive but more challenging over the next 6-12 months (2027). Equities face tighter valuation discipline as $1T in AI debt issuance tests credit markets, US SPR recovery (216M barrels starting 2027) reshapes oil balances, and markets navigate the tug-of-war between oil-led inflation risks and underlying disinflationary trends.",
+      "key_catalysts": [
+        "Presidential signing and implementation details of the Congressional AI chip export bill",
+        "Findings from Singapore's probe into Megaspeed and Nvidia's internal operational response",
+        "US SPR replenishment schedule (216M barrels starting next year) and Russian oil export trajectory",
+        "Reserve Bank of India liquidity intervention to ease the banking cash crunch",
+        "Commerzbank CEO succession and potential European banking M&A developments",
+        "Corporate Q4 earnings guidance for 2027, particularly China consumer demand and AI capex ROI"
+      ],
+      "watch_list": [
+        "Semiconductor index (SOX) reaction to US export rules and Asian market open",
+        "Bitcoin $45,000 technical support level and daily spot ETF net flows",
+        "WTI/Brent crude oil prices, US SPR inventory reports, and breakeven inflation expectations",
+        "US Dollar Index (DXY) reversal levels and Gold price support",
+        "AI corporate bond issuance spreads and data center construction/financing updates",
+        "Indian interbank overnight funding rates and EM sovereign bond primary issuance",
+        "Cocoa futures (Ecuador El Niño impact) and copper flows from DRC"
+      ],
+      "headline_sources": [
+        3,
+        6,
+        7,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        22,
+        23,
+        24,
+        27,
+        29,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.com/news/articles/cqlymmdy7djko",
+      "publishedAt": "2026-12-22T00:01:13Z"
+    },
+    {
+      "index": 2,
+      "headline": "Serum vitamin D levels and dental caries experience among Iranian adults: results from the PERSIAN Guilan Cohort Study",
+      "url": "https://www.nature.com/articles/s41598-026-60390-4?error=cookies_not_supported&code=4b0058dd-a960-4505-a21f-b0e3892253e8",
+      "publishedAt": "2026-12-21T23:47:46Z"
+    },
+    {
+      "index": 3,
+      "headline": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025 - AP News",
+      "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+      "publishedAt": "2026-12-21T08:59:00Z"
+    },
+    {
+      "index": 4,
+      "headline": "How to Keep Holiday Debt From Snowballing",
+      "url": "https://www.today.com/video/how-to-manage-debt-from-the-holiday-shopping-season-275647045850",
+      "publishedAt": "2026-12-21T14:22:26+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Workers at 4 major Canadian airports protest privatization plans",
+      "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593",
+      "publishedAt": "2026-12-21T23:48:35Z"
+    },
+    {
+      "index": 6,
+      "headline": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T22:06:56+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Russia's Oil Exports Slip to the Lowest in Six Weeks as Refinery Strikes Ease",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/russia-s-oil-exports-slip-to-the-lowest-in-six-weeks-as-refinery-strikes-ease",
+      "publishedAt": "2026-12-22T11:50:56+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Elon Musk and SpaceX deposit shares in Trump Accounts",
+      "url": "https://www.rnz.co.nz/news/world/3313509/elon-musk-and-spacex-deposit-shares-in-trump-accounts",
+      "publishedAt": "2026-12-21T23:51:44Z"
+    },
+    {
+      "index": 9,
+      "headline": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+      "publishedAt": "2026-12-22T04:40:03+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Jensen Huang's Holiday Note To Nvidia Staff",
+      "url": "https://www.ndtv.com/world-news/jensen-huangs-holiday-note-to-nvidia-staff-12496766",
+      "publishedAt": "2026-12-21T23:52:06Z"
+    },
+    {
+      "index": 11,
+      "headline": "Common business class belief you may have wrong",
+      "url": "https://www.nine.com.au/travel/australia/business-class-cleaning-dirtiest-parts-expert-20261222-p61ex9.html",
+      "publishedAt": "2026-12-21T23:55:56Z"
+    },
+    {
+      "index": 12,
+      "headline": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+      "publishedAt": "2026-12-22T07:12:16+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "Bitcoin's Slide Toward $45,000 Breaks Down as ETF Outflows Put 'Santa Rally' Out of Reach",
+      "url": "https://finance.biggo.com/news/7fac67fc-0d8a-4f0f-a9a2-0a2272628a5b",
+      "publishedAt": "2026-12-21T23:55:00Z"
+    },
+    {
+      "index": 14,
+      "headline": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship - AP News",
+      "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
+      "publishedAt": "2026-12-21T06:02:00Z"
+    },
+    {
+      "index": 15,
+      "headline": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+      "publishedAt": "2026-12-21T19:45:02+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Commerzbank CEO Offers to Step Down",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
+      "publishedAt": "2026-12-22T08:01:59+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+      "publishedAt": "2026-12-22T09:39:35+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Gap-intercalated contacts enable high-gain two-dimensional analog transistors",
+      "url": "https://www.nature.com/articles/s41467-026-81301-1?error=cookies_not_supported&code=5841b3c0-e272-4977-8915-d3520f4f53dc",
+      "publishedAt": "2026-12-21T23:47:53Z"
+    },
+    {
+      "index": 19,
+      "headline": "Nscale’s $45bn data centre suffered partial collapse days before work halt - Financial Times",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6\\\\u003d1",
+      "publishedAt": "2026-12-21T05:00:42Z"
+    },
+    {
+      "index": 20,
+      "headline": "Indonesia Has Now Seized 7 Million Hectares in Forestry Grab",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab",
+      "publishedAt": "2026-12-22T10:39:42+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "What Was Warren Buffett and Charlie Munger's Real Rule for Avoiding Lawsuits?",
+      "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/6209531735397982947",
+      "publishedAt": "2026-12-22T11:51:30.000000Z"
+    },
+    {
+      "index": 22,
+      "headline": "Cocoa Markets Misread El Niño Hit on Ecuador, Export Group Warns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/cocoa-markets-misread-el-nino-hit-on-ecuador-export-group-warns",
+      "publishedAt": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows",
+      "publishedAt": "2026-12-22T09:58:00+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "publishedAt": "2026-12-21T23:45:50+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
+      "publishedAt": "2026-12-20T22:31:56+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "What Did Warren Buffett Say Is the Real Measure of a Successful Life?",
+      "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/7322886896559140185",
+      "publishedAt": "2026-12-22T11:51:30.000000Z"
+    },
+    {
+      "index": 27,
+      "headline": "Congress clears AI chip export bill, sending it to Trump’s desk",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "publishedAt": "2026-12-21T21:34:35+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Trump boosts child investment accounts as parental sign-ups lag",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+      "publishedAt": "2026-12-21T21:08:19+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
+      "publishedAt": "2026-12-22T08:28:57+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Orchard restaurant calls out diners who allegedly skipped bill after 'toilet' trip: 'Don't take advantage of our trust'",
+      "url": "https://www.asiaone.com/singapore/orchard-restaurant-diners-left-without-paying-nomu",
+      "publishedAt": "2026-12-22T00:00:00Z"
+    },
+    {
+      "index": 31,
+      "headline": "Micron: Money Printer With A Floor (MU) - Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979256-micron-money-printer-with-a-floor",
+      "publishedAt": "2026-12-21T01:00:00Z"
+    },
+    {
+      "index": 32,
+      "headline": "Reckitt Shares Slump as China Slowdown Triggers Outlook Cut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+      "publishedAt": "2026-12-22T07:16:15+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "U.S. Strategic Petroleum Reserve Falls Below 260 Million Barrels to Lowest Since 1982; 172 Million Barrels Lent to Be Recovered as 216 Million Barrels Starting Next Year - BigGo Finance",
+      "url": "https://finance.biggo.com/news/5b5272b6-9754-46a3-8148-fede7fc8a508",
+      "publishedAt": "2026-12-21T23:55:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "Zelenskyy Names Gavrysh as Ukraine’s Next Ambassador to US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-names-gavrysh-as-ukraine-s-next-ambassador-to-us",
+      "publishedAt": "2026-12-22T11:28:13+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+      "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+      "publishedAt": "2026-12-21T04:10:12+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "Emerging-Market Bond Sales Set for First Drop in Four Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/emerging-market-bond-sales-set-for-first-drop-in-four-years",
+      "publishedAt": "2026-12-22T11:48:35+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T01:07:00Z"
+    },
+    {
+      "index": 38,
+      "headline": "UK Deficit Falls Below Forecast in Year-End Boost for Healey",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+      "publishedAt": "2026-12-22T07:08:32+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Congo Lifts Temporary Export Restrictions for Some Copper Firms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/congo-lifts-temporary-export-restrictions-for-some-copper-firms",
+      "publishedAt": "2026-12-22T09:26:27+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
+      "publishedAt": "2026-12-22T11:02:36+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "publishedAt": "2026-12-21T11:40:06+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
+      "publishedAt": "2026-12-22T09:51:19+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Is the US Dollar Index Preparing for a Possible Reversal?",
+      "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/6773701349173457201",
+      "publishedAt": "2026-12-22T11:51:30.000000Z"
+    },
+    {
+      "index": 44,
+      "headline": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "publishedAt": "2026-12-21T23:02:32+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
+      "publishedAt": "2026-12-22T10:08:49+00:00"
+    }
+  ]
+}
