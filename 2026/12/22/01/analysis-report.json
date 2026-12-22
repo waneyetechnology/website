@@ -1,0 +1,646 @@
+{
+  "analysis": {
+    "analysis_date": "December 22, 2026",
+    "analysis_time": "01:02",
+    "executive_summary": {
+      "key_highlights": [
+        "US equities extended momentum as the S&P 500 logged its strongest four-day tech-led rally since April 2025 and futures ticked higher, boosting Santa Claus rally odds despite muted Asian follow-through.",
+        "AI hardware and model leaders face sharp divergence: Micron surged on a major earnings beat, while Nvidia contends with Congressional AI chip export curbs, a Singapore probe into Megaspeed, and leadership scrutiny, and Anthropic slumped post-Nasdaq 100 inclusion amid user backlash.",
+        "Crude oil strength lifted Treasury yields and pressured gold ahead of US inflation data, reviving inflation concerns even as US retail gas prices fell to $3.34/gallon and a $300B LNG capex wave stoked oversupply fears.",
+        "Capital rotation bypassed digital assets as Bitcoin weakened during the equity rebound, while corporate M&A and capital-flow catalysts emerged in Imperial Brands' $38B bid talks and China's 36-bank offshore yuan framework.",
+        "Consumer and travel trends remain bifurcated: box office momentum and value-driven holiday dining contrast with severe US Christmas storm disruptions, household debt worries, and Gen X retirement stress."
+      ],
+      "market_sentiment_score": 64,
+      "overall_sentiment": "positive",
+      "headline_sources": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        17,
+        21,
+        22,
+        24,
+        29,
+        31,
+        32,
+        34,
+        35,
+        39,
+        40,
+        41,
+        45
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI Semiconductors",
+          "trend": "Bifurcated rally: memory and enterprise AI infrastructure outperform while flagship AI chip and model leaders face regulatory and positioning headwinds.",
+          "implications": "Micron's earnings beat reinforces strong AI memory demand and underpins the S&P 500's tech rebound, but Congressional passage of the AI chip export bill, Nvidia's revenue-sharing pivot, Singapore's Megaspeed probe, and Jensen Huang's internal apology elevate governance and margin risks. Anthropic's post-Nasdaq 100 selloff and 'Declaude' backlash highlight valuation sensitivity to ecosystem restrictions.",
+          "headline_sources": [
+            1,
+            4,
+            8,
+            10,
+            14,
+            24,
+            32,
+            38,
+            40,
+            41
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Near-term crude rally clashing with structural LNG oversupply fears and lower US retail gasoline prices.",
+          "implications": "Rising crude oil has pushed bond yields higher and weighed on gold ahead of US inflation data. Concurrently, a $300B global LNG investment wave raises medium-term glut risks, while TC Energy's C$5.8B Canadian gas pipeline plan favors fee-based midstream infrastructure over pure commodity beta.",
+          "headline_sources": [
+            6,
+            27,
+            29,
+            31,
+            35,
+            47,
+            48
+          ]
+        },
+        {
+          "sector": "Consumer, Media & Travel",
+          "trend": "Value-seeking consumers and event-driven entertainment demand offset by severe weather travel chaos and consumer credit strain.",
+          "implications": "Box office strength ('Dunesday' and IMAX up 4.5%) and value-oriented holiday dining (Dickey's) show resilient discretionary pockets, though IMAX appears stretched on valuation and Netflix faces post-dominance growth questions. Severe US winter storms threaten airline/travel revenues, while Imperial Brands' $38B sweetened bid underscores defensive staples M&A appetite.",
+          "headline_sources": [
+            3,
+            5,
+            7,
+            17,
+            26,
+            33,
+            34,
+            43,
+            45
+          ]
+        },
+        {
+          "sector": "Digital Assets & Global Macro/FX",
+          "trend": "Crypto decoupling downward from tech equities alongside active FX policy shifts and EM dispersion.",
+          "implications": "Bitcoin's weakness during an AI equity rebound signals tighter liquidity selectivity rather than broad risk-on speculation. Globally, China's 36-bank offshore yuan market-maker framework advances RMB internationalization, the RBNZ flagged weak NZD inflation risks, Korea is pursuing equity market reform, and Vista's 46% loss highlights emerging market hedge fund stress.",
+          "headline_sources": [
+            2,
+            13,
+            22,
+            42,
+            46,
+            50
+          ]
+        }
+      ],
+      "key_themes": [
+        "AI trade rotation from crowded leaders (Nvidia, Anthropic) toward earnings-backed memory and cybersecurity enablers",
+        "Escalating US export controls and geopolitical compliance scrutiny on semiconductor supply chains",
+        "Oil-driven inflation resurgence pressuring yields and gold ahead of US inflation prints",
+        "Year-end seasonality (Santa Claus rally and January Barometer) colliding with stretched valuations and low-liquidity holiday trading",
+        "Global capital market structural shifts: offshore yuan liquidity expansion, Korean market reform, and US youth investment account inflows"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        25,
+        29,
+        31,
+        37,
+        39,
+        40,
+        46,
+        49
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "AI Export Controls & Semiconductor Compliance Shock",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated single-stock exposure in export-sensitive GPU leaders, diversify into memory/cybersecurity software, and hedge semiconductor beta with protective puts.",
+        "headline_sources": [
+          4,
+          10,
+          32,
+          40
+        ]
+      },
+      {
+        "risk_factor": "Energy-Driven Inflation Re-acceleration & Higher Yields",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Reduce long-duration fixed income and unhedged gold exposure ahead of US CPI/PCE data; favor short-duration Treasuries and inflation-linked bonds.",
+        "headline_sources": [
+          27,
+          29,
+          31,
+          42
+        ]
+      },
+      {
+        "risk_factor": "Crowded AI Positioning & Sell-the-News Reversals",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid chasing index-inclusion spikes or high-multiple narratives; enforce disciplined profit-taking and focus on verified earnings beats.",
+        "headline_sources": [
+          7,
+          11,
+          14,
+          24,
+          38
+        ]
+      },
+      {
+        "risk_factor": "Geopolitical Escalation & Severe Weather Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Maintain liquidity buffers, underweight near-term US airline/travel exposure, and monitor defense/energy hedges against broader conflict risks.",
+        "headline_sources": [
+          17,
+          28,
+          43
+        ]
+      },
+      {
+        "risk_factor": "Medium-Term LNG Oversupply & Capex Overhang",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Favor contracted midstream pipeline operators over unhedged LNG developers exposed to the $300B capacity buildout.",
+        "headline_sources": [
+          6,
+          48
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Rotate AI exposure toward memory and cybersecurity beneficiaries",
+          "rationale": "Micron's earnings beat validates AI infrastructure demand outside GPU bottlenecks, while Nadella's push for broad AI cyber-defense adoption expands enterprise software TAM.",
+          "tickers": [
+            "MU",
+            "MSFT",
+            "CRWD"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            1,
+            8,
+            41
+          ]
+        },
+        {
+          "recommendation": "Allocate to fee-based North American gas midstream over pure-play LNG",
+          "rationale": "TC Energy's C$5.8B pipeline expansion captures volume growth with stable cash flows while insulating portfolios from $300B LNG glut risks.",
+          "tickers": [
+            "TRP",
+            "AMLP"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            6,
+            48
+          ]
+        },
+        {
+          "recommendation": "Capture event-driven M&A and equity reform catalysts",
+          "rationale": "Imperial Brands' sweetened $38B bid offers merger-arbitrage/defensive value upside, while Korea's leadership push to fix its stock market supports selective Value-Up exposure.",
+          "tickers": [
+            "IMBBY",
+            "EWY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            34,
+            46
+          ]
+        },
+        {
+          "recommendation": "Maintain selective US large-cap exposure for Santa Claus rally seasonality",
+          "rationale": "The S&P 500's strongest four-day rally since April 2025 and positive futures support tactical year-end upside, backed by rising long-term retail investment flows.",
+          "tickers": [
+            "SPY",
+            "QQQ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            21,
+            37,
+            39,
+            49
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Trim or hedge export-exposed AI semiconductor leaders",
+          "rationale": "Congressional export curbs heading to the President's desk, Singapore's Megaspeed probe, and internal Nvidia leadership friction create asymmetric headline risk.",
+          "tickers": [
+            "NVDA",
+            "SMH"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            10,
+            32,
+            40
+          ]
+        },
+        {
+          "recommendation": "Shorten bond duration and pause gold additions before US inflation data",
+          "rationale": "Crude oil strength is pushing yields higher and pressuring gold; short-duration Treasuries and TIPS protect capital if inflation surprises to the upside.",
+          "tickers": [
+            "SHY",
+            "TIP",
+            "GLD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            29,
+            31,
+            42
+          ]
+        },
+        {
+          "recommendation": "Avoid chasing stretched entertainment multiples and lagging crypto",
+          "rationale": "IMAX's post-rally valuation looks extended, Netflix faces growth-next-act scrutiny, and Bitcoin's failure to participate in the tech rebound signals weak near-term risk appetite in digital assets.",
+          "tickers": [
+            "IMAX",
+            "NFLX",
+            "BTC-USD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            2,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Constructive but volatile over the next 1-3 months: strong S&P 500 momentum and year-end seasonality favor a near-term Santa Claus rally, though upside will be tested by upcoming US inflation data, rising oil-linked yields, thin holiday liquidity, and regulatory overhangs on AI chip exporters. Base case: modest equity grind higher with sharp sector dispersion; bear case: hotter inflation and export-curb retaliation trigger a quick reversal of the four-day tech rally.",
+      "long_term": "Cautiously optimistic over 6-12 months: AI capital spending continues to broaden beyond GPUs into memory, infrastructure, and cybersecurity, while policy initiatives (Trump child investment accounts and corporate gifts like SpaceX's potential $20B contribution) add structural long-term equity inflows. However, 2027 returns will hinge on navigating US-China tech decoupling, absorbing the $300B LNG supply wave, and managing persistent inflation and geopolitical tail risks.",
+      "key_catalysts": [
+        "Upcoming US inflation data release and Treasury yield reaction",
+        "Presidential signature and implementation details of the Congressional AI chip export bill",
+        "Santa Claus rally follow-through and January Barometer signals for 2027",
+        "Singapore's Megaspeed investigation findings and Nvidia revenue-sharing rollout",
+        "Outcome of Imperial Brands' $38B acquisition bid and SpiceJet investor rescue talks",
+        "Rollout of China's 36-bank offshore yuan conversion framework"
+      ],
+      "watch_list": [
+        "US inflation prints and 10-year Treasury yield breakout levels",
+        "Crude oil trajectory versus US retail gas prices ($3.34/gal) and gold support",
+        "NVDA, MU, and Nasdaq 100 breadth following Anthropic's post-inclusion drop",
+        "Bitcoin (BTC) correlation breakdown versus US tech equities",
+        "NZD and global central bank inflation rhetoric (RBNZ) alongside offshore CNH liquidity",
+        "Holiday consumer credit stress and US winter storm economic impact"
+      ],
+      "headline_sources": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        17,
+        25,
+        26,
+        28,
+        29,
+        31,
+        34,
+        35,
+        37,
+        39,
+        40,
+        42,
+        43,
+        49
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+      "publishedAt": "2026-12-20T18:46:35Z"
+    },
+    {
+      "index": 2,
+      "headline": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
+      "publishedAt": "2026-12-21T13:13:58+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Netflix Conquered Everything But What’s Next? ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/netflix-conquered-everything-but-what-s-next-video",
+      "publishedAt": "2026-12-21T22:32:30+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html",
+      "publishedAt": "2026-12-20T21:07:03Z"
+    },
+    {
+      "index": 5,
+      "headline": "Dickey’s Barbecue Pit Sells Over 34,000 Pounds of Holiday Meats as Consumers Prioritize Value and Convenience",
+      "url": "https://www.restaurantnews.com/dickeys-barbecue-pit-smokin-holiday-sales-slow-smoked-holiday-feasts-122126/",
+      "publishedAt": "2026-12-22T00:42:01.000000Z"
+    },
+    {
+      "index": 6,
+      "headline": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+      "publishedAt": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Imax (IMAX) Up 4.5%, GF Value Says Overvalued",
+      "url": "https://www.gurufocus.com/news/9266744/imax-imax-up-45-gf-value-says-overvalued",
+      "publishedAt": "2026-12-22T00:29:27.000000Z"
+    },
+    {
+      "index": 8,
+      "headline": "Micron CEO drops a bombshell after Micron’s huge earnings beat - TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected",
+      "publishedAt": "2026-12-20T18:40:56Z"
+    },
+    {
+      "index": 9,
+      "headline": "Exclusive | The half-mile of hell plaguing SoCal’s $1.3B ultra-luxe new airport: ‘Shocked to see it’ - New York Post",
+      "url": "https://nypost.com/2026/12/20/us-news/filthy-la-homeless-rvs-line-metrolink-walk-to-new-1-3b-burbank-airport-terminal/",
+      "publishedAt": "2026-12-20T19:00:00Z"
+    },
+    {
+      "index": 10,
+      "headline": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+      "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+      "publishedAt": "2026-12-21T04:10:12+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
+      "publishedAt": "2026-12-20T18:29:42Z"
+    },
+    {
+      "index": 12,
+      "headline": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026 - The Conversation",
+      "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+      "publishedAt": "2026-12-20T19:08:52Z"
+    },
+    {
+      "index": 13,
+      "headline": "Offshore Yuan Conversion Framework; 36 Banks Appointed as Market Makers — BigGo Finance",
+      "url": "https://finance.biggo.com/news/ce1ad5c3-93c3-49b0-a1fc-096ecacaedea",
+      "publishedAt": "2026-12-21T12:55:00Z"
+    },
+    {
+      "index": 14,
+      "headline": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+      "publishedAt": "2026-12-21T15:30:52+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Stagwell Sells Brands Ads Only Bots Will Read",
+      "url": "https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "index": 16,
+      "headline": "Nanaimo workplace fraudster avoids jail, ordered to pay back $133K",
+      "url": "https://nanaimonewsnow.com/2026/12/21/nanaimo-workplace-fraudster-avoids-jail-ordered-to-pay-back-133k/",
+      "publishedAt": "2026-12-21T12:46:05Z"
+    },
+    {
+      "index": 17,
+      "headline": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "publishedAt": "2026-12-21T11:40:06+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "What Is New Year, New You?",
+      "url": "https://ryanholiday.net/what-is-new-year-new-you/",
+      "publishedAt": "2026-12-22T00:44:33.000000Z"
+    },
+    {
+      "index": 19,
+      "headline": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "publishedAt": "2026-12-20T22:23:56Z"
+    },
+    {
+      "index": 20,
+      "headline": "OpenAI CEO Sam Altman spends $30M on sprawling Napa Valley compound with doomsday bunker",
+      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Stock futures tick higher after Wall Street posts winning week: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-21T00:23:00Z"
+    },
+    {
+      "index": 22,
+      "headline": "Asian Stocks Muted in Early Trade After US Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T22:06:56+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "New Hero Mopeds Patented In India - Bajaj Yulu, TVS XL Rivals",
+      "url": "https://www.rushlane.com/new-hero-mopeds-patented-in-india-bajaj-yulu-tvs-xl-rivals-12563725.html",
+      "publishedAt": "2026-12-21T12:53:44Z"
+    },
+    {
+      "index": 24,
+      "headline": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/",
+      "publishedAt": "2026-12-20T22:14:08Z"
+    },
+    {
+      "index": 25,
+      "headline": "What is the 'January Barometer' and can it predict the stock market in 2027?",
+      "url": "https://www.euronews.com/2026/12/21/what-is-the-january-barometer-and-can-it-predict-the-stock-market-in-2027",
+      "publishedAt": "2026-12-21T12:50:23Z"
+    },
+    {
+      "index": 26,
+      "headline": "How to Keep Holiday Debt From Snowballing",
+      "url": "https://www.today.com/video/how-to-manage-debt-from-the-holiday-shopping-season-275647045850",
+      "publishedAt": "2026-12-21T14:22:26+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "publishedAt": "2026-12-21T23:02:32+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Historian Adam Tooze: Are We on the Brink of Another World War?",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
+      "publishedAt": "2026-12-21T20:28:45+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "publishedAt": "2026-12-20T23:44:11+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Best of Bloomberg Women, Money & Power 2026",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/best-of-bloomberg-women-money-power-2026-video",
+      "publishedAt": "2026-12-21T22:06:15+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "publishedAt": "2026-12-21T23:45:50+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+      "publishedAt": "2026-12-21T19:45:02+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Gen X is freaking out about retirement",
+      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/21/gen-x-is-freaking-out-about-retirement/93298444007/",
+      "publishedAt": "2026-12-21T12:54:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "Imperial Brands considers sweetened $38 billion bid",
+      "url": "https://www.rte.ie/news/business/2026/1221/1603603-altria-japan-tobacco-submit-4th-bid-for-imperial-brands/",
+      "publishedAt": "2026-12-21T12:43:17Z"
+    },
+    {
+      "index": 35,
+      "headline": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails - Fox Business",
+      "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
+      "publishedAt": "2026-12-20T19:20:00Z"
+    },
+    {
+      "index": 36,
+      "headline": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
+      "publishedAt": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Trump boosts child investment accounts as parental sign-ups lag",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+      "publishedAt": "2026-12-21T21:08:19+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Anthropic Restricts Claude From Training Help",
+      "url": "https://www.briefs.co/news/anthropic-blocks-claude-from-aiding-new-ai-model-training-in/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "index": 39,
+      "headline": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-20T22:04:44+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Congress clears AI chip export bill, sending it to Trump’s desk",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "publishedAt": "2026-12-21T21:34:35+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+      "publishedAt": "2026-12-21T13:48:08+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
+      "publishedAt": "2026-12-21T20:50:07+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "SpiceJet not shutting down, in advanced talks with 3 investors, chairman Ajay Singh tells employees",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms?from=mdr",
+      "publishedAt": "2026-12-21T12:52:11Z"
+    },
+    {
+      "index": 44,
+      "headline": "Odd Lots: Why the T-34 Tank Is So Important in World History",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video",
+      "publishedAt": "2026-12-21T20:49:50+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
+      "publishedAt": "2026-12-20T22:31:56+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+      "publishedAt": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "index": 47,
+      "headline": "Latest Oil Market News and Analysis for Dec. 21",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+      "publishedAt": "2026-12-20T23:05:12+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
+      "publishedAt": "2026-12-21T20:29:38+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+      "publishedAt": "2026-12-21T19:58:44+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "After 46% Loss in 2026, Brazil Hedge Fund Vista Turns to XP Pact",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact",
+      "publishedAt": "2026-12-21T21:07:27+00:00"
+    }
+  ]
+}
