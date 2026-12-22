@@ -1,0 +1,680 @@
+{
+  "analysis": {
+    "analysis_date": "December 22, 2026",
+    "analysis_time": "08:03",
+    "executive_summary": {
+      "key_highlights": [
+        "US Congress passed sweeping AI chip export curbs targeting China, sending the bill to President Trump and triggering a selloff across Asian semiconductor equities.",
+        "Nvidia faces compounding governance and legal pressure as Singapore probes Megaspeed and CEO Jensen Huang apologizes to staff for personal failings.",
+        "AI infrastructure and monetization skepticism is rising after a partial collapse halted work at Nscale's $45bn data center and doubts persist around OpenAI and Meta business models.",
+        "Rising crude oil prices and Middle East geopolitical talks (Israel's Eisenkot meeting Trump on Iran) are reviving inflation risks and pushing gold lower.",
+        "Macro divergence widens globally: Indian banks face their tightest cash crunch since 2010 on tax drains, China demand weakness hit Reckitt's outlook, and UK Q3 GDP was revised lower to 0.6% despite supportive UK budget deficit figures for gilts.",
+        "Capital is rotating out of stretched tech into cyclical real assets, including European diversified miners, copper near $12,000/ton, and European defense consolidation."
+      ],
+      "market_sentiment_score": 38,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        18,
+        19,
+        21,
+        26,
+        30,
+        31,
+        34,
+        38,
+        39,
+        40,
+        42
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Semiconductors & AI Technology",
+          "trend": "Sharp risk-off rotation driven by US-China export controls, Nvidia scandal headlines, and AI execution setbacks.",
+          "implications": "Near-term multiple compression across Nvidia, Asian chipmakers, and AI data-center buildouts as regulatory probes, export compliance costs, and ROI scrutiny outweigh growth narratives.",
+          "headline_sources": [
+            4,
+            5,
+            6,
+            8,
+            11,
+            12,
+            13,
+            18,
+            19,
+            27,
+            33,
+            38
+          ]
+        },
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Crude oil rally and copper holding near $12,000/ton are driving rotation into European miners while pressuring gold.",
+          "implications": "Higher energy costs reintroduce inflation and rate-cut uncertainty, hurting non-yielding precious metals while supporting energy producers, diversified miners, and spot-oriented lithium sellers like PLS.",
+          "headline_sources": [
+            1,
+            31,
+            34,
+            40,
+            42,
+            45
+          ]
+        },
+        {
+          "sector": "Financials & Sovereign Debt",
+          "trend": "Divergent liquidity and fiscal backdrops: severe banking cash crunch in India versus constructive UK gilt issuance dynamics.",
+          "implications": "Indian banks face tighter funding spreads and heavier bond issuance (e.g., SBI's ₹10,000-crore infra bond), whereas lower UK borrowing offers near-term yield stability for gilts alongside growing cross-border derivatives activity in India's low-tax hub.",
+          "headline_sources": [
+            9,
+            10,
+            16,
+            20,
+            26,
+            32
+          ]
+        },
+        {
+          "sector": "Defense & Geopolitics",
+          "trend": "Accelerating European defense M&A on NATO's eastern flank alongside elevated US-Iran diplomatic focus.",
+          "implications": "Structural rearmament demand supports European defense valuations (highlighted by PGZ's takeover plans), while Middle East talks keep a geopolitical risk premium embedded in oil.",
+          "headline_sources": [
+            7,
+            30,
+            34
+          ]
+        },
+        {
+          "sector": "Consumer, Retail & UK Real Estate",
+          "trend": "Bifurcated demand marked by weak China consumption, lagging UK homebuilders, US holiday debt/storm disruptions, and selective entertainment wins.",
+          "implications": "Multinationals reliant on China (Reckitt) and rate-sensitive UK builders face earnings headwinds, while box-office strength and restructured retail licensing models show pockets of resilience.",
+          "headline_sources": [
+            2,
+            14,
+            15,
+            17,
+            21,
+            29,
+            39,
+            44
+          ]
+        }
+      ],
+      "key_themes": [
+        "US-China semiconductor decoupling and regulatory enforcement",
+        "AI capex execution risk and business model scrutiny",
+        "Energy-led inflation resurgence pressuring gold",
+        "Sector rotation from crowded tech into diversified mining and defense",
+        "Emerging market liquidity stress in India and slowing CEE equity momentum in Hungary",
+        "UK macro divergence: resilient gilts vs. sluggish housebuilding and revised GDP"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        18,
+        19,
+        21,
+        26,
+        29,
+        31,
+        33,
+        34,
+        37,
+        38,
+        40,
+        42
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "US-China AI Chip Curbs & Nvidia Compliance Fallout",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim overweight semiconductor positions, cap single-stock Nvidia exposure, and use index puts or sector hedges.",
+        "headline_sources": [
+          4,
+          5,
+          8,
+          12,
+          18,
+          19,
+          27,
+          33,
+          34,
+          38
+        ]
+      },
+      {
+        "risk_factor": "Oil-Driven Inflation Revival & Middle East Escalation",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Maintain energy equity exposure as an inflation hedge and limit duration or unhedged gold exposure if real yields rise.",
+        "headline_sources": [
+          1,
+          30,
+          31,
+          34
+        ]
+      },
+      {
+        "risk_factor": "AI Infrastructure Delays & Monetization Disappointment",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Favor cash-generative software and diversified tech over speculative AI data-center and model-heavy plays.",
+        "headline_sources": [
+          6,
+          11,
+          13
+        ]
+      },
+      {
+        "risk_factor": "Indian Banking Liquidity Crunch",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Defer adding to rate-sensitive Indian lenders until central bank liquidity operations normalize funding conditions.",
+        "headline_sources": [
+          9,
+          16
+        ]
+      },
+      {
+        "risk_factor": "China Consumer Weakness & UK Growth Drag",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid European consumer staples with heavy China revenue reliance and underweight UK homebuilders.",
+        "headline_sources": [
+          14,
+          21,
+          29,
+          39
+        ]
+      },
+      {
+        "risk_factor": "US Holiday Debt Strain & Severe Weather Disruptions",
+        "impact": "Low",
+        "likelihood": "Medium",
+        "mitigation": "Stay selective on US airlines and subprime consumer credit heading into Q1 earnings.",
+        "headline_sources": [
+          2,
+          15
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Rotate into European diversified miners and copper producers",
+          "rationale": "Investors are buying depressed European mining valuations while tight supply keeps copper near $12,000/ton.",
+          "tickers": [
+            "RIO",
+            "GLEN.L",
+            "COPX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            40,
+            42
+          ]
+        },
+        {
+          "recommendation": "Add integrated energy equities as an inflation and geopolitical hedge",
+          "rationale": "Crude oil momentum and US-Israel talks on Iran create upside asymmetry for energy cash flows while reviving inflation risk.",
+          "tickers": [
+            "XLE",
+            "XOM",
+            "CVX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            30,
+            31,
+            34
+          ]
+        },
+        {
+          "recommendation": "Build long-term exposure to European NATO defense contractors",
+          "rationale": "Eastern Flank rearmament and M&A ambitions like PGZ's point to multi-year defense budget tailwinds.",
+          "tickers": [
+            "RHM.DE",
+            "BA.L",
+            "EUAD"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            7,
+            34
+          ]
+        },
+        {
+          "recommendation": "Accumulate UK sovereign bonds (gilts)",
+          "rationale": "An undershooting UK budget deficit and softer revised Q3 GDP reduce fiscal supply pressure and support fixed-income prices.",
+          "tickers": [
+            "IGLT.L"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            10,
+            21,
+            26,
+            39
+          ]
+        },
+        {
+          "recommendation": "Take selective exposure to spot-leveraged lithium producers",
+          "rationale": "Australian miner PLS shifting more volume into the spot market signals improving pricing confidence in battery metals.",
+          "tickers": [
+            "PLS.AX",
+            "LIT"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            45
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Reduce semiconductor concentration and hedge Nvidia downside",
+          "rationale": "Pending Trump signature on China chip curbs, Singapore's Megaspeed probe, and leadership controversy heighten near-term drawdown risk.",
+          "tickers": [
+            "NVDA",
+            "SMH",
+            "SOXX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            5,
+            8,
+            12,
+            18,
+            19,
+            27,
+            33,
+            38
+          ]
+        },
+        {
+          "recommendation": "Trim speculative AI infrastructure and high-capex model plays",
+          "rationale": "Nscale's $45bn data center halt and ongoing AI monetization doubts increase execution and valuation risk.",
+          "tickers": [
+            "META",
+            "AIQ"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            6,
+            11,
+            13
+          ]
+        },
+        {
+          "recommendation": "Underweight China-exposed consumer staples and UK homebuilders",
+          "rationale": "Falling Chinese demand is driving guidance cuts at Reckitt, while weak housebuilding drags UK GDP and equity performance.",
+          "tickers": [
+            "RKT.L",
+            "PSN.L",
+            "TW.L"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            14,
+            21,
+            29
+          ]
+        },
+        {
+          "recommendation": "Stay cautious on Indian banks and trim gold exposure",
+          "rationale": "India's worst banking cash crunch since 2010 pressures near-term funding costs, while oil-driven inflation fears weigh on gold.",
+          "tickers": [
+            "INDA",
+            "SBIN.NS",
+            "GLD"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            9,
+            16
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Volatile and defensive over the next 1-3 months as markets price in imminent US chip export curbs, Nvidia probe developments, oil-driven inflation risks, and year-end rotation out of crowded tech into commodities and gilts.",
+      "long_term": "Constructive for real assets, defense, and quality fixed income over 6-12 months; AI equities will require clearer ROI and governance stability to regain leadership, while emerging markets like Hungary face moderating gains into 2027.",
+      "key_catalysts": [
+        "President Trump's expected signing and implementation timeline for the China AI chip export curb bill",
+        "Findings from Singapore's Megaspeed investigation and Nvidia's corporate governance response",
+        "Outcome of Israel's Eisenkot meeting with Trump regarding Iran and Middle East supply risks",
+        "Reserve Bank of India liquidity injections and reception of SBI's ₹10,000-crore infrastructure bond issue",
+        "Crude oil price trajectory and upcoming inflation prints impacting central bank rate paths"
+      ],
+      "watch_list": [
+        "NVDA and Asian semiconductor index flows following US export bill enactment",
+        "Brent/WTI crude oil prices, gold spot performance, and breakeven inflation expectations",
+        "Copper price action around the $12,000/ton technical threshold and lithium spot pricing",
+        "Indian interbank call rates and banking system liquidity deficit",
+        "UK gilt yields, FTSE 100 homebuilder sentiment, and China consumer demand indicators"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        16,
+        18,
+        19,
+        21,
+        26,
+        27,
+        30,
+        31,
+        33,
+        34,
+        37,
+        38,
+        40,
+        42,
+        45
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "publishedAt": "2026-12-21T23:45:50+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "How to Keep Holiday Debt From Snowballing",
+      "url": "https://www.today.com/video/how-to-manage-debt-from-the-holiday-shopping-season-275647045850",
+      "publishedAt": "2026-12-21T14:22:26+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation – A systematic review",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364688",
+      "publishedAt": "2026-12-21T19:58:05Z"
+    },
+    {
+      "index": 4,
+      "headline": "Congress clears AI chip export bill, sending it to Trump’s desk",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "publishedAt": "2026-12-21T21:34:35+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Asian Chip Stocks Drop as Investors Rotate Away: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T22:06:56+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress",
+      "url": "https://www.fool.com/investing/2026/12/21/openai-s-skydive-and-meta-s-muse-charm-prove-ai-s-business-model-is-still-a-work-in-progress/",
+      "publishedAt": "2026-12-21T20:00:02Z"
+    },
+    {
+      "index": 7,
+      "headline": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+      "publishedAt": "2026-12-22T06:00:00+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "US Senate passes chip export controls amid Nvidia scandal - Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "publishedAt": "2026-12-21T01:50:30Z"
+    },
+    {
+      "index": 9,
+      "headline": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+      "publishedAt": "2026-12-22T07:12:16+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "UK Budget Deficit Undershoots as Student Loans Boost Receipts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+      "publishedAt": "2026-12-22T07:08:32+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Nscale’s $45bn data centre suffered partial collapse days before work halt - Financial Times",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6\\\\u003d1",
+      "publishedAt": "2026-12-21T05:00:42Z"
+    },
+    {
+      "index": 12,
+      "headline": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/",
+      "publishedAt": "2026-12-21T00:49:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.myjoyonline.com/openai-shuts-down-ai-model-after-it-created-virtual-world-for-wedding/",
+      "publishedAt": "2026-12-21T19:57:28Z"
+    },
+    {
+      "index": 14,
+      "headline": "Reckitt Trims Revenue Outlook on Falling Demand in China",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+      "publishedAt": "2026-12-22T07:16:15+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "publishedAt": "2026-12-21T11:40:06+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "SBI eyes ₹10,000-crore infrastructure bond issue after 2-year hiatus",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-eyes-10000-crore-infrastructure-bond-issue-after-2-year-hiatus/article71844209.ece",
+      "publishedAt": "2026-12-22T07:40:27.000000Z"
+    },
+    {
+      "index": 17,
+      "headline": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
+      "publishedAt": "2026-12-20T22:31:56+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "US Passes Sweeping Chip Curbs Aimed at China",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+      "publishedAt": "2026-12-22T05:59:49+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News",
+      "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+      "publishedAt": "2026-12-21T04:10:00Z"
+    },
+    {
+      "index": 20,
+      "headline": "CITIC Securities Unit Debuts Stock Futures in India Low-Tax Hub",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
+      "publishedAt": "2026-12-21T14:16:49+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "FTSE 100 Live: UK GDP Revised Lower in Third Quarter as Housebuilding Drags",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+      "publishedAt": "2026-12-22T06:54:49+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Interact Review 2026: Pricing, Pros & Cons",
+      "url": "https://leadchangegroup.com/software/interact/",
+      "publishedAt": "2026-12-22T07:49:32.000000Z"
+    },
+    {
+      "index": 23,
+      "headline": "Intestinal fatty acid-binding protein is detectable in stool samples from post-cardiac arrest patients with suspected intestinal ischaemia",
+      "url": "https://www.nature.com/articles/s41598-026-85184-6?error=cookies_not_supported&code=d4cdad9e-934c-4efc-8221-bdbb804eb6a7",
+      "publishedAt": "2026-12-21T19:58:37Z"
+    },
+    {
+      "index": 24,
+      "headline": "Radiant World Founder on Fraud Allegations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+      "publishedAt": "2026-12-22T07:14:46+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Soluble collectin-10 functionally links extracellular pathogen recognition to autophagy-NF-κB signaling via miR-132b-5p-mediated regulation",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014855",
+      "publishedAt": "2026-12-21T19:56:04Z"
+    },
+    {
+      "index": 26,
+      "headline": "UK Borrowing Figures Offer Support for Gilt Market",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
+      "publishedAt": "2026-12-22T07:57:00+00:00"
+    },
+    {
+      "index": 27,
+      "headline": "US Chip Curb Bill Heads to Trump After House Passage ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+      "publishedAt": "2026-12-22T05:34:14+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Global epidemiological trends of rheumatoid arthritis: A systematic analysis based on Global Burden of Disease data from 1990 to 2023",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364307",
+      "publishedAt": "2026-12-21T19:58:05Z"
+    },
+    {
+      "index": 29,
+      "headline": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+      "publishedAt": "2026-12-22T06:15:00+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Israel’s Eisenkot to Meet Trump Later Tuesday",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+      "publishedAt": "2026-12-22T07:07:19+00:00"
+    },
+    {
+      "index": 31,
+      "headline": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "publishedAt": "2026-12-21T23:02:32+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Trump boosts child investment accounts as parental sign-ups lag",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+      "publishedAt": "2026-12-21T21:08:19+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-21T01:07:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+      "publishedAt": "2026-12-22T07:09:19+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "The impact of adjuvant HPV vaccination on quality of life in women treated for CIN 2-3",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364537",
+      "publishedAt": "2026-12-21T20:00:07Z"
+    },
+    {
+      "index": 36,
+      "headline": "Decellularized plant-based scaffolds for in vitro cell culture and high-resolution microscopy",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363746",
+      "publishedAt": "2026-12-21T19:58:05Z"
+    },
+    {
+      "index": 37,
+      "headline": "Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index",
+      "publishedAt": "2026-12-22T05:30:00+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+      "publishedAt": "2026-12-21T19:45:02+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "UK Economy Expands 0.6% In Q3",
+      "url": "https://www.rttnews.com/story.aspx?Id=3724889",
+      "publishedAt": "2026-12-22T07:44:19.000000Z"
+    },
+    {
+      "index": 40,
+      "headline": "Investors Bet on European Diversified Mining Stocks After Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+      "publishedAt": "2026-12-22T06:32:07+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015012",
+      "publishedAt": "2026-12-21T19:58:07Z"
+    },
+    {
+      "index": 42,
+      "headline": "Copper Wavers Near $12,000 a Ton as Traders Weigh Supply Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+      "publishedAt": "2026-12-22T03:43:20+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "Nanobody-based affinity tools for probing dysferlin and its interactome",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364496",
+      "publishedAt": "2026-12-21T19:58:06Z"
+    },
+    {
+      "index": 44,
+      "headline": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers - WSJ",
+      "url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3",
+      "publishedAt": "2026-12-21T01:00:00Z"
+    },
+    {
+      "index": 45,
+      "headline": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+      "publishedAt": "2026-12-22T04:33:58+00:00"
+    }
+  ]
+}
