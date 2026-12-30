@@ -1,0 +1,731 @@
+{
+  "analysis": {
+    "analysis_date": "December 30, 2026",
+    "analysis_time": "16:03",
+    "executive_summary": {
+      "key_highlights": [
+        "US equities slipped into year-end as tech stocks sold off on AI jitters, investors awaited Fed minutes for rate clues, and markets weighed US military strikes on Cuba.",
+        "Geopolitical fallout from Cuba is actively disrupting energy logistics—forcing LNG tankers away from the Florida Straits—and complicating US-Canada tariff negotiations.",
+        "The AI sector faces a tug-of-war between heavy debt-funded capex (Oracle seeking up to $16B for OpenAI chips) and escalating legal, security, and regulatory scrutiny (Congressional CEO hearings, FBI probe into Google AI theft, Singapore Nvidia chip-smuggling charges).",
+        "The US dollar is capping its best year since 2024 on sustained rate support while gold holds steady; industrial metals are diverging as Codelco's output miss tightens copper while aluminum shifts into surplus.",
+        "A K-shaped corporate divide is widening: inflation and debt costs are driving restaurant franchisee bankruptcies and holiday return drag, whereas Asia-Pacific capital flows remain active via China's expanded 2027 NEV subsidies, SMFG's $5.7B Yes Bank deal, and India's Tata listing reform."
+      ],
+      "market_sentiment_score": 42,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        3,
+        5,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        37,
+        38,
+        40,
+        41,
+        43,
+        47,
+        50
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Near-term pullback driven by AI valuation jitters, regulatory hearings, export-control enforcement, and security controversies despite aggressive debt-funded capex.",
+          "implications": "Elevated volatility and multiple compression risk for mega-cap tech and semiconductors ahead of Congressional testimony, while multi-billion-dollar AI chip borrowing (e.g., Oracle's $16B plan) reshapes corporate credit markets.",
+          "headline_sources": [
+            3,
+            18,
+            38,
+            43,
+            47,
+            49,
+            50
+          ]
+        },
+        {
+          "sector": "Energy & Maritime Logistics",
+          "trend": "Geopolitical risk premiums are rising as US strikes on Cuba force LNG tankers to bypass the Florida Straits alongside heightened security threats in Mozambique.",
+          "implications": "Higher marine insurance, longer transit routes, and near-term LNG and oil price volatility, favoring geographically insulated energy producers and flexible LNG carriers.",
+          "headline_sources": [
+            7,
+            11,
+            24,
+            27,
+            34
+          ]
+        },
+        {
+          "sector": "Materials & Commodities",
+          "trend": "Sharp divergence: gold steadies ahead of Fed minutes and copper tightens on Codelco's output shortfall, while aluminum slumps on a shift from shortage to surplus.",
+          "implications": "Supports selective positioning in copper miners and gold hedges while pressuring aluminum smelters; LatAm materials issuers like CSN are actively selling non-core assets ($1.2B) to shore up liquidity.",
+          "headline_sources": [
+            1,
+            5,
+            12,
+            33
+          ]
+        },
+        {
+          "sector": "Financials & Capital Markets",
+          "trend": "Macro event-derivatives competition is heating up (ICE vs. Kalshi), AI bond underwriting is shifting league tables (BMO at a 20-year low), and cross-border Asian banking M&A is accelerating (SMFG's $5.7B Yes Bank takeover) while crypto M&A faces regulatory blocks in South Korea.",
+          "implications": "Major exchanges and top US debt underwriters stand to capture fee growth; Asia-Pacific bank consolidation offers value, whereas regulated crypto deals face elevated approval risk.",
+          "headline_sources": [
+            2,
+            17,
+            29,
+            35,
+            43
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary & Autos",
+          "trend": "Deepening K-shaped bifurcation: debt-laden restaurant franchisees face bankruptcies and retailers absorb costly holiday returns, while Starbucks builds turnaround momentum; in EVs, China boosts 2027 NEV subsidies as US regulators expand Tesla door-handle probes to all five models.",
+          "implications": "Credit stress threatens leveraged dining and retail operators; Chinese EV makers gain a clear policy tailwind relative to US EV peers facing safety and recall overhangs.",
+          "headline_sources": [
+            22,
+            25,
+            26,
+            28,
+            31,
+            36,
+            41
+          ]
+        },
+        {
+          "sector": "Airlines & Insurance",
+          "trend": "A severe East Coast nor'easter causing flooding and fatalities coincides with high-profile aviation safety incidents involving United and Delta.",
+          "implications": "Short-term operational disruptions and headline risk for US airlines alongside elevated Q4/Q1 catastrophe claims exposure for East Coast P&C insurers.",
+          "headline_sources": [
+            16,
+            23,
+            30,
+            45
+          ]
+        }
+      ],
+      "key_themes": [
+        "Year-end equity caution ahead of Fed minutes amid a strong US dollar capping its best year since 2024",
+        "US-Cuba conflict fallout disrupting Florida Straits LNG transit and threatening US-Canada tariff talks",
+        "Debt-fueled AI infrastructure boom colliding with Congressional oversight, IP theft probes, and chip export crackdowns",
+        "K-shaped corporate economy separating cash-rich leaders from inflation- and debt-stressed operators",
+        "Commodity divergence between copper supply deficits/gold stability and aluminum oversupply",
+        "Asia-Pacific capital rotation led by China's 2027 NEV stimulus, Japan-India banking M&A, and India's Tata listing reform"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        43,
+        45,
+        47,
+        49,
+        50
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Cuba Geopolitical Escalation & Trade Spillover",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Maintain energy and gold hedges, limit exposure to North American trade-sensitive cyclicals exposed to US-Canada tariff friction, and hold USD liquidity.",
+        "headline_sources": [
+          7,
+          11,
+          27,
+          32,
+          40
+        ]
+      },
+      {
+        "risk_factor": "AI Regulatory Crackdown, Export Controls & Debt Overhang",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim concentrated high-beta AI equity exposure ahead of Congressional CEO testimony and favor cash-flow-funded tech leaders over heavily leveraged AI spenders.",
+        "headline_sources": [
+          3,
+          18,
+          38,
+          43,
+          47,
+          49,
+          50
+        ]
+      },
+      {
+        "risk_factor": "Higher-for-Longer Rates & K-Shaped Credit Defaults",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Avoid leveraged restaurant, franchise, and lower-tier retail credit; upgrade fixed income to investment-grade and short-duration Treasuries.",
+        "headline_sources": [
+          1,
+          19,
+          20,
+          26,
+          28,
+          37,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Sustained US Dollar Strength Pressuring Multinationals & EM Debt",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Tilt toward domestic US earners or currency-hedged international allocations, and screen EM holdings for unhedged USD debt exposure.",
+        "headline_sources": [
+          20,
+          33,
+          37
+        ]
+      },
+      {
+        "risk_factor": "Auto Safety & Recall Overhang",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Manage single-stock Tesla risk via position sizing or protective options as NHTSA expands scrutiny across all five models.",
+        "headline_sources": [
+          36
+        ]
+      },
+      {
+        "risk_factor": "Severe Weather & Aviation Disruption",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Monitor East Coast insurer catastrophe loss updates and avoid overweighting US legacy carriers near-term.",
+        "headline_sources": [
+          16,
+          23,
+          30,
+          45
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight copper producers over aluminum",
+          "rationale": "Codelco's latest production drop reinforces structural copper supply deficits, while aluminum's move into surplus creates a favorable relative-value setup.",
+          "tickers": [
+            "FCX",
+            "SCCO",
+            "COPX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            5,
+            12
+          ]
+        },
+        {
+          "recommendation": "Add selective exposure to China NEV leaders",
+          "rationale": "China's expanded 2027 NEV purchase subsidies—adding direct buys and excluding gasoline cars—provide clear demand visibility relative to US EV regulatory overhangs.",
+          "tickers": [
+            "BYDDY",
+            "LI",
+            "XPEV",
+            "KARS"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            25,
+            36
+          ]
+        },
+        {
+          "recommendation": "Accumulate financial exchange operators expanding macro derivatives",
+          "rationale": "ICE's entry into US jobs and inflation futures alongside elevated rate and macro volatility supports durable, high-margin transaction volume growth.",
+          "tickers": [
+            "ICE",
+            "CME"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            2,
+            19
+          ]
+        },
+        {
+          "recommendation": "Build selective Asia-Pacific financials and India reform exposure",
+          "rationale": "SMFG's $5.7B Yes Bank control deal and India easing trust curbs toward a Tata listing reflect strong cross-border capital inflows and structural market deepening.",
+          "tickers": [
+            "SMFG",
+            "INDA",
+            "INDY"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            15,
+            17,
+            29
+          ]
+        },
+        {
+          "recommendation": "Monitor Starbucks for turnaround entry on execution",
+          "rationale": "Planned 2027 food launches targeting afternoon traffic signal operational momentum that can re-rate shares if comparable sales stabilize.",
+          "tickers": [
+            "SBUX"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            22,
+            31
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Hold gold and US dollar liquidity as core portfolio hedges",
+          "rationale": "Gold stability ahead of Fed minutes and strong USD momentum buffer portfolios against Cuba escalation, tariff risks, and year-end equity softness.",
+          "tickers": [
+            "GLD",
+            "UUP",
+            "SHV"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            7,
+            20,
+            27,
+            37,
+            40
+          ]
+        },
+        {
+          "recommendation": "Upgrade credit quality and underweight leveraged consumer names",
+          "rationale": "Rising restaurant franchise bankruptcies, holiday return costs, and K-shaped corporate stress favor investment-grade credit and consumer staples over leveraged discretionary borrowers.",
+          "tickers": [
+            "LQD",
+            "USMV",
+            "XLP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            26,
+            28,
+            41
+          ]
+        },
+        {
+          "recommendation": "Hedge mega-cap tech and debt-heavy AI exposure",
+          "rationale": "AI security/IP probes, export-control enforcement, upcoming Congressional CEO hearings, and Oracle's $16B chip-debt plan raise near-term equity and credit spread volatility.",
+          "tickers": [
+            "QQQ",
+            "ORCL",
+            "NVDA",
+            "GOOGL"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            3,
+            18,
+            38,
+            47,
+            49,
+            50
+          ]
+        },
+        {
+          "recommendation": "Underweight aluminum producers and trim unhedged Tesla exposure",
+          "rationale": "Aluminum's shift to market surplus compresses margins, while expanded US safety probes across all five Tesla models heighten near-term headline and recall risk.",
+          "tickers": [
+            "AA",
+            "CENX",
+            "TSLA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            12,
+            36
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious and range-bound to slightly lower over the next 1-3 months as Fed minutes, Cuba geopolitical fallout, Congressional AI hearings, and thin year-end liquidity keep equity volatility elevated while supporting the US dollar and gold.",
+      "long_term": "Moderately constructive ('good, not great') over 6-12 months as AI infrastructure investment, resilient US fundamentals, and Asian policy catalysts (China NEV subsidies, India reforms) offset K-shaped corporate credit stress, high debt costs, and trade/tax policy uncertainty.",
+      "key_catalysts": [
+        "Federal Reserve meeting minutes and early-2027 US jobs and inflation data",
+        "US administration follow-up on Cuba, Florida Straits LNG transit security, and US-Canada tariff negotiations",
+        "New Congress Democrats' flagship AI oversight hearing featuring major Tech CEOs",
+        "Credit market reception of Oracle's up to $16B debt financing for AI chips",
+        "Implementation of China's 2027 NEV purchase subsidies and India's Tata listing vote",
+        "NHTSA developments in the expanded five-model Tesla door-handle investigation"
+      ],
+      "watch_list": [
+        "Fed rate-cut path implied by minutes and 10-year US Treasury yield direction",
+        "US Dollar Index (DXY) momentum and spot gold breakout levels",
+        "LNG tanker rerouting costs, Caribbean shipping insurance, and crude oil spreads",
+        "Investment-grade AI bond issuance spreads and mega-cap tech capex ROI",
+        "Copper vs. aluminum global inventory balances post-Codelco output miss",
+        "US franchise/retail bankruptcy filings and Q4 post-holiday return margin impacts"
+      ],
+      "headline_sources": [
+        1,
+        5,
+        7,
+        10,
+        11,
+        12,
+        14,
+        17,
+        19,
+        20,
+        24,
+        25,
+        26,
+        27,
+        28,
+        32,
+        36,
+        37,
+        38,
+        40,
+        41,
+        43,
+        47,
+        50
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Gold Steadies as Traders Look to Fed Minutes for Clues on Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "publishedAt": "2026-12-29T23:32:32+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
+      "publishedAt": "2026-12-30T14:16:54+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "FBI Wants to Know Whole Stole Google’s AI Models",
+      "url": "https://www.pymnts.com/cybersecurity/2026/fbi-wants-to-know-whole-stole-googles-ai-models/",
+      "publishedAt": "2026-12-30T15:49:17.000000Z"
+    },
+    {
+      "index": 4,
+      "headline": "Reliable and affordable? See 10 SUVs that could last 200K miles - USA Today",
+      "url": "https://www.usatoday.com/picture-gallery/cars/shopping/best/2026/12/29/10-affordable-reliable-suvs-that-could-last-200000-miles/93338245007/",
+      "publishedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "index": 5,
+      "headline": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
+      "publishedAt": "2026-12-30T15:04:01+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "Last-Minute Money Moves to Make By Dec. 31 to Start 2027 Strong",
+      "url": "https://www.today.com/video/last-minute-money-moves-to-make-by-dec-31-to-start-2027-strong-276023877638",
+      "publishedAt": "2026-12-29T13:24:26+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Here's what the Cuba strike means for your 401(k) - USA Today",
+      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/28/cuba-strikes-stocks-sp500-travel-shipping-cruise-industry/93396370007/",
+      "publishedAt": "2026-12-29T11:26:00Z"
+    },
+    {
+      "index": 8,
+      "headline": "Editorial. Unsustainable tourism",
+      "url": "https://www.thehindubusinessline.com/opinion/editorial/unsustainable-tourism/article71863004.ece",
+      "publishedAt": "2026-12-30T15:49:27.000000Z"
+    },
+    {
+      "index": 9,
+      "headline": "Official Website of Reserve Bank of India",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "publishedAt": "2026-12-30T16:00:00.000000Z"
+    },
+    {
+      "index": 10,
+      "headline": "2027 to Be Good, Perhaps Not Great for Investors, Hennion & Walsh CIO Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
+      "publishedAt": "2026-12-30T11:41:58+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "Trump Administration Faces Mounting Criticism on Cuba",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
+      "publishedAt": "2026-12-30T13:56:29+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+      "publishedAt": "2026-12-30T04:32:09+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "A year of discoveries at the table",
+      "url": "https://mb.com.ph/2026/12/30/a-year-of-discoveries-at-the-table",
+      "publishedAt": "2026-12-30T03:46:40Z"
+    },
+    {
+      "index": 14,
+      "headline": "How Wealthy Investors Protect Their Money From Calls to Tax the Rich",
+      "url": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
+      "publishedAt": "2026-12-30T11:00:28+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Biggest winners of the year: Did you catch these 10 stocks that turned Rs 1 lakh up to Rs 5 lakh in 2026?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/biggest-winners-of-the-year-did-you-catch-these-10-stocks-that-turned-rs-1-lakh-up-to-rs-5-lakh-in-2026/articleshow/137157536.cms?from=mdr",
+      "publishedAt": "2026-12-30T03:45:06Z"
+    },
+    {
+      "index": 16,
+      "headline": "At least 6 dead as powerful nor’easter brings floods, high winds to the East Coast",
+      "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+      "publishedAt": "2026-12-28T15:11:21+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "India Opens Path to Tata Listing Vote by Easing Trust Curbs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+      "publishedAt": "2026-12-29T16:17:53+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+      "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+      "publishedAt": "2026-12-28T04:26:21+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "Stocks Fall Into Year-End With Fed Minutes Ahead: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-29T22:20:55+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "All the Reasons the Dollar Kept Its Crown in 2026",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
+      "publishedAt": "2026-12-30T10:39:57+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Peptide therapy is booming on social media. Here’s everything you need to know",
+      "url": "https://www.nzherald.co.nz/viva/beauty/peptide-therapy-is-booming-on-social-media-heres-everything-you-need-to-know/premium/YR3IV2ELNBG7FCGD5IZBSH6MZI/",
+      "publishedAt": "2026-12-30T04:01:28Z"
+    },
+    {
+      "index": 22,
+      "headline": "Starbucks to test new food items in 2027 as turnaround gains steam - CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "publishedAt": "2026-12-29T14:00:01Z"
+    },
+    {
+      "index": 23,
+      "headline": "United passenger injured after charger catches fire on flight preparing for takeoff at O'Hare",
+      "url": "https://abc7chicago.com/post/1-burned-charger-ohare-chicago-police-say-emergency-vehicles-seen-airport-tarmac/20206306/",
+      "publishedAt": "2026-12-30T03:56:28Z"
+    },
+    {
+      "index": 24,
+      "headline": "Latest Oil Market News and Analysis for Dec. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+      "publishedAt": "2026-12-29T23:13:09+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars - CnEVPost",
+      "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/",
+      "publishedAt": "2026-12-29T11:15:50Z"
+    },
+    {
+      "index": 26,
+      "headline": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
+      "publishedAt": "2026-12-29T11:30:00Z"
+    },
+    {
+      "index": 27,
+      "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
+      "publishedAt": "2026-12-30T13:12:30+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "The ‘K’ Comes for Corporate America",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
+      "publishedAt": "2026-12-30T15:54:36+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+      "publishedAt": "2026-12-30T10:00:32+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Delta flight avoids mid-air collision with jet over Missouri - Chicago Tribune",
+      "url": "https://www.twincities.com/2026/12/28/msp-delta-flight-avoids-mid-air-collision/",
+      "publishedAt": "2026-12-29T13:46:49Z"
+    },
+    {
+      "index": 31,
+      "headline": "Starbucks planning new food items in a bid to boost afternoon sales",
+      "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+      "publishedAt": "2026-12-29T18:17:21+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+      "publishedAt": "2026-12-30T14:19:10+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
+      "publishedAt": "2026-12-30T14:21:27+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
+      "publishedAt": "2026-12-30T14:01:28+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/south-korea-blocks-naver-takeover-030000027.html",
+      "publishedAt": "2026-12-30T04:01:29Z"
+    },
+    {
+      "index": 36,
+      "headline": "US dramatically expands Tesla door handle investigation to include all 5 models - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+      "publishedAt": "2026-12-29T12:30:29Z"
+    },
+    {
+      "index": 37,
+      "headline": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+      "publishedAt": "2026-12-29T23:57:14+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+      "publishedAt": "2026-12-29T16:50:33+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Zerodha warns investors about whatsApp and Telegram stock market scams; asks users to turn on this WhatsApp setting",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/zerodha-warns-investors-about-whatsapp-and-telegram-stock-market-scams-asks-users-to-turn-on-this-whatsapp-setting/articleshow/137157733.cms",
+      "publishedAt": "2026-12-30T03:55:00Z"
+    },
+    {
+      "index": 40,
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq little changed as investors weigh Trump's next move with Cuba - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      "publishedAt": "2026-12-29T14:36:07Z"
+    },
+    {
+      "index": 41,
+      "headline": "Inside the hidden cost of holiday returns",
+      "url": "https://www.nbcnews.com/nightly-news/video/inside-the-hidden-cost-of-holiday-returns-275928133863",
+      "publishedAt": "2026-12-28T00:01:45+00:00"
+    },
+    {
+      "index": 42,
+      "headline": "RE 650 Twins Tripper Navigation Accessory Launched For Rs 4,750",
+      "url": "https://www.rushlane.com/re-650-twins-tripper-navigation-accessory-launched-for-rs-4750-12564140.html",
+      "publishedAt": "2026-12-30T03:46:14Z"
+    },
+    {
+      "index": 43,
+      "headline": "BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom",
+      "publishedAt": "2026-12-30T13:20:47+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "What to Buy Before the New Year: Cars, TVs, More",
+      "url": "https://www.today.com/video/what-to-buy-before-the-new-year-cars-tvs-more-276080709798",
+      "publishedAt": "2026-12-30T13:30:24+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds",
+      "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+      "publishedAt": "2026-12-27T18:02:50+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Hamilton’s most expensive building consents in 2026 revealed",
+      "url": "https://www.rnz.co.nz/news/regions/3383937/hamilton-s-most-expensive-building-consents-in-2026-revealed",
+      "publishedAt": "2026-12-30T03:49:12Z"
+    },
+    {
+      "index": 47,
+      "headline": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+      "publishedAt": "2026-12-30T12:48:36+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "High-protein meal prep recipes to kick off the new year - Good Morning America",
+      "url": "https://www.goodmorningamerica.com/food/story/cassy-joy-garcia-recipes-protein-meal-prep-plan-139145545",
+      "publishedAt": "2026-12-29T12:04:44Z"
+    },
+    {
+      "index": 49,
+      "headline": "AI giant under fire for ‘spyware’ code in desktop app",
+      "url": "https://www.theage.com.au/technology/claude-users-furious-over-hidden-scanner-in-ai-giant-s-app-20261230-p61par.html",
+      "publishedAt": "2026-12-30T03:40:48Z"
+    },
+    {
+      "index": 50,
+      "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+      "url": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports",
+      "publishedAt": "2026-12-30T03:47:36Z"
+    }
+  ]
+}
