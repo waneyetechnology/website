@@ -1,0 +1,661 @@
+{
+  "analysis": {
+    "analysis_date": "December 30, 2026",
+    "analysis_time": "22:04",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed minutes confirmed unanimous support for the December rate hike and signaled further 2027 tightening, with former Fed official Rosengren warning three hikes are more likely than two.",
+        "US equities extended losses to a third straight session as tech sold off on AI concerns and the S&P 500 triggered a bearish 'Death Cross,' though futures edged slightly higher.",
+        "The US dollar capped its strongest year since 2024 near a 22-month high, pressuring gold, emerging-market currencies (South African rand past 18/USD), and leaving municipal bonds with a rare annual loss.",
+        "Cybersecurity stocks outperformed following a Google Gemini hack, while IonQ boosted quantum sentiment and Warner Bros. Discovery logged record HBO viewership for its Harry Potter series.",
+        "Geopolitical and corporate idiosyncratic risks escalated, including Singapore's Nvidia chip-smuggling charges, Micron facing renewed Chinese competition, and a PR crisis at Gucci-parent Kering."
+      ],
+      "market_sentiment_score": 34,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        4,
+        6,
+        7,
+        13,
+        16,
+        17,
+        21,
+        22,
+        23,
+        30,
+        32,
+        33,
+        36,
+        39,
+        40,
+        42,
+        43,
+        48
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Macro, Rates & Fixed Income",
+          "trend": "Hawkish monetary policy repricing driving bond weakness and strong USD momentum.",
+          "implications": "Unanimous December hike support and prospects of up to three 2027 hikes pressure duration assets after a rare annual loss for municipal bonds, while pushing the dollar to a 22-month high and weakening EM FX like the rand.",
+          "headline_sources": [
+            4,
+            7,
+            16,
+            17,
+            21,
+            32,
+            39,
+            48
+          ]
+        },
+        {
+          "sector": "Technology, AI & Cybersecurity",
+          "trend": "Broad AI/tech pullback contrasted by surging cybersecurity and quantum pockets.",
+          "implications": "Mounting AI worries, upcoming congressional AI hearings, and the Google Gemini hack weigh on mega-cap tech valuations, but accelerate enterprise cybersecurity spending and legacy IT upgrades. Quantum (IonQ) and SpaceX-linked Nvidia demand remain bright spots despite export-control enforcement and Pentagon list changes pressuring Micron.",
+          "headline_sources": [
+            2,
+            6,
+            8,
+            11,
+            23,
+            33,
+            35,
+            40,
+            43
+          ]
+        },
+        {
+          "sector": "Commodities & Materials",
+          "trend": "Broad cyclical and precious-metals softness amid higher rates and shifting supply.",
+          "implications": "Gold dips on rising real-rate expectations, aluminum slumps as the market flips from shortage to surplus, rare-earth supply chains face funding delays (Aclara), and energy markets brace for continued 2027 fuel volatility.",
+          "headline_sources": [
+            3,
+            13,
+            24,
+            29,
+            47
+          ]
+        },
+        {
+          "sector": "Financials & Market Structure",
+          "trend": "Regulatory friction in US derivatives alongside major Asian bank recapitalization.",
+          "implications": "CFTC clarity supports prediction-market growth, though a court halt on stock perpetuals checks regulatory overreach; internationally, SMBC's ₹53,180 crore infusion into Yes Bank underscores cross-border capital deployment into Indian banking.",
+          "headline_sources": [
+            14,
+            15,
+            37
+          ]
+        },
+        {
+          "sector": "Consumer, Luxury & Media",
+          "trend": "Divergent brand execution with margin pressures in retail and luxury governance risk.",
+          "implications": "Holiday return costs squeeze retail margins and Kering faces severe reputational fallout from executive remarks; meanwhile, protein-driven dairy demand, Tyson's beef consolidation, Starbucks' afternoon menu push, and HBO's record Harry Potter launch highlight resilient pockets.",
+          "headline_sources": [
+            10,
+            20,
+            22,
+            25,
+            30,
+            42,
+            49
+          ]
+        }
+      ],
+      "key_themes": [
+        "Higher-for-longer Fed tightening cycle extending into 2027",
+        "Technical deterioration in US equities (S&P 500 Death Cross) and AI valuation fatigue",
+        "US dollar dominance pressuring gold and emerging-market currencies",
+        "AI-driven cyber threat escalation accelerating enterprise security spending",
+        "US-China semiconductor, trade, and national-security friction",
+        "Regulatory divergence across AI, derivatives, and prediction markets"
+      ],
+      "headline_sources": [
+        2,
+        4,
+        7,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        21,
+        23,
+        32,
+        33,
+        36,
+        39,
+        40,
+        43,
+        44,
+        48
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Aggressive 2027 Fed Tightening & Duration Shock",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shorten fixed-income duration, favor floating-rate or T-bill equivalents, and avoid highly leveraged rate-sensitive equities.",
+        "headline_sources": [
+          4,
+          7,
+          13,
+          16,
+          32,
+          48
+        ]
+      },
+      {
+        "risk_factor": "Technical Equity Breakdown & AI Multiple Compression",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Trim crowded mega-cap AI exposure after the S&P 500 Death Cross, enforce trailing stops, and add index hedges ahead of congressional AI hearings.",
+        "headline_sources": [
+          2,
+          16,
+          23,
+          35,
+          36
+        ]
+      },
+      {
+        "risk_factor": "US Dollar Surge & Emerging Market FX Contagion",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Hedge EM local-currency exposure and tilt toward USD-denominated cash flows or US domestic earners.",
+        "headline_sources": [
+          17,
+          21,
+          39
+        ]
+      },
+      {
+        "risk_factor": "Escalating AI Cyberattacks & Export-Control Enforcement",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Audit semiconductor supply-chain compliance exposure (NVDA, MU) and overweight tier-one cybersecurity leaders benefiting from mandatory tech upgrades.",
+        "headline_sources": [
+          11,
+          33,
+          40,
+          43,
+          44
+        ]
+      },
+      {
+        "risk_factor": "Commodity Surplus & Weather/Operational Disruptions",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Reduce exposure to surplus-bound industrial metals like aluminum and monitor US East Coast nor'easter impacts on P&C insurers, airlines, and regional retail.",
+        "headline_sources": [
+          3,
+          5,
+          10,
+          45,
+          47
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight Enterprise Cybersecurity Leaders",
+          "rationale": "The Google Gemini hack and rising AI-driven cyberattacks create an immediate, non-discretionary upgrade cycle for aging enterprise IT security infrastructure.",
+          "tickers": [
+            "CRWD",
+            "PANW",
+            "FTNT",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            11,
+            43
+          ]
+        },
+        {
+          "recommendation": "Maintain Long USD & Short-Duration Cash Yield Positioning",
+          "rationale": "Unanimous December hike support and potential for three 2027 hikes reinforce interest-rate differentials favoring the US dollar and short-term Treasury yields.",
+          "tickers": [
+            "UUP",
+            "SGOV",
+            "SHV"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            21,
+            32,
+            39,
+            48
+          ]
+        },
+        {
+          "recommendation": "Selective Exposure to Event-Driven Media & Food Consolidators",
+          "rationale": "HBO's record-breaking Harry Potter launch strengthens WBD's streaming trajectory, while independent beef plant delays steer rancher volume directly to Tyson Foods.",
+          "tickers": [
+            "WBD",
+            "TSN"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            20,
+            42,
+            49
+          ]
+        },
+        {
+          "recommendation": "Tactical Small Allocation to Quantum & Space Infrastructure",
+          "rationale": "IonQ's breakthrough momentum and rising 2027 space-economy catalysts (including SpaceX-driven compute demand for Nvidia) offer high-beta asymmetric upside on pullbacks.",
+          "tickers": [
+            "IONQ",
+            "NVDA",
+            "RKLB",
+            "UFO"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            6,
+            8,
+            12
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Reduce Long-Duration Munis, Gold, and Aluminum Producers",
+          "rationale": "Hawkish Fed projections pressure gold and extend municipal bond weakness after a rare annual loss, while aluminum's flip to surplus erodes producer margins.",
+          "tickers": [
+            "MUB",
+            "GLD",
+            "AA",
+            "CENX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            4,
+            13,
+            47
+          ]
+        },
+        {
+          "recommendation": "Avoid Luxury & Memory Chip Laggards Facing Idiosyncratic Headwinds",
+          "rationale": "Kering faces severe brand damage from CEO remarks, while Micron faces heightened Chinese competition after the Pentagon removed its top rival from the military list.",
+          "tickers": [
+            "PPRUY",
+            "MU"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            22,
+            30,
+            40
+          ]
+        },
+        {
+          "recommendation": "Hedge Broad US Equity Beta & Emerging Market FX",
+          "rationale": "The S&P 500 Death Cross, three-day tech slide, and rand breach past 18/USD signal elevated near-term downside risk; use low-volatility staples or protective index hedges.",
+          "tickers": [
+            "XLP",
+            "SH",
+            "EZA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            16,
+            17,
+            23,
+            36
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautiously bearish over the next 1-3 months. Bearish technicals (S&P 500 Death Cross), hawkish Fed minutes, post-holiday retail return drags, and East Coast nor'easter disruptions point to choppy equity action and sustained USD strength, with relative outperformance confined to cybersecurity and cash yields.",
+      "long_term": "Selective and bifurcated over 6-12 months. In a base-case scenario of 2-3 Fed hikes in 2027, multiple compression will persist for rate-sensitive assets and long-duration bonds; in a bull-case pause, secular growth in AI security, quantum computing, space infrastructure, and Indian banking consolidation should lead recovery.",
+      "key_catalysts": [
+        "New Congress's first major AI hearing featuring Big Tech CEOs",
+        "Early-2027 Fed meetings and inflation/labor prints testing the 2-vs-3 rate hike path",
+        "Legal resolution of the CFTC stock perpetuals halt and prediction-market rulemaking",
+        "Regulatory fallout from the Google Gemini hack and Singapore's Nvidia chip-transfer prosecution",
+        "Execution of SMBC's ₹53,180 crore capital infusion and open offer for Yes Bank"
+      ],
+      "watch_list": [
+        "S&P 500 technical support following the Death Cross signal",
+        "US Dollar Index (DXY), USD/ZAR above 18, and USD/JPY momentum",
+        "Fed Funds futures pricing for 2027 rate hikes and municipal bond fund flows",
+        "Cybersecurity enterprise deal velocity post-Gemini breach",
+        "Oil, fuel, and aluminum inventory balances alongside Q4 retail return-rate disclosures"
+      ],
+      "headline_sources": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        21,
+        24,
+        29,
+        32,
+        33,
+        36,
+        37,
+        39,
+        43,
+        45,
+        47,
+        48
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Côte d'Ivoire, Benin Sign Roaming Deal to Cut Mobile Costs from March 2027",
+      "url": "https://www.telecomreviewafrica.com/articles/reports-and-coverage/29660-cote-divoire-benin-sign-roaming-deal-to-cut-mobile-costs-from-march-2027/",
+      "publishedAt": "2026-12-30T09:57:34Z"
+    },
+    {
+      "index": 2,
+      "headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+      "publishedAt": "2026-12-29T16:50:33+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+      "publishedAt": "2026-12-30T18:24:16+00:00"
+    },
+    {
+      "index": 4,
+      "headline": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
+      "publishedAt": "2026-12-30T18:32:47+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Frontier pilots just received message about '5 or 6 bombs on board' while airborne en route to LaGuardia - airlive",
+      "url": "https://airlive.net/incident/2026/12/29/frontier-pilots-just-received-message-about-5-or-6-bombs-on-board-while-airborne-en-route-to-laguardia/",
+      "publishedAt": "2026-12-29T21:07:13Z"
+    },
+    {
+      "index": 6,
+      "headline": "IonQ Delivers a Big Moment for Quantum Stocks - Barron's",
+      "url": "https://www.barrons.com/articles/ionq-stock-quantum-computing-0751b74a",
+      "publishedAt": "2026-12-29T18:28:00Z"
+    },
+    {
+      "index": 7,
+      "headline": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+      "publishedAt": "2026-12-30T19:58:10+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/",
+      "publishedAt": "2026-12-29T18:36:51Z"
+    },
+    {
+      "index": 9,
+      "headline": "Cuba’s UN Ambassador Says No Talks With US Took Place",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
+      "publishedAt": "2026-12-30T17:30:51+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Inside the hidden cost of holiday returns",
+      "url": "https://www.nbcnews.com/nightly-news/video/inside-the-hidden-cost-of-holiday-returns-275928133863",
+      "publishedAt": "2026-12-28T00:01:45+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "How AI-driven cyberattacks could force businesses to finally update aging tech",
+      "url": "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Space Capital CEO: 10 predictions for the space economy in 2027",
+      "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 13,
+      "headline": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "publishedAt": "2026-12-29T23:32:32+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "CFTC Clarity to Fuel Prediction-Market Growth",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
+      "publishedAt": "2026-12-30T16:41:19+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+      "publishedAt": "2026-12-29T20:13:01Z"
+    },
+    {
+      "index": 16,
+      "headline": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-29T22:20:55+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+      "publishedAt": "2026-12-30T16:51:28+00:00"
+    },
+    {
+      "index": 18,
+      "headline": "South Minneapolis restaurant and community hub Modern Times closing",
+      "url": "https://www.mprnews.org/story/2026/12/30/south-minneapolis-restaurant-and-community-hub-modern-times-closes",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 19,
+      "headline": "Last-Minute Money Moves to Make By Dec. 31 to Start 2027 Strong",
+      "url": "https://www.today.com/video/last-minute-money-moves-to-make-by-dec-31-to-start-2027-strong-276023877638",
+      "publishedAt": "2026-12-29T13:24:26+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
+      "publishedAt": "2026-12-30T20:00:00+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+      "publishedAt": "2026-12-29T23:57:14+00:00"
+    },
+    {
+      "index": 22,
+      "headline": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
+      "publishedAt": "2026-12-30T16:45:08+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+      "publishedAt": "2026-12-30T21:20:50+00:00"
+    },
+    {
+      "index": 24,
+      "headline": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 25,
+      "headline": "Starbucks planning new food items in a bid to boost afternoon sales",
+      "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+      "publishedAt": "2026-12-29T18:17:21+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "I took my 70-year-old dad on a bucket-list trip to a place he'd always wanted to visit",
+      "url": "https://www.businessinsider.com/took-70-year-old-dad-bucket-list-trip-birthday-utah-2026-12",
+      "publishedAt": "2026-12-30T21:46:13.000000Z"
+    },
+    {
+      "index": 27,
+      "headline": "700 units recalled over fire, burn hazards",
+      "url": "https://www.cp24.com/news/canada/2026/12/30/power-bank-sold-in-canada-recalled-over-fire-burn-hazards/",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "Elizabeth Waren out to Destroy Wall Street & Bernie to Wipeout Healthcare",
+      "url": "https://www.armstrongeconomics.com/international-news/politics/elizabeth-waren-out-to-destroy-wall-street-bernie-to-wipeout-healthcare/",
+      "publishedAt": "2026-12-30T21:33:48.000000Z"
+    },
+    {
+      "index": 29,
+      "headline": "Latest Oil Market News and Analysis for Dec. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+      "publishedAt": "2026-12-29T23:13:09+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Top luxury customers ‘must have some kind of illness,’ Kering chief says at Gucci event - Financial Times",
+      "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6\\\\u003d1",
+      "publishedAt": "2026-12-29T19:28:17Z"
+    },
+    {
+      "index": 31,
+      "headline": "Update: Waste Management Vehicle Cause of Downed Power Lines Along Old Placentia Road",
+      "url": "https://vocm.com/2026/12/30/major-thorofares-in-mount-pearl-closed/",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    },
+    {
+      "index": 32,
+      "headline": "Minutes Show All Fed Officials Supported December Rate Hike",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+      "publishedAt": "2026-12-30T19:30:23+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+      "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+      "publishedAt": "2026-12-28T04:26:21+00:00"
+    },
+    {
+      "index": 34,
+      "headline": "Here’s when ‘worst ever’ NYC’s Rockefeller Center pedestrian chaos will end - New York Post",
+      "url": "https://nypost.com/2026/12/29/us-news/heres-when-worst-ever-nycs-rockefeller-center-pedestrian-chaos-will-end/",
+      "publishedAt": "2026-12-29T19:37:56Z"
+    },
+    {
+      "index": 35,
+      "headline": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
+      "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "publishedAt": "2026-12-30T16:34:17+00:00"
+    },
+    {
+      "index": 36,
+      "headline": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend  ",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+      "publishedAt": "2026-12-30T12:48:36+00:00"
+    },
+    {
+      "index": 37,
+      "headline": "Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at ₹22.1 apiece",
+      "url": "https://www.cnbctv18.com/market/yes-bank-share-price-board-approves-53180-crore-smbc-capital-infusion-open-offer-rate-promoter-stake-target-structure-20062888.htm",
+      "publishedAt": "2026-12-30T09:56:54Z"
+    },
+    {
+      "index": 38,
+      "headline": "What to Buy Before the New Year: Cars, TVs, More",
+      "url": "https://www.today.com/video/what-to-buy-before-the-new-year-cars-tvs-more-276080709798",
+      "publishedAt": "2026-12-30T13:30:24+00:00"
+    },
+    {
+      "index": 39,
+      "headline": "Dollar nears 22-month high as yen firms ahead of Fed minutes",
+      "url": "https://sana.sy/en/economic/2372609/",
+      "publishedAt": "2026-12-30T09:51:22Z"
+    },
+    {
+      "index": 40,
+      "headline": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock. - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/",
+      "publishedAt": "2026-12-29T20:43:01Z"
+    },
+    {
+      "index": 41,
+      "headline": "Non-Consumer Mish-Mash -- NYC & Books",
+      "url": "https://thenonconsumeradvocate.com/non-consumer-mish-mash-nyc-books/",
+      "publishedAt": "2026-12-30T21:50:58.000000Z"
+    },
+    {
+      "index": 42,
+      "headline": "Harry Potter series breaks viewership records for HBO - The Washington Post",
+      "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/29/harry-potter-series-breaks-viewership-records-hbo/",
+      "publishedAt": "2026-12-29T21:20:57Z"
+    },
+    {
+      "index": 43,
+      "headline": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
+      "publishedAt": "2026-12-30T16:18:29+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
+      "publishedAt": "2026-12-30T19:29:36+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "At least 6 dead as powerful nor’easter brings floods, high winds to the East Coast",
+      "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+      "publishedAt": "2026-12-28T15:11:21+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "TSA eases 2 PreCheck snafus, expands Touchless ID to more airlines - The Points Guy",
+      "url": "https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes",
+      "publishedAt": "2026-12-29T19:20:50Z"
+    },
+    {
+      "index": 47,
+      "headline": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+      "publishedAt": "2026-12-30T04:32:09+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+      "publishedAt": "2026-12-30T20:42:12+00:00"
+    },
+    {
+      "index": 49,
+      "headline": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
+      "publishedAt": "2026-12-30T17:37:02+00:00"
+    },
+    {
+      "index": 50,
+      "headline": "COMAC Chairman calls for LPG tax cuts and enhanced public education to boost consumption",
+      "url": "https://3news.com/business/energy/comac-chairman-calls-lpg-tax-cuts-enhanced-public",
+      "publishedAt": "2026-12-30T10:00:00Z"
+    }
+  ]
+}
