@@ -1,0 +1,664 @@
+{
+  "analysis": {
+    "analysis_date": "December 31, 2026",
+    "analysis_time": "06:03",
+    "executive_summary": {
+      "key_highlights": [
+        "Hawkish Fed minutes flagged stalled disinflation and support for further rate hikes, pushing US benchmark yields to a 25-year peak and capping the US dollar's strongest year since 2024.",
+        "US equities entered a bearish technical regime as both the S&P 500 and Dow registered their first death crosses since April 2025, dragged lower by a three-day tech and AI sell-off.",
+        "US announced a 15% tariff on refined copper imports, sparking an immediate price surge despite copper ending 2026 with its first annual drop since 2022.",
+        "Iran war tensions drove short-term oil gains and wheat's first annual rise since 2022 while slashing China's LNG imports to an eight-year low, even as oil markets brace for a 2027 supply surplus.",
+        "Emerging markets closed 2026 under severe pressure: Indian equities suffered their first annual loss since 2015, the rupee logged its longest losing streak in 25 years, and Chinese stocks capped a bruising year on weak spending and fading AI momentum.",
+        "Gold posted its worst annual performance since 2013 as surging yields, rate-hike expectations, and dollar strength outweighed geopolitical safe-haven demand."
+      ],
+      "market_sentiment_score": 28,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        4,
+        7,
+        8,
+        10,
+        12,
+        14,
+        18,
+        19,
+        22,
+        24,
+        27,
+        29,
+        35,
+        39,
+        40,
+        43,
+        44,
+        48
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Technology & AI",
+          "trend": "Bearish sentiment and multiple compression amid growing skepticism over AI monetization, governance missteps, and looming congressional oversight.",
+          "implications": "High-multiple US and Chinese AI leaders face heightened valuation and regulatory risk as Big Tech CEOs prepare for congressional AI hearings, Meta faces internal-vs-public AI credibility issues, and privacy backlash triggers user churn at Anthropic.",
+          "headline_sources": [
+            12,
+            16,
+            25,
+            28,
+            31,
+            44,
+            46
+          ]
+        },
+        {
+          "sector": "Commodities & Energy",
+          "trend": "Sharp divergence driven by trade tariffs, Middle East conflict, and restrictive monetary policy.",
+          "implications": "The 15% US tariff on refined copper lifts domestic US producers and near-term prices while clouding global demand; oil faces near-term war spikes against a 2027 surplus overhang; wheat benefits from war disruptions while gold suffers under 25-year peak yields.",
+          "headline_sources": [
+            4,
+            7,
+            11,
+            18,
+            22,
+            24,
+            39,
+            40,
+            48
+          ]
+        },
+        {
+          "sector": "Financials & Banking",
+          "trend": "Mixed dynamics with higher-for-longer yields supporting net interest margins, offset by credit stress in emerging markets and strict compliance enforcement.",
+          "implications": "Cross-border M&A remains active as Japan's SMFG takes control of India's Yes Bank ($5.7B), but rising Indian NBFC risks and Singapore's $1.7M AML fine against CIMB underscore growing credit and regulatory headwinds.",
+          "headline_sources": [
+            1,
+            5,
+            17,
+            19
+          ]
+        },
+        {
+          "sector": "Emerging Markets (Asia)",
+          "trend": "Broad capital outflows and currency depreciation driven by USD strength, weak domestic consumption, and geopolitical energy shocks.",
+          "implications": "India's decade-long equity rally snapped alongside a 25-year record rupee losing streak, while Chinese equities reflect lagging consumer demand and energy contraction despite selective trade relief with Canada.",
+          "headline_sources": [
+            4,
+            8,
+            12,
+            27,
+            32,
+            43
+          ]
+        },
+        {
+          "sector": "Travel, Airlines & Consumer",
+          "trend": "Operational disruptions from severe US winter weather and cautious consumer spending pressuring discretionary margins.",
+          "implications": "East Coast nor'easter floods and thousands of flight cancellations weigh on Q4/Q1 airline and insurer results, while restaurants like Starbucks pivot to menu expansion to revive sluggish traffic.",
+          "headline_sources": [
+            36,
+            37,
+            45,
+            47
+          ]
+        }
+      ],
+      "key_themes": [
+        "Hawkish Federal Reserve policy and stalled disinflation pushing benchmark yields to 25-year highs",
+        "Technical breakdown in US equities (S&P 500 and Dow death crosses) led by AI valuation reset",
+        "Escalating trade protectionism via US refined copper tariffs alongside selective bilateral relief (China-Canada)",
+        "Geopolitical supply shocks from the Iran war conflicting with 2027 oil surplus forecasts",
+        "Severe US dollar dominance triggering EM FX and equity sell-offs across India and China",
+        "Rising regulatory and trust scrutiny across AI leaders and regional financial institutions"
+      ],
+      "headline_sources": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        22,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        35,
+        37,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        47,
+        48
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Monetary Policy Tightening & Yield Shock",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Shorten fixed-income duration, favor floating-rate or short-term Treasuries, and reduce exposure to rate-sensitive long-duration equities.",
+        "headline_sources": [
+          8,
+          19,
+          29,
+          35,
+          40
+        ]
+      },
+      {
+        "risk_factor": "US Equity Technical Breakdown & AI Correction",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Trim overweight positions in high-multiple AI and mega-cap tech stocks; utilize index put spreads or rotate into defensive value sectors.",
+        "headline_sources": [
+          10,
+          14,
+          25,
+          28,
+          31,
+          42,
+          44
+        ]
+      },
+      {
+        "risk_factor": "Geopolitical Escalation (Iran War) & Commodity Volatility",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Maintain tactical hedges in energy and agricultural commodities (wheat) while avoiding chasing oil spikes given the projected 2027 supply surplus.",
+        "headline_sources": [
+          4,
+          11,
+          22,
+          24,
+          39
+        ]
+      },
+      {
+        "risk_factor": "Tariff-Driven Stagflation & Supply Chain Disruption",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Favor US domestic resource producers insulated from import tariffs while auditing industrial holdings for refined copper input-cost exposure.",
+        "headline_sources": [
+          7,
+          18,
+          24,
+          41,
+          48
+        ]
+      },
+      {
+        "risk_factor": "Emerging Market Currency & Credit Contagion",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Hedge INR and EM FX exposure, underweight Indian NBFCs and China consumer discretionary, and prioritize USD-denominated quality assets.",
+        "headline_sources": [
+          12,
+          17,
+          27,
+          43
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Tactical long exposure to US domestic copper miners",
+          "rationale": "The 15% US tariff on refined copper imports immediately improves domestic pricing power and margins for US-based producers relative to foreign competitors.",
+          "tickers": [
+            "FCX",
+            "SCCO",
+            "COPX"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            7,
+            18,
+            24
+          ]
+        },
+        {
+          "recommendation": "Maintain overweight US Dollar and short-duration US Treasuries",
+          "rationale": "Stalled disinflation, hawkish FOMC minutes supporting hikes, and 25-year peak benchmark yields provide attractive risk-free carry and sustained USD momentum.",
+          "tickers": [
+            "UUP",
+            "SGOV",
+            "SHY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            19,
+            29,
+            35
+          ]
+        },
+        {
+          "recommendation": "Selective agricultural commodity allocation as an inflation and war hedge",
+          "rationale": "Wheat's first annual gain since 2022 highlights ongoing war-driven supply disruptions that offer non-correlated upside compared to rate-pressured gold.",
+          "tickers": [
+            "WEAT",
+            "DBA"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            39,
+            40
+          ]
+        },
+        {
+          "recommendation": "Accumulate high-quality Japanese mega-banks expanding into Asian growth markets",
+          "rationale": "SMFG's $5.7B controlling deal for Yes Bank demonstrates disciplined cross-border M&A at depressed EM valuations, positioning well-capitalized Japanese lenders for long-term regional growth.",
+          "tickers": [
+            "SMFG",
+            "MUFG"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            5,
+            27
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Reduce exposure to crowded mega-cap AI/tech and hedge broad US equity beta",
+          "rationale": "Death crosses on both the S&P 500 and Dow, combined with upcoming congressional AI hearings and rising AI skepticism, signal elevated downside risk entering Q1 2027.",
+          "tickers": [
+            "QQQ",
+            "SPY",
+            "META",
+            "NVDA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            10,
+            14,
+            16,
+            25,
+            31,
+            44,
+            46
+          ]
+        },
+        {
+          "recommendation": "Avoid long-duration gold and unhedged Indian/Chinese equity exposure",
+          "rationale": "Surging real yields and rate-hike risks drove gold's worst year since 2013, while USD strength, INR weakness, Indian NBFC stress, and weak Chinese consumption pressure Asian EM assets.",
+          "tickers": [
+            "GLD",
+            "INDA",
+            "FXI",
+            "MCHI"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            8,
+            12,
+            17,
+            27,
+            40,
+            43
+          ]
+        },
+        {
+          "recommendation": "Avoid chasing crude oil rallies and underweight weather-hit US airlines",
+          "rationale": "Oil faces a structural 2027 surplus once Iran war risk premiums fade, while severe East Coast storms and flight disruptions create near-term earnings drag for carriers.",
+          "tickers": [
+            "USO",
+            "JETS",
+            "ULCC"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            11,
+            22,
+            24,
+            36,
+            37,
+            47
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Cautious to bearish over the next 1-3 months. Bearish technical signals (S&P 500 and Dow death crosses), 25-year peak US yields, and hawkish FOMC rate-hike rhetoric create strong headwinds for equity multiples and emerging markets, while tariffs and Iran war headlines sustain acute commodity volatility.",
+      "long_term": "Selective stabilization over 6-12 months. An anticipated 2027 crude oil surplus and tighter financial conditions should eventually cool inflation pressures, creating a cleaner entry point for quality equities and beaten-down EM assets once US yields peak and AI regulatory/monetization trajectories clarify.",
+      "key_catalysts": [
+        "Upcoming US inflation prints (CPI/PCE) and Q1 2027 FOMC rate decisions",
+        "Democrats' first major AI congressional hearing featuring Big Tech CEOs",
+        "Implementation and potential retaliatory responses to the 15% US refined copper tariff",
+        "Iran war developments versus OPEC+/global crude production trends heading into a projected 2027 surplus",
+        "RBI policy interventions to stabilize the Indian rupee and contain NBFC credit stress"
+      ],
+      "watch_list": [
+        "US 10-year benchmark Treasury yield trajectory above 25-year peak levels",
+        "S&P 500 and Dow Jones technical support levels following death cross confirmations",
+        "US Dollar Index (DXY) and USD/INR exchange rate",
+        "Refined copper US-vs-LME price spreads and global industrial demand indicators",
+        "Brent/WTI crude futures curve structure (geopolitical risk premium vs 2027 surplus)",
+        "Big Tech capex guidance and AI enterprise adoption/churn metrics"
+      ],
+      "headline_sources": [
+        7,
+        8,
+        10,
+        11,
+        14,
+        17,
+        18,
+        19,
+        22,
+        25,
+        28,
+        29,
+        31,
+        35,
+        43,
+        44,
+        48
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+      "publishedAt": "2026-12-31T00:01:17+00:00"
+    },
+    {
+      "index": 2,
+      "headline": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+      "publishedAt": "2026-12-30T22:01:05+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "‘Pubs are like church’: Regional hotels the holy grail for owners",
+      "url": "https://www.smh.com.au/business/consumer-affairs/pubs-are-like-church-regional-hotels-the-holy-grail-for-owners-20261231-p61nd8.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 4,
+      "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+      "publishedAt": "2026-12-31T02:12:25+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+      "publishedAt": "2026-12-31T05:03:29+00:00"
+    },
+    {
+      "index": 6,
+      "headline": "What to Buy Before the New Year: Cars, TVs, More",
+      "url": "https://www.today.com/video/what-to-buy-before-the-new-year-cars-tvs-more-276080709798",
+      "publishedAt": "2026-12-30T13:30:24+00:00"
+    },
+    {
+      "index": 7,
+      "headline": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+      "publishedAt": "2026-12-31T02:52:22+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+      "publishedAt": "2026-12-29T23:57:14+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says - AP News",
+      "url": "https://apnews.com/article/elizabeth-holmes-theranos-you-can-see-everything-84d1655472759cdec2902ba054be9e6a",
+      "publishedAt": "2026-12-30T03:32:00Z"
+    },
+    {
+      "index": 10,
+      "headline": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend  ",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+      "publishedAt": "2026-12-30T12:48:36+00:00"
+    },
+    {
+      "index": 11,
+      "headline": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
+      "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
+      "publishedAt": "2026-12-30T03:00:00Z"
+    },
+    {
+      "index": 12,
+      "headline": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+      "publishedAt": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "‘Pubs are like church’: Regional hotels the holy grail for owners",
+      "url": "https://www.theage.com.au/business/consumer-affairs/pubs-are-like-church-regional-hotels-the-holy-grail-for-owners-20261231-p61nd8.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 14,
+      "headline": "Dow and S&P 500 see their first ‘death crosses’ since April 2025 - MarketWatch",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f",
+      "publishedAt": "2026-12-30T01:33:00Z"
+    },
+    {
+      "index": 15,
+      "headline": "New Year's Eve traffic advisory: Delhi Police announces Connaught Place restrictions, road closures - check details",
+      "url": "https://www.livemint.com/news/india/new-years-eve-traffic-advisory-delhi-police-announces-connaught-place-restrictions-road-closures-check-details-11798693991343.html",
+      "publishedAt": "2026-12-31T05:45:52.000000Z"
+    },
+    {
+      "index": 16,
+      "headline": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
+      "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "publishedAt": "2026-12-30T16:34:17+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "RBI Financial Stability Report: Are Banks Safe While NBFC Risks Rise?",
+      "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/8264951978497971716",
+      "publishedAt": "2026-12-31T05:44:48.000000Z"
+    },
+    {
+      "index": 18,
+      "headline": "US to Impose 15% Tariff on Refined Copper Imports",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+      "publishedAt": "2026-12-31T05:40:29+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "publishedAt": "2026-12-31T00:23:28+00:00"
+    },
+    {
+      "index": 20,
+      "headline": "Mint's profit from coin making hits 10",
+      "url": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 21,
+      "headline": "Thirteen new ships to get excited about in 2027",
+      "url": "https://www.smh.com.au/traveller/travel-news/thirteen-new-ships-to-get-excited-about-in-2027-20261231-p61p8h.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 22,
+      "headline": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "publishedAt": "2026-12-30T23:01:59+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Chris Hook on setting his your siblings to work",
+      "url": "https://www.smh.com.au/national/nsw/it-was-1984-and-i-needed-cash-for-computer-games-naturally-i-set-my-younger-siblings-to-work-20261231-p61kz6.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 24,
+      "headline": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-30T22:16:28+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+      "publishedAt": "2026-12-29T16:50:33+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Pemandu gagal berhenti sekatan jalan raya didakwa halang tugas police",
+      "url": "https://thesun.my/berita/tempatan/pemandu-gagal-berhenti-sekatan-jalan-raya-didakwa-halang-tugas-police/",
+      "publishedAt": "2026-12-31T05:45:45.000000Z"
+    },
+    {
+      "index": 27,
+      "headline": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+      "publishedAt": "2026-12-31T05:30:56+00:00"
+    },
+    {
+      "index": 28,
+      "headline": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "publishedAt": "2026-12-30T02:35:10Z"
+    },
+    {
+      "index": 29,
+      "headline": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-29T22:20:55+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Got a spare $11,000? You can stay in this holiday home… for a night",
+      "url": "https://www.theage.com.au/property/news/got-a-spare-11-000-you-can-stay-in-this-holiday-home-for-a-night-20261231-p61ooj.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 31,
+      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26Z"
+    },
+    {
+      "index": 32,
+      "headline": "China Extends Tariff Relief on Canada Under Deal With Carney",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+      "publishedAt": "2026-12-31T04:52:25+00:00"
+    },
+    {
+      "index": 33,
+      "headline": "Got a spare $11,000? You can stay in this holiday home… for a night",
+      "url": "https://www.smh.com.au/property/news/got-a-spare-11-000-you-can-stay-in-this-holiday-home-for-a-night-20261231-p61ooj.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 34,
+      "headline": "Last-Minute Money Moves to Make By Dec. 31 to Start 2027 Strong",
+      "url": "https://www.today.com/video/last-minute-money-moves-to-make-by-dec-31-to-start-2027-strong-276023877638",
+      "publishedAt": "2026-12-29T13:24:26+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "Breaking: FOMC minutes show progress on lowering inflation stalled",
+      "url": "https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 36,
+      "headline": "Frontier Airlines flight #2652 lands at LaGuardia after bomb threat - ABC7 New York",
+      "url": "https://abc7ny.com/post/frontier-airlines-flight-2652-lands-laguardia-bomb-threat/20205510/",
+      "publishedAt": "2026-12-30T00:16:03Z"
+    },
+    {
+      "index": 37,
+      "headline": "Severe weather across the U.S. continues to disrupt thousands of flights. Here's what to do if yours is delayed or canceled. - Yahoo",
+      "url": "https://travel.yahoo.com/advice/article/severe-weather-across-the-us-continues-to-disrupt-thousands-of-flights-heres-what-to-do-if-yours-is-delayed-or-canceled-183806036.html",
+      "publishedAt": "2026-12-30T00:39:18Z"
+    },
+    {
+      "index": 38,
+      "headline": "Traveller’s experts’ top travel tips of the year",
+      "url": "https://www.smh.com.au/traveller/reviews-and-advice/traveller-s-experts-top-travel-tips-of-the-year-20261231-p61nyd.html",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 39,
+      "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+      "publishedAt": "2026-12-31T05:06:41+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+      "publishedAt": "2026-12-31T00:22:11+00:00"
+    },
+    {
+      "index": 41,
+      "headline": "Brittlenomics: 2026 was the year we realised how fragile the economy is",
+      "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+      "publishedAt": "2026-12-30T18:00:00Z"
+    },
+    {
+      "index": 42,
+      "headline": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-30T02:56:11Z"
+    },
+    {
+      "index": 43,
+      "headline": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+      "publishedAt": "2026-12-31T02:33:37+00:00"
+    },
+    {
+      "index": 44,
+      "headline": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+      "publishedAt": "2026-12-30T21:20:50+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Starbucks planning new food items in a bid to boost afternoon sales",
+      "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+      "publishedAt": "2026-12-29T18:17:21+00:00"
+    },
+    {
+      "index": 46,
+      "headline": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+      "publishedAt": "2026-12-30T01:12:00Z"
+    },
+    {
+      "index": 47,
+      "headline": "At least 6 dead as powerful nor’easter brings floods, high winds to the East Coast",
+      "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+      "publishedAt": "2026-12-28T15:11:21+00:00"
+    },
+    {
+      "index": 48,
+      "headline": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+      "publishedAt": "2026-12-31T00:58:55+00:00"
+    }
+  ]
+}
