@@ -1,0 +1,665 @@
+{
+  "analysis": {
+    "analysis_date": "January 01, 2027",
+    "analysis_time": "15:02",
+    "executive_summary": {
+      "key_highlights": [
+        "Global equities enter 2027 under severe pressure after U.S. stocks logged their worst final trading day since 2015 and first four-month losing streak since 1941, with S&P 500 pinning near key options expiration levels.",
+        "Geopolitical escalation—including fresh war worries and a U.S. strike in Cuba—drove a 7% surge in Brent crude and a jump in copper, overshadowing expectations of a 2027 oil oversupply.",
+        "Rates and trade shocks are tightening financial conditions: the U.S. Treasury benchmark ended the year at its highest level since 1999, while a proposed 35% U.S. tariff on Canadian cars and auto parts threatens North American supply chains.",
+        "China's macro headwinds deepened as factory activity contracted for a third straight month and a court declared Evergrande's main onshore unit bankrupt, contrasting with resilient Indian domestic auto demand (Tata, M&M) and $33.9B in RBI swap funding.",
+        "AI and cybersecurity risks escalated sharply as the NSA and CISA issued urgent warnings on three cryptographic systems compromised by AI discoveries, while Big Tech CEOs face incoming Congressional AI hearings."
+      ],
+      "market_sentiment_score": 28,
+      "overall_sentiment": "negative",
+      "headline_sources": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13,
+        15,
+        16,
+        22,
+        24,
+        35,
+        37,
+        40,
+        41,
+        44
+      ]
+    },
+    "market_insights": {
+      "sectors": [
+        {
+          "sector": "Energy & Commodities",
+          "trend": "Sharp geopolitical spike (Brent +7%, copper rallying) colliding with structural 2027 oil oversupply forecasts; Indian ATF prices cut ₹19.68/L for a second straight month.",
+          "implications": "Short-term windfall for upstream energy and base metal miners, but elevated mean-reversion risk once war premiums fade. Immediate fuel relief for Indian airlines may reverse if crude stays elevated; Cuba's cobalt assets attract speculative attention.",
+          "headline_sources": [
+            1,
+            4,
+            5,
+            12,
+            16,
+            26,
+            38,
+            40
+          ]
+        },
+        {
+          "sector": "Technology, AI & Cybersecurity",
+          "trend": "Heightened regulatory, IP, and security scrutiny alongside aggressive 2027 AI roadmaps and bubble-risk warnings.",
+          "implications": "Urgent NSA/CISA cryptographic advisories and breaches like Plaud create immediate tailwinds for cybersecurity and post-quantum encryption vendors. Big Tech faces valuation pressure from Congressional hearings, AI distillation disputes (SpaceX/Anthropic), and political pressure on the AI trade.",
+          "headline_sources": [
+            6,
+            14,
+            27,
+            31,
+            35,
+            37,
+            43,
+            45
+          ]
+        },
+        {
+          "sector": "Automotive & Industrials",
+          "trend": "Regional divergence: North American autos face a 35% U.S. tariff shock on Canadian vehicles and parts, while India's Tata Motors, M&M, and Škoda posted double-digit December wholesale growth.",
+          "implications": "Severe margin and supply-chain compression for Detroit automakers and Canadian Tier-1 parts suppliers. Indian OEMs benefit from resilient domestic demand, though Maruti faces near-term output constraints.",
+          "headline_sources": [
+            3,
+            21,
+            24
+          ]
+        },
+        {
+          "sector": "Fixed Income & Sovereign Debt",
+          "trend": "U.S. Treasury benchmark closed 2026 at its highest yield level since 1999 amid persistent inflation and debt-crisis fears.",
+          "implications": "Higher risk-free yields compress equity multiples, weigh on long-duration growth stocks, and increase refinancing stress across leveraged corporate and sovereign borrowers.",
+          "headline_sources": [
+            13,
+            14
+          ]
+        },
+        {
+          "sector": "Emerging Markets (China & India)",
+          "trend": "EM equities clinched a fourth straight annual gain, but face oil-spike risk; China struggles with a 3-month manufacturing contraction and Evergrande's onshore bankruptcy, while India absorbs $33.9B via the RBI swap window.",
+          "implications": "Investors should favor domestic-demand EM stories over China-exposed industrials, while hedging net oil-importing markets like India (GIFT Nifty down 150 pts) against crude-driven inflation.",
+          "headline_sources": [
+            9,
+            20,
+            21,
+            22,
+            29,
+            40,
+            41
+          ]
+        },
+        {
+          "sector": "Digital Assets & Payments",
+          "trend": "Bitcoin failed to act as a macro hedge or risk-on leader ('flunked every test') while payments and messaging face stricter compliance (2026 payments rules, SIM binding).",
+          "implications": "Weak institutional conviction in crypto favors traditional safe havens over digital assets; regulated fintechs with strong compliance infrastructure hold an advantage.",
+          "headline_sources": [
+            23,
+            30,
+            36
+          ]
+        }
+      ],
+      "key_themes": [
+        "Risk-off equity breakdown and technical fragility (four-month losing streak, key S&P 500 options levels)",
+        "Geopolitical commodity shock (oil +7%, copper jump, U.S. strike in Cuba) versus 2027 oil oversupply",
+        "Tariff escalation and trade fragmentation (35% tariff on Canadian autos, Indonesian export oversight)",
+        "Higher-for-longer yields and sovereign debt anxiety (Treasury benchmark highest since 1999)",
+        "AI inflection point: regulatory hearings, bubble fears, IP disputes, and AI-driven cryptographic vulnerabilities",
+        "Asia economic divergence: China property/manufacturing contraction versus Indian corporate capex and auto growth"
+      ],
+      "headline_sources": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        16,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        35,
+        37,
+        40,
+        41,
+        44,
+        45
+      ]
+    },
+    "risk_assessment": [
+      {
+        "risk_factor": "Stagflationary Oil & Yield Shock",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Maintain short-duration fixed income, selective energy/commodity hedges, and reduce exposure to rate-sensitive unprofitable growth stocks.",
+        "headline_sources": [
+          4,
+          12,
+          13,
+          14,
+          40
+        ]
+      },
+      {
+        "risk_factor": "North American Auto Tariff Disruption (35% Canada Tariff)",
+        "impact": "High",
+        "likelihood": "High",
+        "mitigation": "Underweight cross-border North American automakers and Canadian parts suppliers; favor domestically insulated OEMs.",
+        "headline_sources": [
+          24
+        ]
+      },
+      {
+        "risk_factor": "AI-Driven Cryptographic & Cybersecurity Failures",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Overweight enterprise cybersecurity and cryptographic-modernization leaders; audit portfolio exposure to vulnerable SaaS and digital asset custodians.",
+        "headline_sources": [
+          35,
+          43
+        ]
+      },
+      {
+        "risk_factor": "AI Valuation Re-rating & Regulatory Crackdown",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "Trim high-multiple speculative AI names ahead of Congressional hearings; use protective put spreads around S&P 500 options trigger levels.",
+        "headline_sources": [
+          14,
+          27,
+          31,
+          37,
+          44,
+          45
+        ]
+      },
+      {
+        "risk_factor": "China Structural Deflation & Credit Contagion",
+        "impact": "Medium",
+        "likelihood": "High",
+        "mitigation": "Avoid Chinese property developers and mainland cyclicals; keep emerging market allocation tilted toward non-China growth.",
+        "headline_sources": [
+          22,
+          41
+        ]
+      },
+      {
+        "risk_factor": "Oil Price Reversal on 2027 Oversupply",
+        "impact": "Medium",
+        "likelihood": "Medium",
+        "mitigation": "Avoid chasing oil equities at geopolitical peak spikes; use trailing stops or collared positions on energy longs.",
+        "headline_sources": [
+          4,
+          16,
+          40
+        ]
+      }
+    ],
+    "strategic_recommendations": {
+      "opportunities": [
+        {
+          "recommendation": "Overweight Cybersecurity and Cryptographic Modernization Leaders",
+          "rationale": "NSA and CISA's urgent mandate on three AI-impacted cryptographic systems plus active AI startup breaches will accelerate enterprise and government security budgets in 2027.",
+          "tickers": [
+            "PANW",
+            "CRWD",
+            "ZS",
+            "CIBR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            35,
+            43
+          ]
+        },
+        {
+          "recommendation": "Selective Tactical Exposure to Copper and Diversified Energy Producers",
+          "rationale": "Geopolitical conflict and U.S. policy momentum are lifting oil (+7%) and copper, providing near-term inflation protection while monitoring 2027 oil oversupply risk.",
+          "tickers": [
+            "FCX",
+            "SCCO",
+            "XLE",
+            "COP"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            1,
+            4,
+            5,
+            12,
+            16,
+            40
+          ]
+        },
+        {
+          "recommendation": "Accumulate Indian Domestic Auto & Industrial Leaders on Macro Pullbacks",
+          "rationale": "Double-digit December wholesale growth at Tata and M&M, $33.9B in RBI swap liquidity, and strong conglomerate capex contrast favorably with China's contraction; use GIFT Nifty weakness as an entry point.",
+          "tickers": [
+            "TATAMOTORS.NS",
+            "M&M.NS",
+            "INDA"
+          ],
+          "timeframe": "long-term",
+          "headline_sources": [
+            3,
+            9,
+            21,
+            29,
+            40
+          ]
+        },
+        {
+          "recommendation": "Lock In Elevated Yields in Short-to-Intermediate U.S. Treasuries",
+          "rationale": "With the Treasury benchmark at its highest level since 1999, high-quality short/intermediate sovereign debt offers compelling real income with limited duration risk.",
+          "tickers": [
+            "SHY",
+            "IEF",
+            "SGOV"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            13,
+            14
+          ]
+        }
+      ],
+      "defensive_moves": [
+        {
+          "recommendation": "Underweight North American Auto & Cross-Border Parts Exposure",
+          "rationale": "A 35% tariff on Canadian vehicles and auto parts directly disrupts integrated USMCA manufacturing and compresses OEM and supplier margins.",
+          "tickers": [
+            "GM",
+            "F",
+            "STLA",
+            "MGA"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            24
+          ]
+        },
+        {
+          "recommendation": "Hedge U.S. Equity Downside Near Key Options Expiration Levels",
+          "rationale": "After a four-month losing streak (first since 1941) and worst year-end close since 2015, dealer gamma flows around S&P 500 options levels heighten near-term drawdown risk.",
+          "tickers": [
+            "SPY",
+            "QQQ",
+            "VIXY"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            8,
+            15,
+            32,
+            44
+          ]
+        },
+        {
+          "recommendation": "Reduce China Real Estate, Mainland Cyclicals, and Speculative Crypto",
+          "rationale": "Evergrande's onshore bankruptcy, three consecutive months of Chinese factory contraction, and Bitcoin's failure as a hedge point to poor risk-adjusted returns.",
+          "tickers": [
+            "FXI",
+            "MCHI",
+            "IBIT",
+            "MSTR"
+          ],
+          "timeframe": "medium-term",
+          "headline_sources": [
+            22,
+            30,
+            41
+          ]
+        },
+        {
+          "recommendation": "Trim High-Beta AI Valuation Outliers Ahead of Congressional Hearings",
+          "rationale": "Heightened political pressure on the AI trade, upcoming Democratic-led Congressional hearings with Tech CEOs, and $1.5T bubble concerns create asymmetric downside risk.",
+          "tickers": [
+            "SMH",
+            "ARKK",
+            "BOTZ"
+          ],
+          "timeframe": "short-term",
+          "headline_sources": [
+            14,
+            27,
+            31,
+            37,
+            45
+          ]
+        }
+      ]
+    },
+    "market_outlook": {
+      "short_term": "Bearish and highly volatile over the next 1-3 months. Equities face technical breakdown risk around S&P 500 options levels, a 7% oil spike, 1999-high Treasury yields, and immediate tariff shocks on Canadian autos. Expect elevated cross-asset volatility and weak early-January openings across global indices including India (GIFT Nifty -150 pts).",
+      "long_term": "Cautiously selective over 6-12 months. Historical precedents after rare four-month equity selloffs suggest eventual mean-reversion opportunities once rates stabilize and projected 2027 oil oversupply eases inflation pressures. Structural winners will center on cybersecurity/cryptographic upgrades, non-China emerging markets, and cash-generative value over speculative AI or crypto.",
+      "key_catalysts": [
+        "Implementation details and Canadian retaliation regarding the 35% U.S. auto and parts tariff",
+        "Geopolitical developments following the U.S. strike in Cuba and broader war-risk escalation in oil markets",
+        "Tech CEO testimony at the new Congress's first major AI hearing",
+        "Enterprise and government compliance response to NSA/CISA cryptographic vulnerability directives",
+        "S&P 500 options expiration flows and Q1 2027 U.S. Treasury auction demand",
+        "Potential Chinese fiscal stimulus following Evergrande's onshore bankruptcy and persistent PMI contraction"
+      ],
+      "watch_list": [
+        "Brent crude trajectory (7%+ surge vs. 2027 oversupply balance)",
+        "U.S. 10-year and benchmark Treasury yields relative to 1999 highs",
+        "S&P 500 technical support at key options expiration strike levels",
+        "Copper prices and North American auto OEM guidance revisions",
+        "China monthly manufacturing PMI and onshore credit spreads",
+        "Indian Nifty/Sensex reaction to crude oil spikes and INR liquidity post-$33.9B RBI swaps"
+      ],
+      "headline_sources": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        22,
+        24,
+        27,
+        29,
+        31,
+        35,
+        37,
+        40,
+        41,
+        44
+      ]
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening. - CBS News",
+      "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
+      "publishedAt": "2026-12-31T01:46:04Z"
+    },
+    {
+      "index": 2,
+      "headline": "The Economy in the Year Ahead: What to Expect in 2027",
+      "url": "https://www.today.com/video/the-economy-in-the-year-ahead-what-to-expect-in-2027-276165701946",
+      "publishedAt": "2027-01-01T12:18:07+00:00"
+    },
+    {
+      "index": 3,
+      "headline": "Tata, M&M, Škoda report double-digit growth in December wholesales, Maruti slips on output loss",
+      "url": "https://www.thehindu.com/business/tata-mm-skoda-report-double-digit-growth-maruti-slides-on-production-loss/article71880852.ece",
+      "publishedAt": "2027-01-01T14:46:22.000000Z"
+    },
+    {
+      "index": 4,
+      "headline": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "publishedAt": "2026-12-30T22:16:28+00:00"
+    },
+    {
+      "index": 5,
+      "headline": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump - WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
+      "publishedAt": "2026-12-31T11:35:00Z"
+    },
+    {
+      "index": 6,
+      "headline": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+      "url": "https://www.ndtv.com/world-news/microsoft-ai-ceo-mustafa-suleyman-shares-15-predictions-for-ai-in-2027-12536896",
+      "publishedAt": "2027-01-01T02:43:32Z"
+    },
+    {
+      "index": 7,
+      "headline": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "publishedAt": "2027-01-01T11:32:47+00:00"
+    },
+    {
+      "index": 8,
+      "headline": "Stocks end year on four-month losing streak for first time since 1941",
+      "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+      "publishedAt": "2026-12-31T13:00:58+00:00"
+    },
+    {
+      "index": 9,
+      "headline": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "publishedAt": "2027-01-01T12:04:56+00:00"
+    },
+    {
+      "index": 10,
+      "headline": "Famous Canadians and prominent figures share New Year’s messages",
+      "url": "https://www.cp24.com/news/world/2027/01/01/famous-canadians-and-prominent-figures-share-new-years-greetings-heres-what-they-posted/",
+      "publishedAt": "2027-01-01T02:38:00Z"
+    },
+    {
+      "index": 11,
+      "headline": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "publishedAt": "2027-01-01T10:06:54+00:00"
+    },
+    {
+      "index": 12,
+      "headline": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "publishedAt": "2026-12-31T21:42:53+00:00"
+    },
+    {
+      "index": 13,
+      "headline": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "publishedAt": "2026-12-31T00:23:28+00:00"
+    },
+    {
+      "index": 14,
+      "headline": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "publishedAt": "2027-01-01T06:15:00+00:00"
+    },
+    {
+      "index": 15,
+      "headline": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "publishedAt": "2026-12-31T12:44:18+00:00"
+    },
+    {
+      "index": 16,
+      "headline": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "publishedAt": "2026-12-30T23:01:59+00:00"
+    },
+    {
+      "index": 17,
+      "headline": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+      "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/",
+      "publishedAt": "2027-01-01T02:37:00Z"
+    },
+    {
+      "index": 18,
+      "headline": "The Odd Lots 2026 AMA Episode",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+      "publishedAt": "2027-01-01T09:00:17+00:00"
+    },
+    {
+      "index": 19,
+      "headline": "NSW town’s cheapest home finds a buyer, belongings included",
+      "url": "https://www.domain.com.au/news/nsw-towns-cheapest-home-finds-a-buyer-belongings-included-1594147/",
+      "publishedAt": "2027-01-01T02:56:23Z"
+    },
+    {
+      "index": 20,
+      "headline": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "publishedAt": "2027-01-01T13:44:10+00:00"
+    },
+    {
+      "index": 21,
+      "headline": "From AI to aircraft, Adani charts growth path; Mahindra calls for bold bets in 2027",
+      "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece",
+      "publishedAt": "2027-01-01T14:44:10.000000Z"
+    },
+    {
+      "index": 22,
+      "headline": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+      "publishedAt": "2027-01-01T04:35:14+00:00"
+    },
+    {
+      "index": 23,
+      "headline": "Ecommpay CCO recaps 2026's landmark payments regulation",
+      "url": "https://thefintechtimes.com/payments/ecommpay-cco-recaps-2026s-landmark-payments-regulation",
+      "publishedAt": "2027-01-01T14:47:02.000000Z"
+    },
+    {
+      "index": 24,
+      "headline": "Trump to slap 35% tariff on Canadian cars and auto parts",
+      "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+      "publishedAt": "2026-12-31T21:48:13+00:00"
+    },
+    {
+      "index": 25,
+      "headline": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "publishedAt": "2026-12-31T21:44:04+00:00"
+    },
+    {
+      "index": 26,
+      "headline": "Jet fuel prices cut by Rs 19.68 per litre, second straight monthly reduction",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/jet-fuel-prices-cut-by-rs-19-68-per-litre-second-straight-monthly-reduction/articleshow/137214466.cms?from=mdr",
+      "publishedAt": "2027-01-01T02:55:23Z"
+    },
+    {
+      "index": 27,
+      "headline": "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-5-trillion-bubble-will-burst-in-2027-and-bring-president-donald-trump-s-bull-market-to-a-screeching-halt/",
+      "publishedAt": "2026-12-31T01:00:00Z"
+    },
+    {
+      "index": 28,
+      "headline": "Starbucks planning new food items in a bid to boost afternoon sales",
+      "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+      "publishedAt": "2026-12-29T18:17:21+00:00"
+    },
+    {
+      "index": 29,
+      "headline": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+      "publishedAt": "2026-12-31T10:42:28+00:00"
+    },
+    {
+      "index": 30,
+      "headline": "Bitcoin Has Flunked Every Test - WSJ",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "publishedAt": "2026-12-31T10:30:35Z"
+    },
+    {
+      "index": 31,
+      "headline": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+      "publishedAt": "2026-12-31T20:43:19+00:00"
+    },
+    {
+      "index": 32,
+      "headline": "Stock futures fall as traders limp into final trading day of 2026: Live updates - CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "publishedAt": "2026-12-31T07:55:49Z"
+    },
+    {
+      "index": 33,
+      "headline": "How the rich got richer in 2026 - but not SA’s Johann Rupert and Patrice Motsepe",
+      "url": "https://www.news24.com/business/companies/how-the-rich-got-richer-in-2026-but-not-sas-johann-rupert-and-patrice-motsepe-20270101/",
+      "publishedAt": "2027-01-01T02:50:39Z"
+    },
+    {
+      "index": 34,
+      "headline": "How the Stock Market Crash in ’87 Led to a Marriage Proposal ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+      "publishedAt": "2026-12-31T23:00:05+00:00"
+    },
+    {
+      "index": 35,
+      "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries - The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "publishedAt": "2026-12-31T02:17:00Z"
+    },
+    {
+      "index": 36,
+      "headline": "SIM binding starts today: Here is what changes on WhatsApp, Arattai, other messaging apps",
+      "url": "https://www.indiatoday.in/technology/news/story/sim-binding-starts-today-here-is-what-changes-on-whatsapp-arattai-other-messaging-apps-3072685-2027-01-01",
+      "publishedAt": "2027-01-01T02:30:00Z"
+    },
+    {
+      "index": 37,
+      "headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+      "publishedAt": "2026-12-29T16:50:33+00:00"
+    },
+    {
+      "index": 38,
+      "headline": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+      "url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece",
+      "publishedAt": "2027-01-01T03:01:08Z"
+    },
+    {
+      "index": 39,
+      "headline": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "publishedAt": "2027-01-01T14:00:17+00:00"
+    },
+    {
+      "index": 40,
+      "headline": "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides",
+      "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/gift-nifty-down-150-pts-sensex-nifty-may-open-on-a-weak-note-brent-crude-surges-7-wall-street-slides-14114800.html",
+      "publishedAt": "2027-01-01T02:55:49Z"
+    },
+    {
+      "index": 41,
+      "headline": "China's factory activity contracts for a third straight month - CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "publishedAt": "2026-12-31T01:38:00Z"
+    },
+    {
+      "index": 42,
+      "headline": "What to Buy Before the New Year: Cars, TVs, More",
+      "url": "https://www.today.com/video/what-to-buy-before-the-new-year-cars-tvs-more-276080709798",
+      "publishedAt": "2026-12-30T13:30:24+00:00"
+    },
+    {
+      "index": 43,
+      "headline": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+      "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore",
+      "publishedAt": "2027-01-01T02:33:00Z"
+    },
+    {
+      "index": 44,
+      "headline": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+      "publishedAt": "2026-12-31T15:57:01+00:00"
+    },
+    {
+      "index": 45,
+      "headline": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation - SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+      "publishedAt": "2026-12-30T23:37:00Z"
+    }
+  ]
+}
